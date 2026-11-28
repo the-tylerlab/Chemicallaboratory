@@ -3001,13 +3001,16 @@ function navigateToPanel(panelId, catFilter = "all", statusFilter = "all", updat
   const loggedIn = isUserLoggedIn();
   const isL3 = canAccessAdminSection();
   
+  const isStaticHtmlEnv = /\.html$/i.test(window.location.pathname) || window.location.protocol === "file:";
+  const dashboardHistoryUrl = isStaticHtmlEnv ? `${window.location.pathname}#/dashboard` : "/dashboard";
+
   if (cleanPanelId === "admin") {
     if (!isL3) {
       showToast("เฉพาะผู้ดูแลระบบ (L3 Admin) เท่านั้นที่สามารถเข้าใช้งานหน้านี้ได้", "error");
       if (!loggedIn && typeof window.openLoginModal === "function") {
         window.openLoginModal();
       }
-      history.replaceState({ panel: "dashboard" }, "", "/dashboard");
+      history.replaceState({ panel: "dashboard" }, "", dashboardHistoryUrl);
       return;
     }
   }
@@ -3022,7 +3025,7 @@ function navigateToPanel(panelId, catFilter = "all", statusFilter = "all", updat
       if (!loggedIn && typeof window.openLoginModal === "function") {
         window.openLoginModal();
       }
-      history.replaceState({ panel: "dashboard" }, "", "/dashboard");
+      history.replaceState({ panel: "dashboard" }, "", dashboardHistoryUrl);
       return;
     }
     if (typeof applyRoleToReportsPanel === "function") {
@@ -3036,7 +3039,7 @@ function navigateToPanel(panelId, catFilter = "all", statusFilter = "all", updat
       if (!loggedIn && typeof window.openLoginModal === "function") {
         window.openLoginModal();
       }
-      history.replaceState({ panel: "dashboard" }, "", "/dashboard");
+      history.replaceState({ panel: "dashboard" }, "", dashboardHistoryUrl);
       return;
     }
   }
@@ -3046,7 +3049,7 @@ function navigateToPanel(panelId, catFilter = "all", statusFilter = "all", updat
     if (typeof window.openLoginModal === "function") {
       window.openLoginModal();
     }
-    history.replaceState({ panel: "dashboard" }, "", "/dashboard");
+    history.replaceState({ panel: "dashboard" }, "", dashboardHistoryUrl);
     return;
   }
 
@@ -3144,15 +3147,23 @@ function navigateToPanel(panelId, catFilter = "all", statusFilter = "all", updat
     "reports": { path: "/reports", title: "รายงานและสถิติ" },
     "activity-logs": { path: "/activity-logs", title: "ประวัติการใช้งาน" },
     "admin": { path: "/admin", title: "แผงควบคุมระบบ (Admin)" },
-    "notifications": { path: "/notifications", title: "การแจ้งเตือน" }
+    "notifications": { path: "/notifications", title: "การแจ้งเตือน" },
+    "ask": { path: "/ask", title: "ถาม AI (Ask)" }
   };
 
   const route = ROUTE_CONFIG[cleanPanelId];
   if (route) {
     if (updateHistory) {
-      const targetPath = route.path;
-      if (window.location.pathname !== targetPath || window.location.hash) {
-        history.pushState({ panel: cleanPanelId }, "", targetPath);
+      if (isStaticHtmlEnv) {
+        const targetHash = `#${route.path}`;
+        if (window.location.hash !== targetHash) {
+          history.pushState({ panel: cleanPanelId }, "", `${window.location.pathname}${targetHash}`);
+        }
+      } else {
+        const targetPath = route.path;
+        if (window.location.pathname !== targetPath || window.location.hash) {
+          history.pushState({ panel: cleanPanelId }, "", targetPath);
+        }
       }
     }
     if (route.title) {
