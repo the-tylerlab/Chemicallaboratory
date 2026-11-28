@@ -4967,25 +4967,25 @@ body.dark-mode .help-spec-card {
 
 .menu-item-link,
 button.menu-item-link {
-  height: 42px;
-  border-radius: 10px;
-  color: #52627a;
-  font-size: 13px;
-  font-weight: 550;
-  transition: background-color 140ms ease, color 140ms ease;
+  height: 40px;
+  border-radius: var(--radius-md);
+  color: var(--color-text-paragraph);
+  font-size: var(--type-ui-size);
+  font-weight: var(--type-ui-weight);
+  transition: background-color var(--duration-fast) var(--ease-standard), color var(--duration-fast) var(--ease-standard);
 }
 
 .menu-item-link:hover,
 button.menu-item-link:hover {
-  background-color: #f0f3f8 !important;
-  color: #25344b !important;
+  background-color: var(--color-gray-200) !important;
+  color: var(--color-text) !important;
 }
 
 .menu-item-link.active {
-  color: #315fc2;
-  background: #eaf0ff;
-  font-weight: var(--type-heading-4-weight);
-  box-shadow: inset 0 0 0 1px rgba(72, 112, 205, 0.08);
+  color: var(--color-ring);
+  background: var(--accent-blue-light);
+  font-weight: var(--type-caption-weight);
+  box-shadow: inset 0 0 0 1px color-mix(in lab, var(--color-primary) 16%, transparent);
 }
 
 .menu-item-link.active::before {
@@ -4993,23 +4993,23 @@ button.menu-item-link:hover {
   inset: 9px auto 9px 0;
   width: 3px;
   border-radius: 0 3px 3px 0;
-  background: #5c82da;
+  background: var(--color-primary);
   content: "";
 }
 
 .menu-item-link.active svg,
 .menu-item-link.active i {
-  color: #5079d2;
+  color: var(--color-primary);
 }
 
 .sidebar-section-title {
   height: auto;
-  line-height: 1.25;
-  margin: 17px 14px 5px;
-  color: #8997aa;
-  font-size: 10.5px;
-  font-weight: var(--type-heading-2-weight);
-  letter-spacing: 0.025em;
+  line-height: var(--type-caption-line-height);
+  margin: 16px 14px 4px;
+  color: var(--color-text-muted);
+  font-size: var(--type-caption-size);
+  font-weight: var(--type-caption-weight);
+  letter-spacing: var(--type-caption-tracking);
 }
 
 .sidebar-footer {

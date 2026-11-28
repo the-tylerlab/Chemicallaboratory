@@ -419,9 +419,9 @@ body.dark-mode .site-global-search kbd {
 }
 
 .btn-sidebar-collapse.pinned {
-  color: var(--primary-purple, var(--color-primary));
-  background: rgba(143, 140, 240, 0.08);
-  border-color: rgba(143, 140, 240, 0.15);
+  color: var(--color-primary);
+  background: var(--accent-blue-light);
+  border-color: color-mix(in lab, var(--color-primary) 20%, transparent);
 }
 
 .btn-sidebar-collapse.pinned i,
@@ -695,9 +695,9 @@ button.menu-item-link:active {
 }
 
 .sidebar-user-name {
-  font-size: 12.5px;
-  font-weight: var(--type-heading-4-weight);
-  color: var(--text-dark, #0f172a);
+  font-size: var(--type-ui-size);
+  font-weight: var(--type-caption-weight);
+  color: var(--color-text);
   line-height: 1.25;
   white-space: nowrap;
   overflow: hidden;

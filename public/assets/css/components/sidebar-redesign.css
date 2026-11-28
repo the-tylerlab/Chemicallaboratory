@@ -49,12 +49,17 @@
 
 .menu-item-link,
 button.menu-item-link {
-  height: 42px;
-  border-radius: 11px;
-  font-size: 13px;
-  letter-spacing: -0.05px;
-  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease,
-    box-shadow 160ms ease;
+  height: 40px;
+  border-radius: var(--radius-md);
+  color: var(--color-text-paragraph);
+  font-size: var(--type-ui-size);
+  line-height: var(--type-ui-line-height);
+  font-weight: var(--type-ui-weight);
+  letter-spacing: var(--type-ui-tracking);
+  transition: background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard),
+    transform var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard);
 }
 
 .menu-item-link:hover,
@@ -72,7 +77,13 @@ button.menu-item-link:active {
 .menu-item-link.active {
   color: var(--color-ring);
   background: var(--accent-blue-light);
+  font-weight: var(--type-caption-weight);
   box-shadow: inset 0 0 0 1px color-mix(in lab, var(--color-primary) 18%, transparent);
+}
+
+.menu-item-link.active svg,
+.menu-item-link.active i {
+  color: var(--color-primary) !important;
 }
 
 .menu-item-link.active::before {
@@ -85,9 +96,10 @@ button.menu-item-link:active {
   margin-top: 6px;
   margin-bottom: 6px;
   color: var(--color-text-muted);
-  font-size: 10px;
-  font-weight: var(--type-heading-2-weight);
-  letter-spacing: .075em;
+  font-size: var(--type-caption-size);
+  line-height: var(--type-caption-line-height);
+  font-weight: var(--type-caption-weight);
+  letter-spacing: var(--type-caption-tracking);
 }
 
 /* The layout stylesheet has higher-specificity desktop margins; keep the group
@@ -101,7 +113,7 @@ button.menu-item-link:active {
 .sidebar-footer {
   gap: 7px;
   padding-top: var(--sidebar-section-inset);
-  border-top-color: #edf0f5;
+  border-top-color: var(--color-border);
 }
 
 .sidebar-bottom-menu {
