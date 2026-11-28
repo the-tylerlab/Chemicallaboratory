@@ -251,8 +251,8 @@ export async function renderRoomAvailability() {
   container.innerHTML = `
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; background: #fff; padding: 12px 16px; border-radius: 10px; border: 1px solid #e2e8f0;">
       <div style="display: flex; align-items: center; gap: 10px;">
-        <label style="font-size: 13px; font-weight: 700; color: #1e293b;"><i data-lucide="calendar" class="inline-icon"></i> เลือกวันที่ตรวจสอบ:</label>
-        <input type="date" id="calendarDateFilter" value="${activeCalendarDate}" onchange="window.setBookingCalendarDate(this.value)" style="padding: 6px 12px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 13px; font-weight: 600;">
+        <label style="font-size: 13px; font-weight: var(--type-heading-2-weight); color: #1e293b;"><i data-lucide="calendar" class="inline-icon"></i> เลือกวันที่ตรวจสอบ:</label>
+        <input type="date" id="calendarDateFilter" value="${activeCalendarDate}" onchange="window.setBookingCalendarDate(this.value)" style="padding: 6px 12px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 13px; font-weight: var(--type-heading-4-weight);">
       </div>
       <div style="display: flex; gap: 12px; font-size: 12px;">
         <span style="display: flex; align-items: center; gap: 4px;"><span style="width: 10px; height: 10px; border-radius: 50%; background: #10b981;"></span> ห้องว่าง (Available)</span>
@@ -264,8 +264,8 @@ export async function renderRoomAvailability() {
       ${availability.map(r => `
         <div style="border: 1px solid ${r.isFullyBooked ? '#fca5a5' : '#e2e8f0'}; border-radius: 12px; background: #fff; padding: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid #f1f5f9;">
-            <span style="font-weight: 800; font-size: 14px; color: #1e1b4b;"><i data-lucide="flask-conical" class="inline-icon"></i> ${escapeHtml(r.room)}</span>
-            <span style="font-size: 11px; padding: 2px 8px; border-radius: 999px; background: ${r.isFullyBooked ? '#fee2e2' : '#ecfdf5'}; color: ${r.isFullyBooked ? '#b91c1c' : '#047857'}; font-weight: 700;">
+            <span style="font-weight: var(--type-heading-2-weight); font-size: 14px; color: #1e1b4b;"><i data-lucide="flask-conical" class="inline-icon"></i> ${escapeHtml(r.room)}</span>
+            <span style="font-size: 11px; padding: 2px 8px; border-radius: 999px; background: ${r.isFullyBooked ? '#fee2e2' : '#ecfdf5'}; color: ${r.isFullyBooked ? '#b91c1c' : '#047857'}; font-weight: var(--type-heading-2-weight);">
               ${r.isFullyBooked ? 'เต็มทุกช่วงเวลา' : `ว่าง ${r.slots.filter(s => s.isAvailable).length} คาบ`}
             </span>
           </div>
@@ -274,11 +274,11 @@ export async function renderRoomAvailability() {
               <div style="display: flex; justify-content: space-between; align-items: center; padding: 6px 10px; border-radius: 6px; font-size: 12px; background: ${s.isAvailable ? '#f8fafc' : '#fef2f2'}; border: 1px solid ${s.isAvailable ? '#f1f5f9' : '#fecaca'};">
                 <span style="font-family: monospace; color: #475569;">${s.slot}</span>
                 ${s.isAvailable ? `
-                  <button type="button" onclick="window.quickSelectBooking('${escapeHtml(r.room)}', '${s.slot}')" style="padding: 2px 8px; border-radius: 4px; background: #10b981; color: white; border: none; font-size: 11px; font-weight: 600; cursor: pointer;">
+                  <button type="button" onclick="window.quickSelectBooking('${escapeHtml(r.room)}', '${s.slot}')" style="padding: 2px 8px; border-radius: 4px; background: #10b981; color: white; border: none; font-size: 11px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
                     + จองคาบนี้
                   </button>
                 ` : `
-                  <span style="color: #b91c1c; font-weight: 600; font-size: 11px;" title="${escapeHtml(s.booking.experimentName)} (${escapeHtml(s.booking.teacherName)})">
+                  <span style="color: #b91c1c; font-weight: var(--type-heading-4-weight); font-size: 11px;" title="${escapeHtml(s.booking.experimentName)} (${escapeHtml(s.booking.teacherName)})">
                     จองแล้ว (${escapeHtml(s.booking.className)})
                   </span>
                 `}
@@ -318,7 +318,7 @@ export function renderBookings() {
   if (bookings.length === 0) {
     container.innerHTML = `
       <div style="text-align: center; padding: 40px; color: #94a3b8; background: #fff; border-radius: 12px; border: 1px dashed #cbd5e1;">
-        <p style="margin: 0; font-size: 14px; font-weight: 600;">ยังไม่มีรายการจองห้องปฏิบัติการ</p>
+        <p style="margin: 0; font-size: 14px; font-weight: var(--type-heading-4-weight);">ยังไม่มีรายการจองห้องปฏิบัติการ</p>
       </div>
     `;
     return;
@@ -340,14 +340,14 @@ export function renderBookings() {
       <div class="booking-card" style="border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; margin-bottom: 14px; background: white; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px;">
           <div>
-            <span style="font-weight: 800; color: #1e1b4b; font-size: 16px;"><i data-lucide="flask-conical" class="inline-icon"></i> ${escapeHtml(b.room)}</span>
+            <span style="font-weight: var(--type-heading-2-weight); color: #1e1b4b; font-size: 16px;"><i data-lucide="flask-conical" class="inline-icon"></i> ${escapeHtml(b.room)}</span>
             <span style="margin-left: 10px;">${statusBadge}</span>
-            <div style="font-size: 13px; font-weight: 600; color: #716de3; margin-top: 4px;">
+            <div style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #716de3; margin-top: 4px;">
               <i data-lucide="test-tube" class="inline-icon"></i> การทดลอง: ${escapeHtml(b.experimentName || b.purpose || '-')} | ระดับชั้น: ${escapeHtml(b.className || '-')} (${b.studentCount || 0} คน)
             </div>
           </div>
           <div style="text-align: right; font-size: 12px; color: #64748b;">
-            <div style="font-weight: 700; color: #1e293b;"><i data-lucide="calendar" class="inline-icon"></i> ${formatDate(b.date)}</div>
+            <div style="font-weight: var(--type-heading-2-weight); color: #1e293b;"><i data-lucide="calendar" class="inline-icon"></i> ${formatDate(b.date)}</div>
             <div style="font-family: monospace; color: #716de3; margin-top: 2px;"><i data-lucide="clock" class="inline-icon"></i> ${escapeHtml(b.timeSlot || b.slot)}</div>
           </div>
         </div>
@@ -385,10 +385,10 @@ export function renderBookings() {
         <!-- Actions -->
         <div style="display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px;">
           ${canApprove && b.status === 'pending' ? `
-            <button type="button" class="btn btn-sm btn-primary" onclick="window.updateBookingStatus('${escapeHtml(b.id)}', 'approved')" style="padding: 6px 14px; background: #10b981; border: none; color: white; border-radius: 6px; font-weight: 600; cursor: pointer;">
+            <button type="button" class="btn btn-sm btn-primary" onclick="window.updateBookingStatus('${escapeHtml(b.id)}', 'approved')" style="padding: 6px 14px; background: #10b981; border: none; color: white; border-radius: 6px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
               <i data-lucide="check" class="inline-icon"></i> อนุมัติการจอง
             </button>
-            <button type="button" class="btn btn-sm" onclick="window.promptRejectBooking('${escapeHtml(b.id)}')" style="padding: 6px 14px; background: #fee2e2; border: 1px solid #fca5a5; color: #b91c1c; border-radius: 6px; font-weight: 600; cursor: pointer;">
+            <button type="button" class="btn btn-sm" onclick="window.promptRejectBooking('${escapeHtml(b.id)}')" style="padding: 6px 14px; background: #fee2e2; border: 1px solid #fca5a5; color: #b91c1c; border-radius: 6px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
               <i data-lucide="x" class="inline-icon"></i> ไม่อนุมัติ
             </button>
           ` : ''}

@@ -286,30 +286,30 @@ export async function updateDashboardMetrics() {
 
     roleContainer.innerHTML = `
       <div style="margin-top: 24px; padding-top: 20px; border-top: 2px dashed #e2e8f0;">
-        <h2 style="font-size: 18px; font-weight: 800; color: #1e1b4b; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
+        <h2 style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #1e1b4b; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
           <span><i data-lucide="graduation-cap" class="inline-icon"></i> แดชบอร์ดเฉพาะครูผู้สอน (Teacher View)</span>
         </h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 24px;">
           <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0; box-shadow: 0 2px 6px rgba(0,0,0,0.03);">
-            <span style="font-size: 12px; color: #64748b; font-weight: 600;">ห้องแล็บที่ฉันจองไว้</span>
-            <div style="font-size: 28px; font-weight: 800; color: #716de3; margin-top: 4px;">${myBookings.length}</div>
+            <span style="font-size: 12px; color: #64748b; font-weight: var(--type-heading-4-weight);">ห้องแล็บที่ฉันจองไว้</span>
+            <div style="font-size: 28px; font-weight: var(--type-heading-2-weight); color: #716de3; margin-top: 4px;">${myBookings.length}</div>
             <span style="font-size: 11px; color: #10b981;">รวมรายการที่รออนุมัติ</span>
           </div>
           <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0; box-shadow: 0 2px 6px rgba(0,0,0,0.03);">
-            <span style="font-size: 12px; color: #64748b; font-weight: 600;">พัสดุ/สารเคมีที่ฉันยืม</span>
-            <div style="font-size: 28px; font-weight: 800; color: #d97706; margin-top: 4px;">${myLoans.length}</div>
+            <span style="font-size: 12px; color: #64748b; font-weight: var(--type-heading-4-weight);">พัสดุ/สารเคมีที่ฉันยืม</span>
+            <div style="font-size: 28px; font-weight: var(--type-heading-2-weight); color: #d97706; margin-top: 4px;">${myLoans.length}</div>
             <span style="font-size: 11px; color: #64748b;">รอส่งคืนห้องปฏิบัติการ</span>
           </div>
           <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0; box-shadow: 0 2px 6px rgba(0,0,0,0.03);">
-            <span style="font-size: 12px; color: #64748b; font-weight: 600;">คาบสอนปฏิบัติการที่จะมาถึง</span>
-            <div style="font-size: 28px; font-weight: 800; color: #059669; margin-top: 4px;">${upcomingClasses.length}</div>
+            <span style="font-size: 12px; color: #64748b; font-weight: var(--type-heading-4-weight);">คาบสอนปฏิบัติการที่จะมาถึง</span>
+            <div style="font-size: 28px; font-weight: var(--type-heading-2-weight); color: #059669; margin-top: 4px;">${upcomingClasses.length}</div>
             <span style="font-size: 11px; color: #10b981;">รายการจองที่อนุมัติแล้ว</span>
           </div>
         </div>
 
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
           <div style="background: white; border-radius: 12px; padding: 20px; border: 1px solid #e2e8f0;">
-            <h3 style="margin: 0 0 14px 0; font-size: 15px; font-weight: 700; color: #1e1b4b;"><i data-lucide="calendar" class="inline-icon"></i> ห้องปฏิบัติการของฉัน (${myBookings.length})</h3>
+            <h3 style="margin: 0 0 14px 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #1e1b4b;"><i data-lucide="calendar" class="inline-icon"></i> ห้องปฏิบัติการของฉัน (${myBookings.length})</h3>
             ${myBookings.length === 0 ? `
               <div style="text-align: center; padding: 24px; color: #94a3b8; font-size: 13px;">ยังไม่มีรายการจองห้องปฏิบัติการ</div>
             ` : myBookings.slice(0, 5).map(b => `
@@ -326,7 +326,7 @@ export async function updateDashboardMetrics() {
           </div>
 
           <div style="background: white; border-radius: 12px; padding: 20px; border: 1px solid #e2e8f0;">
-            <h3 style="margin: 0 0 14px 0; font-size: 15px; font-weight: 700; color: #1e1b4b;"><i data-lucide="package" class="inline-icon"></i> พัสดุและสารเคมีที่ฉันยืม (${myLoans.length})</h3>
+            <h3 style="margin: 0 0 14px 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #1e1b4b;"><i data-lucide="package" class="inline-icon"></i> พัสดุและสารเคมีที่ฉันยืม (${myLoans.length})</h3>
             ${myLoans.length === 0 ? `
               <div style="text-align: center; padding: 24px; color: #94a3b8; font-size: 13px;">ไม่มีพัสดุค้างส่งคืน</div>
             ` : myLoans.slice(0, 5).map(t => `
@@ -353,34 +353,34 @@ export async function updateDashboardMetrics() {
 
     roleContainer.innerHTML = `
       <div style="margin-top: 24px; padding-top: 20px; border-top: 2px dashed #e2e8f0;">
-        <h2 style="font-size: 18px; font-weight: 800; color: #065f46; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
+        <h2 style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #065f46; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
           <span><i data-lucide="flask-conical" class="inline-icon"></i> แดชบอร์ดเจ้าหน้าที่แล็บ (Staff Operations)</span>
         </h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 24px;">
           <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #fca5a5; background: #fff5f5;">
-            <span style="font-size: 12px; color: #991b1b; font-weight: 600;">สารเคมีหมดอายุ / สต็อกต่ำ</span>
-            <div style="font-size: 28px; font-weight: 800; color: #dc2626; margin-top: 4px;">${expired + lowStock}</div>
+            <span style="font-size: 12px; color: #991b1b; font-weight: var(--type-heading-4-weight);">สารเคมีหมดอายุ / สต็อกต่ำ</span>
+            <div style="font-size: 28px; font-weight: var(--type-heading-2-weight); color: #dc2626; margin-top: 4px;">${expired + lowStock}</div>
             <span style="font-size: 11px; color: #b91c1c;">หมดอายุ: ${expired} | ต่ำกว่าเกณฑ์: ${lowStock}</span>
           </div>
           <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #cbd5e1;">
-            <span style="font-size: 12px; color: #475569; font-weight: 600;">เตรียมการทดลองวันนี้</span>
-            <div style="font-size: 28px; font-weight: 800; color: #68c8e5; margin-top: 4px;">${todayPreps.length}</div>
+            <span style="font-size: 12px; color: #475569; font-weight: var(--type-heading-4-weight);">เตรียมการทดลองวันนี้</span>
+            <div style="font-size: 28px; font-weight: var(--type-heading-2-weight); color: #68c8e5; margin-top: 4px;">${todayPreps.length}</div>
             <span style="font-size: 11px; color: #68c8e5;">รายการจองที่อนุมัติวันนี้</span>
           </div>
           <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #cbd5e1;">
-            <span style="font-size: 12px; color: #475569; font-weight: 600;">คำขอจองห้องรออนุมัติ</span>
-            <div style="font-size: 28px; font-weight: 800; color: #8f8cf0; margin-top: 4px;">${bookings.filter(b => b.status === 'pending').length}</div>
+            <span style="font-size: 12px; color: #475569; font-weight: var(--type-heading-4-weight);">คำขอจองห้องรออนุมัติ</span>
+            <div style="font-size: 28px; font-weight: var(--type-heading-2-weight); color: #8f8cf0; margin-top: 4px;">${bookings.filter(b => b.status === 'pending').length}</div>
             <span style="font-size: 11px; color: #8f8cf0;">รายการที่รออนุมัติ</span>
           </div>
         </div>
 
         <div style="background: white; border-radius: 12px; padding: 20px; border: 1px solid #e2e8f0;">
-          <h3 style="margin: 0 0 14px 0; font-size: 15px; font-weight: 700; color: #0f172a;"><i data-lucide="clipboard-list" class="inline-icon"></i> รายการจองแล็บวันนี้ (Today's Preparation)</h3>
+          <h3 style="margin: 0 0 14px 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #0f172a;"><i data-lucide="clipboard-list" class="inline-icon"></i> รายการจองแล็บวันนี้ (Today's Preparation)</h3>
           ${todayPreps.length === 0 ? `
             <div style="text-align: center; padding: 24px; color: #94a3b8; font-size: 13px;">ไม่มีคลาสแล็บวันนี้</div>
           ` : todayPreps.map(p => `
             <div style="border-bottom: 1px solid #f1f5f9; padding: 10px 0;">
-              <div style="font-weight: 700; color: #1e1b4b;"><i data-lucide="microscope" class="inline-icon"></i> ${escapeHtml(p.room)} (${p.timeSlot || p.slot})</div>
+              <div style="font-weight: var(--type-heading-2-weight); color: #1e1b4b;"><i data-lucide="microscope" class="inline-icon"></i> ${escapeHtml(p.room)} (${p.timeSlot || p.slot})</div>
               <div style="font-size: 12px; color: #475569; margin-top: 2px;">
                 การทดลอง: <strong>${escapeHtml(p.experimentName || p.purpose)}</strong> | ครู: ${escapeHtml(p.teacherName)}
               </div>
@@ -398,23 +398,23 @@ export async function updateDashboardMetrics() {
 
     roleContainer.innerHTML = `
       <div style="margin-top: 24px; padding-top: 20px; border-top: 2px dashed #e2e8f0;">
-        <h2 style="font-size: 18px; font-weight: 800; color: #92400e; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
+        <h2 style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #92400e; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
           <span><i data-lucide="shield" class="inline-icon"></i> แดชบอร์ดผู้ดูแลระบบ (Admin Console)</span>
         </h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 24px;">
           <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0;">
-            <span style="font-size: 12px; color: #64748b; font-weight: 600;">มูลค่าพัสดุในคลังรวม</span>
-            <div style="font-size: 26px; font-weight: 800; color: #047857; margin-top: 4px;">฿${Math.round(totalInventoryValue).toLocaleString()}</div>
+            <span style="font-size: 12px; color: #64748b; font-weight: var(--type-heading-4-weight);">มูลค่าพัสดุในคลังรวม</span>
+            <div style="font-size: 26px; font-weight: var(--type-heading-2-weight); color: #047857; margin-top: 4px;">฿${Math.round(totalInventoryValue).toLocaleString()}</div>
             <span style="font-size: 11px; color: #047857;">พัสดุทั้งหมด ${total} รายการ</span>
           </div>
           <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0;">
-            <span style="font-size: 12px; color: #64748b; font-weight: 600;">ผู้ใช้งานในระบบ</span>
-            <div style="font-size: 26px; font-weight: 800; color: #8f8cf0; margin-top: 4px;">14 คน</div>
+            <span style="font-size: 12px; color: #64748b; font-weight: var(--type-heading-4-weight);">ผู้ใช้งานในระบบ</span>
+            <div style="font-size: 26px; font-weight: var(--type-heading-2-weight); color: #8f8cf0; margin-top: 4px;">14 คน</div>
             <span style="font-size: 11px; color: #8f8cf0;">ครู, จนท. และแอดมิน</span>
           </div>
           <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0;">
-            <span style="font-size: 12px; color: #64748b; font-weight: 600;">คำขอจองห้องปฏิบัติการ</span>
-            <div style="font-size: 26px; font-weight: 800; color: #d97706; margin-top: 4px;">${bookings.filter(b => b.status === 'approved').length} รายการ</div>
+            <span style="font-size: 12px; color: #64748b; font-weight: var(--type-heading-4-weight);">คำขอจองห้องปฏิบัติการ</span>
+            <div style="font-size: 26px; font-weight: var(--type-heading-2-weight); color: #d97706; margin-top: 4px;">${bookings.filter(b => b.status === 'approved').length} รายการ</div>
             <span style="font-size: 11px; color: #d97706;">อนุมัติแล้ว</span>
           </div>
         </div>
@@ -427,23 +427,23 @@ export async function updateDashboardMetrics() {
   const totalInventoryValue = items.reduce((sum, it) => sum + (parseFloat(it.qty || 0) * (parseFloat(it.unitPrice || 120))), 0);
   roleContainer.innerHTML = `
     <div style="margin-top: 24px; padding-top: 20px; border-top: 2px dashed #e2e8f0;">
-      <h2 style="font-size: 18px; font-weight: 800; color: #581c87; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
+      <h2 style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #581c87; margin: 0 0 16px 0; display: flex; align-items: center; gap: 8px;">
         <span><i data-lucide="briefcase" class="inline-icon"></i> แดชบอร์ดผู้บริหาร</span>
       </h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 24px;">
         <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0;">
-          <span style="font-size: 12px; color: #64748b; font-weight: 600;">อัตราการใช้ห้องปฏิบัติการ</span>
-          <div style="font-size: 28px; font-weight: 800; color: #716de3; margin-top: 4px;">78%</div>
+          <span style="font-size: 12px; color: #64748b; font-weight: var(--type-heading-4-weight);">อัตราการใช้ห้องปฏิบัติการ</span>
+          <div style="font-size: 28px; font-weight: var(--type-heading-2-weight); color: #716de3; margin-top: 4px;">78%</div>
           <span style="font-size: 11px; color: #716de3;">จากห้องปฏิบัติการ 8 ห้อง</span>
         </div>
         <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0;">
-          <span style="font-size: 12px; color: #64748b; font-weight: 600;">มูลค่าสินทรัพย์และเคมีภัณฑ์</span>
-          <div style="font-size: 28px; font-weight: 800; color: #047857; margin-top: 4px;">฿${Math.round(totalInventoryValue).toLocaleString()}</div>
+          <span style="font-size: 12px; color: #64748b; font-weight: var(--type-heading-4-weight);">มูลค่าสินทรัพย์และเคมีภัณฑ์</span>
+          <div style="font-size: 28px; font-weight: var(--type-heading-2-weight); color: #047857; margin-top: 4px;">฿${Math.round(totalInventoryValue).toLocaleString()}</div>
           <span style="font-size: 11px; color: #047857;">คำนวณจากจำนวนและราคาต่อหน่วย</span>
         </div>
         <div style="background: white; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0;">
-          <span style="font-size: 12px; color: #64748b; font-weight: 600;">ประเด็นความปลอดภัย / อุบัติเหตุ</span>
-          <div style="font-size: 28px; font-weight: 800; color: #10b981; margin-top: 4px;">0</div>
+          <span style="font-size: 12px; color: #64748b; font-weight: var(--type-heading-4-weight);">ประเด็นความปลอดภัย / อุบัติเหตุ</span>
+          <div style="font-size: 28px; font-weight: var(--type-heading-2-weight); color: #10b981; margin-top: 4px;">0</div>
           <span style="font-size: 11px; color: #10b981;">เดือนนี้</span>
         </div>
       </div>

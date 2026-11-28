@@ -44,7 +44,7 @@
   background: #f2f0ff;
   color: #5145cd;
   font-size: 10px;
-  font-weight: 750;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: 0.045em;
 }
 
@@ -107,7 +107,7 @@
   background: transparent;
   color: #52637d;
   font-size: 12.5px;
-  font-weight: 650;
+  font-weight: var(--type-heading-4-weight);
   transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
 }
 
@@ -210,7 +210,7 @@
 #panel-admin .admin-stat-grid .stat-title {
   color: #65758e;
   font-size: 11.5px;
-  font-weight: 650;
+  font-weight: var(--type-heading-4-weight);
 }
 
 #panel-admin .admin-stat-grid .stat-value {
@@ -762,7 +762,7 @@
 
 #panel-admin .admin-announcement-preview-title {
   font-size: 15px;
-  font-weight: 650;
+  font-weight: var(--type-heading-4-weight);
   line-height: 1.45;
   letter-spacing: 0;
 }

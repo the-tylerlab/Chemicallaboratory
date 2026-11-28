@@ -18,7 +18,7 @@
 .added-toast {
   background: #171c26;
   color: #ffffff;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-family: var(--font-sans);
   font-size: 15px;
   padding: 14px 28px;

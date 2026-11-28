@@ -53,7 +53,7 @@
 }
 
 .booking-slot-time {
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 14px;
   color: var(--text-main);
   display: flex;
@@ -63,7 +63,7 @@
 
 .booking-slot-status {
   font-size: 12px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   padding: 4px 10px;
   border-radius: 20px;
   display: inline-flex;
@@ -162,7 +162,7 @@
   justify-content: center !important;
   gap: 6px !important;
   font-size: 13px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   padding: 0 10px !important;
   border-radius: var(--border-radius-lg, 12px) !important;
   background: #ffffff !important;
@@ -209,7 +209,7 @@
   background: transparent;
   color: var(--text-muted);
   font-size: 13.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   cursor: pointer;
   border-radius: var(--border-radius-lg);
   transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
@@ -227,7 +227,7 @@
   color: #ffffff !important;
   border-color: #0f172a !important;
   box-shadow: 0 4px 14px rgba(15, 23, 42, 0.18) !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
 }
 
 .view-toggle-btn.active svg,
@@ -237,7 +237,7 @@
 
 .log-role-btn {
   font-size: 11.5px !important;
-  font-weight: 500 !important;
+  font-weight: var(--type-caption-weight) !important;
   padding: 0 10px !important;
   height: 32px !important;
   white-space: nowrap !important;
@@ -246,7 +246,7 @@
 }
 
 .log-role-btn.active {
-  font-weight: 650 !important;
+  font-weight: var(--type-heading-4-weight) !important;
 }
 
 /* 2. Interactive Calendar styling */
@@ -272,7 +272,7 @@
 
 .calendar-title {
   font-size: 16px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: var(--text-main);
   margin: 0;
   line-height: 1.2;
@@ -297,7 +297,7 @@
 
 .calendar-weekday {
   text-align: center;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 12px;
   color: var(--text-muted);
   padding: 2px 0 6px;
@@ -351,13 +351,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   font-size: 10.5px;
 }
 
 .day-number {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main);
   margin-bottom: 0;
   line-height: 1;
@@ -376,7 +376,7 @@
 
 .calendar-event-item {
   font-size: 10px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   line-height: 1.35 !important;
   padding: 2px 5px !important;
   border-radius: 4px !important;
@@ -397,7 +397,7 @@
 
 .calendar-event-badge {
   font-size: 10px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   padding: 2px 6px;
   border-radius: 4px;
   white-space: nowrap;
@@ -426,7 +426,7 @@
 
 .calendar-more-badge {
   font-size: 9.5px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: var(--primary-purple);
   text-align: center;
   margin-top: 2px;
@@ -474,13 +474,13 @@
   align-items: center;
   gap: 5px;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #1e293b;
 }
 
 .booking-card-room {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   padding: 2px 8px;
   border-radius: 6px;
   white-space: nowrap;
@@ -488,7 +488,7 @@
 
 .booking-card-purpose {
   font-size: 12.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #0f172a;
   line-height: 1.35;
 }
@@ -517,7 +517,7 @@
 }
 
 .booking-meta-val {
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #334155;
   text-align: right;
   word-break: break-word;
@@ -572,13 +572,13 @@
 
 .cabinet-name {
   font-size: 16px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: var(--text-main);
 }
 
 .cabinet-status-pill {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   padding: 2px 8px;
   border-radius: 9999px;
 }
@@ -618,7 +618,7 @@
 
 .shelf-name {
   font-size: 13px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main);
 }
 
@@ -707,7 +707,7 @@
 
 .booking-stats-title {
   font-size: 17px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   color: var(--text-main, #0f172a);
   letter-spacing: -0.2px;
   margin: 0;
@@ -740,7 +740,7 @@
   border: 1px solid rgba(99, 102, 241, 0.2);
   color: var(--color-ring);
   font-size: 12.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   white-space: nowrap;
   letter-spacing: -0.1px;
 }
@@ -811,7 +811,7 @@
 
 .booking-kpi-label {
   font-size: 11.5px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: var(--text-muted, #64748b);
   white-space: nowrap;
   overflow: hidden;
@@ -820,7 +820,7 @@
 
 .booking-kpi-value {
   font-size: 16px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: var(--text-main, #0f172a);
   line-height: 1.25;
   margin-top: 1px;
@@ -828,7 +828,7 @@
 
 .booking-kpi-value small {
   font-size: 12px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: var(--text-muted, #64748b);
 }
 
@@ -900,7 +900,7 @@
   left: 0;
   top: -10px;
   font-size: 10px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #94a3b8;
   font-variant-numeric: tabular-nums;
   opacity: 0.6;
@@ -947,7 +947,7 @@
   background: #ffffff;
   border: 1px solid #e2e8f0;
   font-size: 11px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   font-variant-numeric: tabular-nums;
   color: #334155;
   margin-bottom: 8px;
@@ -958,7 +958,7 @@
 
 .booking-chart-bar-badge small {
   font-size: 10px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #64748b;
 }
 
@@ -1043,7 +1043,7 @@
 .booking-room-tag {
   display: inline-block;
   font-size: 10px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   padding: 2px 7px;
   border-radius: 6px;
   background: rgba(99, 102, 241, 0.08);
@@ -1054,7 +1054,7 @@
 
 .booking-chart-bar-label {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main, #334155);
   text-align: center;
   white-space: nowrap;
@@ -1070,14 +1070,14 @@
 
 .booking-chart-bar-pct {
   font-size: 11px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #94a3b8;
   font-variant-numeric: tabular-nums;
 }
 
 .booking-chart-col:hover .booking-chart-bar-pct {
   color: #64748b;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
 }
 
 /* Mobile Chart Horizontal Rows */
@@ -1115,7 +1115,7 @@
 
 .booking-chart-row .booking-chart-label {
   font-size: 12.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main, #1e293b);
   white-space: nowrap;
   overflow: hidden;
@@ -1128,13 +1128,13 @@
   align-items: center;
   justify-content: space-between;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main, #334155);
 }
 
 .booking-chart-pct {
   font-size: 11.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--color-primary);
 }
 

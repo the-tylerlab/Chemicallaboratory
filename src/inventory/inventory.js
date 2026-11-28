@@ -263,23 +263,23 @@ export function renderInventoryAlertsBar() {
   const counts = state.inventoryAlerts?.counts || { expired: 0, nearExpiry: 0, lowStock: 0, reorderNeeded: 0, compatibilityAlerts: 0 };
 
   container.innerHTML = `
-    <button class="alert-chip ${state.activeStatusFilter === 'expired' ? 'active' : ''}" onclick="filterByInventoryStatus('${state.activeStatusFilter === 'expired' ? 'all' : 'expired'}')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid ${counts.expired > 0 ? '#fca5a5' : '#e2e8f0'}; background: ${counts.expired > 0 ? '#fee2e2' : '#f8fafc'}; color: ${counts.expired > 0 ? '#b91c1c' : '#64748b'};">
+    <button class="alert-chip ${state.activeStatusFilter === 'expired' ? 'active' : ''}" onclick="filterByInventoryStatus('${state.activeStatusFilter === 'expired' ? 'all' : 'expired'}')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: var(--type-heading-4-weight); cursor: pointer; border: 1px solid ${counts.expired > 0 ? '#fca5a5' : '#e2e8f0'}; background: ${counts.expired > 0 ? '#fee2e2' : '#f8fafc'}; color: ${counts.expired > 0 ? '#b91c1c' : '#64748b'};">
       <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #ef4444;"></span>
       หมดอายุแล้ว: ${counts.expired} รายการ
     </button>
-    <button class="alert-chip ${state.activeStatusFilter === 'near_expiry' ? 'active' : ''}" onclick="filterByInventoryStatus('${state.activeStatusFilter === 'near_expiry' ? 'all' : 'near_expiry'}')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid ${counts.nearExpiry > 0 ? '#fed7aa' : '#e2e8f0'}; background: ${counts.nearExpiry > 0 ? '#ffedd5' : '#f8fafc'}; color: ${counts.nearExpiry > 0 ? '#c2410c' : '#64748b'};">
+    <button class="alert-chip ${state.activeStatusFilter === 'near_expiry' ? 'active' : ''}" onclick="filterByInventoryStatus('${state.activeStatusFilter === 'near_expiry' ? 'all' : 'near_expiry'}')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: var(--type-heading-4-weight); cursor: pointer; border: 1px solid ${counts.nearExpiry > 0 ? '#fed7aa' : '#e2e8f0'}; background: ${counts.nearExpiry > 0 ? '#ffedd5' : '#f8fafc'}; color: ${counts.nearExpiry > 0 ? '#c2410c' : '#64748b'};">
       <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #f97316;"></span>
       ใกล้หมดอายุ (30 วัน): ${counts.nearExpiry} รายการ
     </button>
-    <button class="alert-chip ${state.activeStatusFilter === 'low_stock' ? 'active' : ''}" onclick="filterByInventoryStatus('${state.activeStatusFilter === 'low_stock' ? 'all' : 'low_stock'}')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid ${counts.lowStock > 0 ? '#fde68a' : '#e2e8f0'}; background: ${counts.lowStock > 0 ? '#fef3c7' : '#f8fafc'}; color: ${counts.lowStock > 0 ? '#b45309' : '#64748b'};">
+    <button class="alert-chip ${state.activeStatusFilter === 'low_stock' ? 'active' : ''}" onclick="filterByInventoryStatus('${state.activeStatusFilter === 'low_stock' ? 'all' : 'low_stock'}')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: var(--type-heading-4-weight); cursor: pointer; border: 1px solid ${counts.lowStock > 0 ? '#fde68a' : '#e2e8f0'}; background: ${counts.lowStock > 0 ? '#fef3c7' : '#f8fafc'}; color: ${counts.lowStock > 0 ? '#b45309' : '#64748b'};">
       <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #eab308;"></span>
       สต็อกต่ำกว่าเกณฑ์: ${counts.lowStock} รายการ
     </button>
-    <button class="alert-chip ${state.activeStatusFilter === 'reorder_needed' ? 'active' : ''}" onclick="filterByInventoryStatus('${state.activeStatusFilter === 'reorder_needed' ? 'all' : 'reorder_needed'}')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid #b8e8f5; background: #e7f7fb; color: #438fa9;">
+    <button class="alert-chip ${state.activeStatusFilter === 'reorder_needed' ? 'active' : ''}" onclick="filterByInventoryStatus('${state.activeStatusFilter === 'reorder_needed' ? 'all' : 'reorder_needed'}')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: var(--type-heading-4-weight); cursor: pointer; border: 1px solid #b8e8f5; background: #e7f7fb; color: #438fa9;">
       <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #68c8e5;"></span>
       ถึงจุดสั่งซื้อใหม่ (Reorder): ${counts.reorderNeeded} รายการ
     </button>
-    <button class="alert-chip" onclick="openCompatibilityCheckerModal()" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid #c7d2fe; background: #e5e4ff; color: #716de3;">
+    <button class="alert-chip" onclick="openCompatibilityCheckerModal()" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: var(--type-heading-4-weight); cursor: pointer; border: 1px solid #c7d2fe; background: #e5e4ff; color: #716de3;">
       <i data-lucide="shield-alert" style="width: 13px; height: 13px;"></i>
       ตรวจสอบความเข้ากันได้ของสารเคมี (Safety Matrix)
     </button>
@@ -334,13 +334,13 @@ export function renderItemsTable() {
     const isLow = q > 0 && q <= min;
     const isReorder = q > min && q <= reorderPt;
 
-    let stockBadge = `<span class="badge badge-success" style="font-weight: 600;">${q} ${escapeHtml(item.unit || 'ชิ้น')}</span>`;
+    let stockBadge = `<span class="badge badge-success" style="font-weight: var(--type-heading-4-weight);">${q} ${escapeHtml(item.unit || 'ชิ้น')}</span>`;
     if (isOut) {
-      stockBadge = `<span class="badge badge-danger" style="font-weight: 600;">หมดสต็อก</span>`;
+      stockBadge = `<span class="badge badge-danger" style="font-weight: var(--type-heading-4-weight);">หมดสต็อก</span>`;
     } else if (isLow) {
-      stockBadge = `<span class="badge badge-warning" style="font-weight: 600;">${q} ${escapeHtml(item.unit || 'ชิ้น')} (ใกล้หมด)</span>`;
+      stockBadge = `<span class="badge badge-warning" style="font-weight: var(--type-heading-4-weight);">${q} ${escapeHtml(item.unit || 'ชิ้น')} (ใกล้หมด)</span>`;
     } else if (isReorder) {
-      stockBadge = `<span class="badge" style="background: #e7f7fb; color: #68c8e5; font-weight: 600;">${q} ${escapeHtml(item.unit || 'ชิ้น')} (จุดสั่งซื้อ)</span>`;
+      stockBadge = `<span class="badge" style="background: #e7f7fb; color: #68c8e5; font-weight: var(--type-heading-4-weight);">${q} ${escapeHtml(item.unit || 'ชิ้น')} (จุดสั่งซื้อ)</span>`;
     }
 
     // Expiry check
@@ -353,9 +353,9 @@ export function renderItemsTable() {
       const formatted = formatDate(expStr);
 
       if (isExpired) {
-        expiryHtml = `<span style="color: #ef4444; font-weight: 600;" title="หมดอายุแล้ว"><i data-lucide="alert-triangle" style="width: 12px; height: 12px; display: inline-block; vertical-align: middle;"></i> ${formatted}</span>`;
+        expiryHtml = `<span style="color: #ef4444; font-weight: var(--type-heading-4-weight);" title="หมดอายุแล้ว"><i data-lucide="alert-triangle" style="width: 12px; height: 12px; display: inline-block; vertical-align: middle;"></i> ${formatted}</span>`;
       } else if (isNear) {
-        expiryHtml = `<span style="color: #f97316; font-weight: 600;" title="ใกล้หมดอายุใน 30 วัน">${formatted}</span>`;
+        expiryHtml = `<span style="color: #f97316; font-weight: var(--type-heading-4-weight);" title="ใกล้หมดอายุใน 30 วัน">${formatted}</span>`;
       } else {
         expiryHtml = `<span style="color: #64748b;">${formatted}</span>`;
       }
@@ -366,12 +366,12 @@ export function renderItemsTable() {
         <td style="text-align: center;">
           <input type="checkbox" class="item-batch-checkbox" value="${escapeHtml(item.code)}" ${state.selectedBatchItems.has(item.code) ? 'checked' : ''} onchange="toggleBatchItem('${escapeHtml(item.code)}', this)">
         </td>
-        <td style="font-family: monospace; font-size: 12px; font-weight: 600; color: #8f8cf0;">
+        <td style="font-family: monospace; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #8f8cf0;">
           ${escapeHtml(item.code)}
           ${item.lotNumber || item.lot_number ? `<div style="font-size: 10px; color: #94a3b8;">Lot: ${escapeHtml(item.lotNumber || item.lot_number)}</div>` : ''}
         </td>
         <td>
-          <div style="font-weight: 600; color: #1e293b;">${escapeHtml(item.name)}</div>
+          <div style="font-weight: var(--type-heading-4-weight); color: #1e293b;">${escapeHtml(item.name)}</div>
           <div style="display: flex; gap: 6px; font-size: 11px; color: #64748b; margin-top: 2px;">
             ${item.formula ? `<span style="font-family: monospace; background: #f1f5f9; padding: 1px 4px; border-radius: 4px;">${escapeHtml(item.formula)}</span>` : ''}
             ${item.casNumber || item.cas_number ? `<span>CAS: ${escapeHtml(item.casNumber || item.cas_number)}</span>` : ''}
@@ -455,16 +455,16 @@ export function viewItemDetails(code) {
       <div style="padding: 20px 24px; border-bottom: 1px solid #edf2f7; display: flex; justify-content: space-between; align-items: flex-start; background: #ffffff;">
         <div style="display: flex; flex-direction: column; gap: 8px;">
           <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-            <span style="background: #716de3; color: #ffffff; padding: 3px 9px; border-radius: 6px; font-weight: 700; font-size: 11px; display: inline-flex; align-items: center; gap: 5px; letter-spacing: 0.5px;">
+            <span style="background: #716de3; color: #ffffff; padding: 3px 9px; border-radius: 6px; font-weight: var(--type-heading-2-weight); font-size: 11px; display: inline-flex; align-items: center; gap: 5px; letter-spacing: 0.5px;">
               <i data-lucide="shield-check" style="width: 12px; height: 12px;"></i> MASTER RECORD (L3-L4)
             </span>
-            <span style="font-family: monospace; background: #e5e4ff; color: #716de3; padding: 3px 8px; border-radius: 6px; font-weight: 700; font-size: 13px;">${escapeHtml(item.code)}</span>
-            <span class="category-badge" style="font-size: 12px; color: #475569; background: #f1f5f9; padding: 3px 9px; border-radius: 999px; font-weight: 600;">${escapeHtml(item.category || '-')}</span>
+            <span style="font-family: monospace; background: #e5e4ff; color: #716de3; padding: 3px 8px; border-radius: 6px; font-weight: var(--type-heading-2-weight); font-size: 13px;">${escapeHtml(item.code)}</span>
+            <span class="category-badge" style="font-size: 12px; color: #475569; background: #f1f5f9; padding: 3px 9px; border-radius: 999px; font-weight: var(--type-heading-4-weight);">${escapeHtml(item.category || '-')}</span>
           </div>
           <div>
-            <h2 style="margin: 0; font-size: 19px; color: #0f172a; font-weight: 700; line-height: 1.35;">
+            <h2 style="margin: 0; font-size: 19px; color: #0f172a; font-weight: var(--type-heading-2-weight); line-height: 1.35;">
               ${escapeHtml(item.name)}
-              ${item.formula ? `<span style="font-family: monospace; font-size: 14px; color: #8f8cf0; font-weight: 600; margin-left: 6px;">(${escapeHtml(item.formula)})</span>` : ''}
+              ${item.formula ? `<span style="font-family: monospace; font-size: 14px; color: #8f8cf0; font-weight: var(--type-heading-4-weight); margin-left: 6px;">(${escapeHtml(item.formula)})</span>` : ''}
             </h2>
             <div style="font-size: 12px; color: #64748b; margin-top: 2px;">
               ศูนย์ควบคุมข้อมูลสต็อกขั้นสูง การจัดซื้อ ล็อตสินค้า และพิกัดความปลอดภัยห้องปฏิบัติการ
@@ -484,29 +484,29 @@ export function viewItemDetails(code) {
         <!-- 4 KPI Summary Cards -->
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px;">
           <div class="master-kpi-card highlight">
-            <div style="font-size: 11.5px; color: #438fa9; font-weight: 600;">คงเหลือปัจจุบัน (Stock)</div>
-            <div style="font-size: 20px; font-weight: 800; color: #68c8e5; margin-top: 4px;">
-              ${q} <span style="font-size: 13px; font-weight: 600; color: #438fa9;">${escapeHtml(item.unit || 'ชิ้น')}</span>
+            <div style="font-size: 11.5px; color: #438fa9; font-weight: var(--type-heading-4-weight);">คงเหลือปัจจุบัน (Stock)</div>
+            <div style="font-size: 20px; font-weight: var(--type-heading-2-weight); color: #68c8e5; margin-top: 4px;">
+              ${q} <span style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #438fa9;">${escapeHtml(item.unit || 'ชิ้น')}</span>
             </div>
             <div style="font-size: 10.5px; color: #68c8e5; margin-top: 2px;">อัปเดตเรียลไทม์ในระบบ</div>
           </div>
           <div class="master-kpi-card">
-            <div style="font-size: 11.5px; color: #64748b; font-weight: 600;">เกณฑ์เตือนขั้นต่ำ (Min)</div>
-            <div style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 4px;">
+            <div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-heading-4-weight);">เกณฑ์เตือนขั้นต่ำ (Min)</div>
+            <div style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #0f172a; margin-top: 4px;">
               ${minStock} <span style="font-size: 12px; font-weight: 500; color: #64748b;">${escapeHtml(item.unit || 'ชิ้น')}</span>
             </div>
             <div style="font-size: 10.5px; color: #94a3b8; margin-top: 2px;">จุดแจ้งเตือนห้องแล็บ</div>
           </div>
           <div class="master-kpi-card">
-            <div style="font-size: 11.5px; color: #64748b; font-weight: 600;">จุดสั่งซื้อใหม่ (Reorder)</div>
-            <div style="font-size: 18px; font-weight: 700; color: #716de3; margin-top: 4px;">
+            <div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-heading-4-weight);">จุดสั่งซื้อใหม่ (Reorder)</div>
+            <div style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #716de3; margin-top: 4px;">
               ${reorderPt} <span style="font-size: 12px; font-weight: 500; color: #64748b;">${escapeHtml(item.unit || 'ชิ้น')}</span>
             </div>
             <div style="font-size: 10.5px; color: #94a3b8; margin-top: 2px;">เกณฑ์เปิดใบขอซื้อ (PR)</div>
           </div>
           <div class="master-kpi-card">
-            <div style="font-size: 11.5px; color: #64748b; font-weight: 600;">สต็อกสำรอง (Safety)</div>
-            <div style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 4px;">
+            <div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-heading-4-weight);">สต็อกสำรอง (Safety)</div>
+            <div style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #0f172a; margin-top: 4px;">
               ${safetyStock} <span style="font-size: 12px; font-weight: 500; color: #64748b;">${escapeHtml(item.unit || 'ชิ้น')}</span>
             </div>
             <div style="font-size: 10.5px; color: #94a3b8; margin-top: 2px;">สำรองภาวะฉุกเฉิน</div>
@@ -517,7 +517,7 @@ export function viewItemDetails(code) {
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px;">
           <!-- Left Column: Procurement & Batch Traceability -->
           <div class="master-info-card">
-            <h4 style="margin: 0; font-size: 13.5px; color: #716de3; display: flex; align-items: center; gap: 7px; font-weight: 700; border-bottom: 1.5px solid #eef2f6; padding-bottom: 10px;">
+            <h4 style="margin: 0; font-size: 13.5px; color: #716de3; display: flex; align-items: center; gap: 7px; font-weight: var(--type-heading-2-weight); border-bottom: 1.5px solid #eef2f6; padding-bottom: 10px;">
               <i data-lucide="package-check" style="width: 16px; height: 16px; color: #8f8cf0;"></i>
               <span>การจัดซื้อและล็อตสินค้า (Procurement & Lot)</span>
             </h4>
@@ -545,7 +545,7 @@ export function viewItemDetails(code) {
 
           <!-- Right Column: Location & Safety Matrix -->
           <div class="master-info-card">
-            <h4 style="margin: 0; font-size: 13.5px; color: #716de3; display: flex; align-items: center; gap: 7px; font-weight: 700; border-bottom: 1.5px solid #eef2f6; padding-bottom: 10px;">
+            <h4 style="margin: 0; font-size: 13.5px; color: #716de3; display: flex; align-items: center; gap: 7px; font-weight: var(--type-heading-2-weight); border-bottom: 1.5px solid #eef2f6; padding-bottom: 10px;">
               <i data-lucide="shield-alert" style="width: 16px; height: 16px; color: #ef4444;"></i>
               <span>ตำแหน่งและความปลอดภัย (Location & Safety)</span>
             </h4>
@@ -568,7 +568,7 @@ export function viewItemDetails(code) {
             <div class="master-info-row">
               <span class="master-info-label">กลุ่มสารเคมี SHECU:</span>
               <span class="master-info-value">
-                <span style="background: #e5e4ff; color: #716de3; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: 700;">
+                <span style="background: #e5e4ff; color: #716de3; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: var(--type-heading-2-weight);">
                   ${escapeHtml(item.storageGroup || item.chemicalType || 'General')}
                 </span>
               </span>
@@ -580,7 +580,7 @@ export function viewItemDetails(code) {
               </span>
             </div>
             <div style="margin-top: 6px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
-              <a href="${escapeHtml(sdsSearchUrl)}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; background: #68c8e5; color: #ffffff; text-decoration: none; border-radius: 8px; font-size: 12px; font-weight: 600; box-shadow: 0 2px 4px rgba(2, 132, 199, 0.25);">
+              <a href="${escapeHtml(sdsSearchUrl)}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; background: #68c8e5; color: #ffffff; text-decoration: none; border-radius: 8px; font-size: 12px; font-weight: var(--type-heading-4-weight); box-shadow: 0 2px 4px rgba(2, 132, 199, 0.25);">
                 <i data-lucide="file-text" style="width: 14px; height: 14px;"></i> ดูเอกสารความปลอดภัย (SDS Sheet)
               </a>
             </div>
@@ -628,7 +628,7 @@ export async function openStockMovementsModal(code) {
     <div class="modal-content" style="background: #ffffff; border-radius: 16px; width: 100%; max-width: 680px; max-height: 90vh; overflow-y: auto; padding: 24px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
         <div>
-          <h3 style="margin: 0; font-size: 17px; font-weight: 700; color: #0f172a;"><i data-lucide="history" class="inline-icon"></i> ประวัติการเคลื่อนไหวสต็อก (Stock Movement History)</h3>
+          <h3 style="margin: 0; font-size: 17px; font-weight: var(--type-heading-2-weight); color: #0f172a;"><i data-lucide="history" class="inline-icon"></i> ประวัติการเคลื่อนไหวสต็อก (Stock Movement History)</h3>
           <div style="font-size: 13px; color: #64748b; margin-top: 2px;">${escapeHtml(item.name)} (${escapeHtml(item.code)})</div>
         </div>
         <button onclick="document.getElementById('stockMovementsModal').remove()" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #94a3b8;">&times;</button>
@@ -636,10 +636,10 @@ export async function openStockMovementsModal(code) {
 
       <!-- Quick Action Form -->
       <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; margin-bottom: 20px;">
-        <h4 style="margin: 0 0 12px 0; font-size: 13px; font-weight: 700; color: #334155;">บันทึกการเคลื่อนไหวสต็อกใหม่</h4>
+        <h4 style="margin: 0 0 12px 0; font-size: 13px; font-weight: var(--type-heading-2-weight); color: #334155;">บันทึกการเคลื่อนไหวสต็อกใหม่</h4>
         <form id="recordMovementForm" onsubmit="handleRecordMovementSubmit(event, '${escapeHtml(item.code)}')" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px;">
           <div>
-            <label style="font-size: 11px; font-weight: 600; color: #64748b;">ประเภทการเคลื่อนไหว</label>
+            <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #64748b;">ประเภทการเคลื่อนไหว</label>
             <select name="type" required style="width: 100%; padding: 6px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 13px;">
               <option value="OUT">เบิกใช้ในแล็บ (OUT)</option>
               <option value="IN">รับเข้าสต็อก (IN)</option>
@@ -647,15 +647,15 @@ export async function openStockMovementsModal(code) {
             </select>
           </div>
           <div>
-            <label style="font-size: 11px; font-weight: 600; color: #64748b;">จำนวน (${escapeHtml(item.unit || 'ชิ้น')})</label>
+            <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #64748b;">จำนวน (${escapeHtml(item.unit || 'ชิ้น')})</label>
             <input type="number" step="any" min="0.01" name="quantity" required placeholder="เช่น 1 หรือ 0.5" style="width: 100%; padding: 6px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 13px;">
           </div>
           <div>
-            <label style="font-size: 11px; font-weight: 600; color: #64748b;">เหตุผล / วัตถุประสงค์</label>
+            <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #64748b;">เหตุผล / วัตถุประสงค์</label>
             <input type="text" name="reason" required placeholder="เช่น การทดลอง ม.5/1" style="width: 100%; padding: 6px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 13px;">
           </div>
           <div style="grid-column: span 3; text-align: right; margin-top: 4px;">
-            <button type="submit" class="btn btn-primary" style="padding: 6px 16px; background: #68c8e5; color: white; border: none; border-radius: 6px; font-weight: 600; font-size: 13px; cursor: pointer;">
+            <button type="submit" class="btn btn-primary" style="padding: 6px 16px; background: #68c8e5; color: white; border: none; border-radius: 6px; font-weight: var(--type-heading-4-weight); font-size: 13px; cursor: pointer;">
               บันทึกการเคลื่อนไหว
             </button>
           </div>
@@ -701,9 +701,9 @@ export async function openStockMovementsModal(code) {
             <tr style="border-bottom: 1px solid #f1f5f9;">
               <td style="padding: 8px; color: #64748b; font-size: 12px;">${formatDate(m.created_at || m.createdAt)}</td>
               <td style="padding: 8px;">
-                <span style="font-weight: 600; padding: 2px 6px; border-radius: 4px; font-size: 11px; background: ${m.type === 'IN' ? '#dcfce7; color: #15803d;' : (m.type === 'OUT' ? '#fee2e2; color: #b91c1c;' : '#e5e4ff; color: #716de3;')}">${escapeHtml(m.type)}</span>
+                <span style="font-weight: var(--type-heading-4-weight); padding: 2px 6px; border-radius: 4px; font-size: 11px; background: ${m.type === 'IN' ? '#dcfce7; color: #15803d;' : (m.type === 'OUT' ? '#fee2e2; color: #b91c1c;' : '#e5e4ff; color: #716de3;')}">${escapeHtml(m.type)}</span>
               </td>
-              <td style="padding: 8px; font-weight: 600;">${m.quantity} ${escapeHtml(m.unit || '')}</td>
+              <td style="padding: 8px; font-weight: var(--type-heading-4-weight);">${m.quantity} ${escapeHtml(m.unit || '')}</td>
               <td style="padding: 8px; color: #64748b; font-size: 12px;">${m.previous_quantity || m.previousQuantity || 0} -> ${m.new_quantity || m.newQuantity || 0}</td>
               <td style="padding: 8px; font-size: 12px;">${escapeHtml(m.created_by || m.createdBy || '-')}</td>
               <td style="padding: 8px; font-size: 12px;">${escapeHtml(m.reason || '-')}</td>
@@ -784,29 +784,29 @@ export function openStockAdjustmentModal(code) {
   modal.innerHTML = `
     <div class="modal-content" style="background: #ffffff; border-radius: 16px; width: 100%; max-width: 540px; padding: 24px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h3 style="margin: 0; font-size: 17px; font-weight: 700; color: #0f172a;"><i data-lucide="scale" class="inline-icon"></i> ขอปรับปรุงยอดคงคลัง (Stock Adjustment)</h3>
+        <h3 style="margin: 0; font-size: 17px; font-weight: var(--type-heading-2-weight); color: #0f172a;"><i data-lucide="scale" class="inline-icon"></i> ขอปรับปรุงยอดคงคลัง (Stock Adjustment)</h3>
         <button onclick="document.getElementById('stockAdjustmentModal').remove()" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #94a3b8;">&times;</button>
       </div>
 
       <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; margin-bottom: 16px; font-size: 13px;">
         <div><strong>พัสดุ:</strong> ${escapeHtml(item.name)} (${escapeHtml(item.code)})</div>
-        <div><strong>ยอดในระบบปัจจุบัน:</strong> <span style="font-weight: 700; color: #68c8e5;">${currentQty} ${escapeHtml(item.unit || 'ชิ้น')}</span></div>
+        <div><strong>ยอดในระบบปัจจุบัน:</strong> <span style="font-weight: var(--type-heading-2-weight); color: #68c8e5;">${currentQty} ${escapeHtml(item.unit || 'ชิ้น')}</span></div>
       </div>
 
       <form id="stockAdjustmentForm" onsubmit="handleAdjustmentSubmit(event, '${escapeHtml(item.code)}')">
         <div style="margin-bottom: 12px;">
-          <label style="display: block; font-size: 12px; font-weight: 600; color: #334155; margin-bottom: 4px;">ยอดนับจริงที่ต้องการปรับเป็น (${escapeHtml(item.unit || 'ชิ้น')}):</label>
+          <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #334155; margin-bottom: 4px;">ยอดนับจริงที่ต้องการปรับเป็น (${escapeHtml(item.unit || 'ชิ้น')}):</label>
           <input type="number" step="any" min="0" name="adjustedQuantity" required placeholder="ระบุจำนวนจริงที่นับได้" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 14px;">
         </div>
 
         <div style="margin-bottom: 16px;">
-          <label style="display: block; font-size: 12px; font-weight: 600; color: #334155; margin-bottom: 4px;">เหตุผลในการปรับยอด (Audit Reason):</label>
+          <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #334155; margin-bottom: 4px;">เหตุผลในการปรับยอด (Audit Reason):</label>
           <textarea name="reason" required rows="3" placeholder="ระบุสาเหตุ เช่น ขวดแตกเสียหาย, สารระเหยตกค้าง, ตรวจนับสต็อกประจำภาคเรียน" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px; font-family: inherit;"></textarea>
         </div>
 
         <div style="display: flex; justify-content: flex-end; gap: 8px;">
           <button type="button" onclick="document.getElementById('stockAdjustmentModal').remove()" style="padding: 8px 16px; border-radius: 8px; border: 1px solid #cbd5e1; background: #ffffff; cursor: pointer; font-size: 13px;">ยกเลิก</button>
-          <button type="submit" class="btn btn-primary" style="padding: 8px 20px; background: #0f172a; color: #ffffff; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 13px;">
+          <button type="submit" class="btn btn-primary" style="padding: 8px 20px; background: #0f172a; color: #ffffff; border: none; border-radius: 8px; font-weight: var(--type-heading-4-weight); cursor: pointer; font-size: 13px;">
             ${canApprove ? 'ส่งคำขอปรับยอด' : 'ส่งคำขออนุมัติปรับยอด'}
           </button>
         </div>
@@ -1035,7 +1035,7 @@ export async function openQRCodeModal(code) {
             <i data-lucide="tag" style="width: 17px; height: 17px;"></i>
           </span>
           <div>
-            <h3 style="margin: 0; font-size: 15.5px; font-weight: 700; color: #0f172a; line-height: 1.2;">พิมพ์ป้ายรหัสพัสดุ (Asset QR Label)</h3>
+            <h3 style="margin: 0; font-size: 15.5px; font-weight: var(--type-heading-2-weight); color: #0f172a; line-height: 1.2;">พิมพ์ป้ายรหัสพัสดุ (Asset QR Label)</h3>
             <div style="font-size: 11px; color: #64748b; margin-top: 2px;">รูปแบบมาตรฐานห้องปฏิบัติการเคมีและเครื่องมือวิทยาศาสตร์</div>
           </div>
         </div>
@@ -1048,7 +1048,7 @@ export async function openQRCodeModal(code) {
       </div>
 
       <div class="modal-body">
-        <div style="font-size: 12px; font-weight: 600; color: #475569; display: flex; align-items: center; justify-content: space-between;">
+        <div style="font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; display: flex; align-items: center; justify-content: space-between;">
           <span style="display: flex; align-items: center; gap: 5px;">
             <i data-lucide="eye" style="width: 14px; height: 14px; color: #8f8cf0;"></i>
             <span>ตัวอย่างป้ายพัสดุ (Print Preview)</span>
@@ -1065,7 +1065,7 @@ export async function openQRCodeModal(code) {
         <button type="button" class="btn btn-secondary modal-footer-btn" onclick="document.getElementById('qrAssetModal').remove()" style="padding: 7px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 500;">
           ปิด
         </button>
-        <button type="button" class="btn btn-primary modal-footer-btn modal-btn-primary" onclick="printAssetLabel()" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 18px; border-radius: 8px; font-size: 12.5px; font-weight: 600; background: #0f172a; color: #ffffff;">
+        <button type="button" class="btn btn-primary modal-footer-btn modal-btn-primary" onclick="printAssetLabel()" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 18px; border-radius: 8px; font-size: 12.5px; font-weight: var(--type-heading-4-weight); background: #0f172a; color: #ffffff;">
           <i data-lucide="printer" style="width: 14px; height: 14px;"></i>
           <span>สั่งพิมพ์ป้ายนี้ (Print Label)</span>
         </button>
@@ -1149,7 +1149,7 @@ export function printAssetLabel() {
             top: 4px !important;
             left: 5px !important;
             font-size: 11px !important;
-            font-weight: 800 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1 !important;
           }
@@ -1173,7 +1173,7 @@ export function printAssetLabel() {
           }
           .asset-label-cabinet {
             font-size: 16px !important;
-            font-weight: 900 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1.1 !important;
             margin: 0 0 3px 0 !important;
@@ -1184,7 +1184,7 @@ export function printAssetLabel() {
             padding: 2px 7px !important;
             border-radius: 999px !important;
             font-size: 9px !important;
-            font-weight: 800 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #ffffff !important;
             text-transform: uppercase !important;
             letter-spacing: 0.03em !important;
@@ -1202,14 +1202,14 @@ export function printAssetLabel() {
           }
           .asset-label-coord-label {
             font-size: 8px !important;
-            font-weight: 700 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #64748b !important;
             text-transform: uppercase !important;
             line-height: 1 !important;
           }
           .asset-label-coord-value {
             font-size: 15px !important;
-            font-weight: 900 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1.15 !important;
             margin-top: 2px !important;
@@ -1226,7 +1226,7 @@ export function printAssetLabel() {
           }
           .asset-label-item-name {
             font-size: 13px !important;
-            font-weight: 800 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1.2 !important;
             margin: 0 !important;
@@ -1239,7 +1239,7 @@ export function printAssetLabel() {
           }
           .asset-label-item-qty {
             font-size: 15px !important;
-            font-weight: 900 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1.1 !important;
             margin: 0 !important;
@@ -1247,7 +1247,7 @@ export function printAssetLabel() {
           .asset-label-item-id {
             font-size: 9px !important;
             font-family: monospace !important;
-            font-weight: 600 !important;
+            font-weight: var(--type-heading-4-weight) !important;
             color: #64748b !important;
             margin-top: 2px !important;
           }
@@ -1287,7 +1287,7 @@ export function openCompatibilityCheckerModal() {
   modal.innerHTML = `
     <div class="modal-content" style="background: #ffffff; border-radius: 16px; width: 100%; max-width: 580px; padding: 24px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h3 style="margin: 0; font-size: 17px; font-weight: 700; color: #0f172a;"><i data-lucide="shield-check" class="inline-icon"></i> ตรวจสอบความเข้ากันได้ของสารเคมี (Safety Matrix)</h3>
+        <h3 style="margin: 0; font-size: 17px; font-weight: var(--type-heading-2-weight); color: #0f172a;"><i data-lucide="shield-check" class="inline-icon"></i> ตรวจสอบความเข้ากันได้ของสารเคมี (Safety Matrix)</h3>
         <button onclick="document.getElementById('compatibilityModal').remove()" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #94a3b8;">&times;</button>
       </div>
 
@@ -1297,7 +1297,7 @@ export function openCompatibilityCheckerModal() {
 
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px;">
         <div>
-          <label style="font-size: 12px; font-weight: 600; color: #334155; margin-bottom: 4px; display: block;">สารเคมี A หรือ กลุ่ม:</label>
+          <label style="font-size: 12px; font-weight: var(--type-heading-4-weight); color: #334155; margin-bottom: 4px; display: block;">สารเคมี A หรือ กลุ่ม:</label>
           <select id="compatGroupA" onchange="runLiveCompatibilityCheck()" style="width: 100%; padding: 8px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
             <option value="Acids">Acids (กรด)</option>
             <option value="Bases">Bases (เบส)</option>
@@ -1308,7 +1308,7 @@ export function openCompatibilityCheckerModal() {
           </select>
         </div>
         <div>
-          <label style="font-size: 12px; font-weight: 600; color: #334155; margin-bottom: 4px; display: block;">สารเคมี B หรือ กลุ่ม:</label>
+          <label style="font-size: 12px; font-weight: var(--type-heading-4-weight); color: #334155; margin-bottom: 4px; display: block;">สารเคมี B หรือ กลุ่ม:</label>
           <select id="compatGroupB" onchange="runLiveCompatibilityCheck()" style="width: 100%; padding: 8px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
             <option value="Bases">Bases (เบส)</option>
             <option value="Acids">Acids (กรด)</option>
@@ -1326,7 +1326,7 @@ export function openCompatibilityCheckerModal() {
       </div>
 
       <div style="text-align: right;">
-        <button class="btn btn-primary" onclick="document.getElementById('compatibilityModal').remove()" style="padding: 8px 20px; background: #0f172a; color: #ffffff; border: none; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;">
+        <button class="btn btn-primary" onclick="document.getElementById('compatibilityModal').remove()" style="padding: 8px 20px; background: #0f172a; color: #ffffff; border: none; border-radius: 8px; font-size: 13px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
           ปิด
         </button>
       </div>

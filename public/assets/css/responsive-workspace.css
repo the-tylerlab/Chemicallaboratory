@@ -137,7 +137,7 @@
   color: inherit;
   font-family: var(--font-sans, 'IBM Plex Sans Thai', sans-serif);
   font-size: 15px;
-  font-weight: 650;
+  font-weight: var(--type-heading-4-weight);
   line-height: 1.45;
   letter-spacing: 0;
 }
@@ -396,7 +396,7 @@
   background: #ffffff !important;
   color: #111827 !important;
   font-size: 14px !important;
-  font-weight: 650 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   font-variant-numeric: tabular-nums;
   box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.04);
   box-sizing: border-box !important;
@@ -492,7 +492,7 @@
 #panel-purchase-orders .budget-cart-copy .stat-title {
   color: #64748b;
   font-size: 12px;
-  font-weight: 650;
+  font-weight: var(--type-heading-4-weight);
   line-height: 1.4;
 }
 
@@ -532,7 +532,7 @@
 #panel-purchase-orders .budget-stat-value-container .stat-value {
   color: #111827;
   font-size: clamp(24px, 2.4vw, 30px);
-  font-weight: 750;
+  font-weight: var(--type-heading-2-weight);
   line-height: 1.15;
   letter-spacing: -0.035em;
   font-variant-numeric: tabular-nums;
@@ -577,7 +577,7 @@
   gap: 6px;
   color: #64748b;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   line-height: 1.4;
 }
 
@@ -608,7 +608,7 @@
 #panel-purchase-orders .budget-breakdown-value > span:last-child {
   color: #94a3b8;
   font-size: 11px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   letter-spacing: 0;
 }
 
@@ -672,7 +672,7 @@
   gap: 5px;
   color: #111827;
   font-size: 20px;
-  font-weight: 750;
+  font-weight: var(--type-heading-2-weight);
   line-height: 1.15;
   font-variant-numeric: tabular-nums;
 }
@@ -681,7 +681,7 @@
 #panel-purchase-orders .budget-cart-hint {
   color: #94a3b8;
   font-size: 11px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
 }
 
 #panel-purchase-orders .budget-cart-arrow {
@@ -756,7 +756,7 @@
 #panel-purchase-orders .budget-breakdown-value > span:last-child {
   color: #94a3b8;
   font-size: 13px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   letter-spacing: 0;
 }
 
@@ -1231,7 +1231,7 @@
 #panel-purchase-orders .budget-breakdown-label {
   color: #64748b;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   line-height: 1.4;
 }
 

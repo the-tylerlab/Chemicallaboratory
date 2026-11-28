@@ -17,7 +17,7 @@
   display: inline-flex;
   align-items: center;
   font-size: 11px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   padding: 2.5px 8px;
@@ -31,7 +31,7 @@
   height: 38px;
   padding: 0 12px;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -50,7 +50,7 @@
   background-color: #ffffff !important;
   color: var(--text-main, #0f172a) !important;
   font-size: 13px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   cursor: pointer !important;
   transition: all 0.15s ease !important;
   box-sizing: border-box !important;
@@ -93,7 +93,7 @@
 
 .po-pill-label {
   font-size: 12.5px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: var(--text-muted, #64748b);
   white-space: nowrap;
 }
@@ -104,7 +104,7 @@
   line-height: 26px;
   padding: 0 4px;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: var(--text-main, #0f172a);
   text-align: center;
   background-color: #f1f5f9;
@@ -135,7 +135,7 @@
   line-height: 26px;
   padding: 0 16px 0 6px;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: var(--text-main, #0f172a);
   background-color: #f1f5f9;
   border: 1px solid transparent;
@@ -169,7 +169,7 @@
   align-items: center !important;
   justify-content: center !important;
   font-size: 13.5px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   border-radius: var(--border-radius-md) !important;
   box-sizing: border-box !important;
 }
@@ -313,7 +313,7 @@
   padding: 8px 18px;
   border-radius: 9999px;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-muted, #64748b);
   cursor: pointer;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
@@ -335,7 +335,7 @@
 
 .po-pill-badge {
   font-size: 11px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   padding: 2px 7px;
   border-radius: 9999px;
   line-height: 1;
@@ -474,7 +474,7 @@
 
 .po-prompt-title {
   font-size: 20px;
-  font-weight: 750;
+  font-weight: var(--type-heading-2-weight);
   color: #171717;
   letter-spacing: -0.015em;
   margin: 0;
@@ -524,7 +524,7 @@
 
 .po-ctx-label {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #475569;
   white-space: nowrap;
 }
@@ -537,7 +537,7 @@
   line-height: normal !important;
   text-align: center;
   font-size: 12px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   color: var(--color-ring) !important;
   border: 1px solid #cbd5e1 !important;
   border-radius: 9999px !important;
@@ -570,7 +570,7 @@
   width: auto !important;
   padding: 0 20px 0 8px !important;
   font-size: 12px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   color: var(--color-ring) !important;
   border: 1px solid #cbd5e1 !important;
   border-radius: 9999px !important;
@@ -617,7 +617,7 @@
   height: 36px !important;
   padding: 0 15px !important;
   font-size: 13px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   border-radius: 9999px !important;
   border: 1px solid #e2e8f0 !important;
   background: #ffffff !important;
@@ -641,7 +641,7 @@
   background: #e5e4ff !important;
   border-color: #c2c0f7 !important;
   color: var(--color-ring) !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   box-shadow: 0 2px 6px rgba(109, 40, 217, 0.14) !important;
 }
 
@@ -703,7 +703,7 @@
   border: 1px solid #e5e5e5;
   border-radius: 9999px;
   font-size: 12.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #334155;
   cursor: pointer;
   box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
@@ -733,7 +733,7 @@
   border-color: #c2c0f7 !important;
   color: var(--color-ring) !important;
   box-shadow: 0 2px 6px rgba(109, 40, 217, 0.16) !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
 }
 
 .quick-prompt-tag.active i,
@@ -758,12 +758,12 @@
 /* Executive Financial Summary Pills in Order List Dock */
 .po-fin-pill {
   cursor: default;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #475569;
 }
 
 .po-fin-pill strong {
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #0f172a;
 }
 
@@ -781,7 +781,7 @@
 .po-fin-pill.po-grand-pill strong {
   color: var(--color-primary);
   font-size: 13px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
 }
 
 /* Upper Tier Inside Content */
@@ -815,7 +815,7 @@
 
 .po-card-header-left .card-title {
   font-size: 15px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: var(--text-main, #0f172a);
   margin: 0;
   white-space: nowrap;
@@ -823,7 +823,7 @@
 
 .po-count-pill {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   padding: 2px 8px;
   border-radius: 9999px;
   background: var(--accent-blue-light);
@@ -842,7 +842,7 @@
 .po-net-total-input {
   background-color: #f8fafc !important;
   color: var(--color-primary) !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   font-size: 15px !important;
   border-color: #e5e4ff !important;
   cursor: default !important;
@@ -855,7 +855,7 @@
   padding: 8px 12px;
   font-size: 12px;
   color: #64748b;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
 }
 
 /* Draft Panel */
@@ -912,12 +912,12 @@
 
 .po-draft-total-label {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #9a3412;
 }
 
 .po-draft-total-value {
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #c2410c;
   font-size: 13.5px;
   font-variant-numeric: tabular-nums;
@@ -929,7 +929,7 @@
   justify-content: center !important;
   height: 38px !important;
   border-radius: 8px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   display: inline-flex !important;
   align-items: center !important;
   gap: 8px !important;
@@ -1048,7 +1048,7 @@
   -webkit-appearance: none !important;
   -moz-appearance: none !important;
   color: #1e293b !important;
-  font-weight: 500 !important;
+  font-weight: var(--type-caption-weight) !important;
   cursor: pointer;
   box-sizing: border-box !important;
   white-space: nowrap;
@@ -1125,7 +1125,7 @@
 .purchase-orders-table th {
   background: #f8fafc;
   color: #475569;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   padding: 7px 4px !important;
   border-bottom: 1px solid #e2e8f0;
   font-size: 11px !important;
@@ -1156,14 +1156,14 @@
 .po-cell-code {
   font-family: monospace;
   font-size: 10.5px !important;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #475569;
   white-space: nowrap;
 }
 
 .po-cell-name {
   font-size: 11.5px !important;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #0f172a;
   line-height: 1.3;
   overflow: hidden;
@@ -1180,7 +1180,7 @@
 .po-cell-qty {
   font-variant-numeric: tabular-nums;
   font-size: 11.5px !important;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   white-space: nowrap;
 }
 
@@ -1192,7 +1192,7 @@
 .po-discount-tag {
   display: inline-block;
   font-size: 10px !important;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #059669;
   background: #ecfdf5;
   padding: 1px 3px !important;
@@ -1203,7 +1203,7 @@
 .po-cell-net {
   font-variant-numeric: tabular-nums;
   font-size: 11.5px !important;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: var(--text-main, #0f172a);
   white-space: nowrap;
 }
@@ -1261,7 +1261,7 @@
 .po-pagination-info {
   font-size: 11.5px;
   color: #64748b;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
 }
 
 .po-pagination-controls {
@@ -1281,7 +1281,7 @@
   background: #ffffff;
   color: #475569;
   font-size: 11.5px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   cursor: pointer;
   transition: all 0.15s ease;
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.02);
@@ -1302,7 +1302,7 @@
 
 .po-page-indicator {
   font-size: 11.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #334155;
   padding: 0 4px;
   white-space: nowrap;
@@ -1618,7 +1618,7 @@
     flex: 0 1 auto;
     color: #64748b;
     font-size: 11px;
-    font-weight: 600;
+    font-weight: var(--type-heading-4-weight);
     text-align: left;
   }
 
@@ -1697,7 +1697,7 @@
   padding: 4px 12px;
   border-radius: 999px;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   white-space: nowrap;
   transition: all 0.2s ease;
 }
@@ -1820,7 +1820,7 @@
 .forecast-code-pill {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #475569;
   background-color: #f1f5f9;
   border: 1px solid #e2e8f0;
@@ -1831,7 +1831,7 @@
 
 .forecast-name {
   font-size: 14.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main);
   line-height: 1.4;
   word-break: break-word;
@@ -1864,7 +1864,7 @@
 }
 
 .forecast-chip strong {
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
 }
 
 .forecast-chip.chip-danger {
@@ -1898,7 +1898,7 @@
   align-items: center;
   gap: 5px;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   padding: 3px 10px;
   border-radius: 999px;
   white-space: nowrap;
@@ -1937,7 +1937,7 @@
   padding: 7px 14px;
   border-radius: 999px;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -2000,7 +2000,7 @@ body.dark-mode .forecast-loc-line {
 
 .cabinet-detail-name {
   font-size: 13.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main);
   text-align: left;
 }
@@ -2084,7 +2084,7 @@ body.dark-mode .forecast-loc-line {
 
 .cabinet-map-filter-title {
   font-size: 13.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main);
   display: inline-flex;
   align-items: center;
@@ -2266,7 +2266,7 @@ body.dark-mode .forecast-loc-line {
 
   #confirmDeleteModal .modal-title {
     font-size: 18px !important;
-    font-weight: 700 !important;
+    font-weight: var(--type-heading-2-weight) !important;
   }
 
   #confirmDeleteModal .modal-close-btn {
@@ -2468,7 +2468,7 @@ body.dark-mode .forecast-loc-line {
     max-height: 44px !important;
     line-height: normal !important;
     font-size: 11.5px !important;
-    font-weight: 500 !important;
+    font-weight: var(--type-caption-weight) !important;
     padding: 0 16px 0 7px !important;
     border-radius: 10px !important;
     border: 1px solid var(--border-color) !important;
@@ -2583,7 +2583,7 @@ body.dark-mode .forecast-loc-line {
 
   .calendar-day-cell .day-number {
     font-size: 11px !important;
-    font-weight: 600 !important;
+    font-weight: var(--type-heading-4-weight) !important;
     line-height: 1 !important;
   }
 
@@ -2597,12 +2597,12 @@ body.dark-mode .forecast-loc-line {
     align-items: center !important;
     justify-content: center !important;
     font-size: 9.5px !important;
-    font-weight: 700 !important;
+    font-weight: var(--type-heading-2-weight) !important;
   }
 
   .calendar-weekday {
     font-size: 11px !important;
-    font-weight: 600 !important;
+    font-weight: var(--type-heading-4-weight) !important;
     padding-bottom: 4px !important;
   }
 
@@ -2660,7 +2660,7 @@ body.dark-mode .forecast-loc-line {
 .nfpa-val {
   position: absolute;
   font-family: var(--font-sans);
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   text-align: center;
   line-height: 1;
 }

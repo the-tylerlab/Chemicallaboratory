@@ -40,7 +40,7 @@
 
 .ask-main-title {
   font-size: 26px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #0f172a;
   letter-spacing: -0.02em;
   margin: 0;
@@ -63,7 +63,7 @@
   border-radius: 9999px;
   padding: 4px 12px;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #64748b;
   cursor: pointer;
   transition: all 0.15s ease;
@@ -162,7 +162,7 @@
 .ask-content-assistant strong,
 .ask-content-assistant b {
   color: #0f172a;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
 }
 
 .ask-content-assistant a {
@@ -184,7 +184,7 @@
   border-radius: 9999px;
   padding: 7px 16px;
   font-size: 13px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #1e293b;
   cursor: pointer;
   transition: all 0.15s ease;

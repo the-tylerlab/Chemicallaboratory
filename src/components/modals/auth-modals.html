@@ -13,7 +13,7 @@
         <i data-lucide="lock" style="width: 28px; height: 28px; color: #111827;"></i>
       </div>
       
-      <h2 style="font-size: 20px; font-weight: 700; color: #111827; margin-bottom: 8px; font-family: inherit;">ไม่สามารถเข้าถึงโปรเจกต์นี้ได้</h2>
+      <h2 style="font-size: 20px; font-weight: var(--type-heading-2-weight); color: #111827; margin-bottom: 8px; font-family: inherit;">ไม่สามารถเข้าถึงโปรเจกต์นี้ได้</h2>
       <p style="font-size: 14px; color: #6b7280; line-height: 1.5; margin-bottom: 24px; padding: 0 10px;">
         คุณไม่มีสิทธิ์เข้าถึงโปรเจกต์นี้ กรุณาขอสิทธิ์จากผู้ดูแล
       </p>
@@ -146,16 +146,16 @@
 
       <!-- User Profile Header Card (Avatar + Info) -->
       <div style="padding: 0 24px; margin-top: -32px; display: flex; align-items: flex-end; gap: 14px; position: relative;">
-        <div id="modalProfileAvatar" style="width: 60px; height: 60px; border-radius: 50%; background: #8f8cf0; color: #ffffff; font-size: 20px; font-weight: 700; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(143, 140, 240, 0.25); border: 3.5px solid #ffffff; flex-shrink: 0;">
+        <div id="modalProfileAvatar" style="width: 60px; height: 60px; border-radius: 50%; background: #8f8cf0; color: #ffffff; font-size: 20px; font-weight: var(--type-heading-2-weight); display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(143, 140, 240, 0.25); border: 3.5px solid #ffffff; flex-shrink: 0;">
           วด
         </div>
         <div style="flex: 1; min-width: 0; padding-bottom: 2px;">
-          <h3 id="modalProfileName" style="margin: 0; font-size: 17px; font-weight: 700; color: #0f172a; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+          <h3 id="modalProfileName" style="margin: 0; font-size: 17px; font-weight: var(--type-heading-2-weight); color: #0f172a; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
             ม.วงศกร ด้วงเกลี้ยง
           </h3>
           <div style="display: flex; align-items: center; gap: 6px; margin-top: 5px; flex-wrap: wrap;">
-            <span id="modalProfileRoleBadge" class="badge-role badge-role-l3" style="background: #e5e4ff; color: #716de3; border: 1px solid #d8d6fb; font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 12px;">L3 ผู้ดูแลระบบ</span>
-            <span id="modalProfileDept" style="font-size: 11.5px; color: #64748b; font-weight: 500;">กลุ่มสาระการเรียนรู้วิทยาศาสตร์</span>
+            <span id="modalProfileRoleBadge" class="badge-role badge-role-l3" style="background: #e5e4ff; color: #716de3; border: 1px solid #d8d6fb; font-size: 11px; font-weight: var(--type-heading-4-weight); padding: 2px 9px; border-radius: 12px;">L3 ผู้ดูแลระบบ</span>
+            <span id="modalProfileDept" style="font-size: 11.5px; color: #64748b; font-weight: var(--type-caption-weight);">กลุ่มสาระการเรียนรู้วิทยาศาสตร์</span>
           </div>
         </div>
       </div>
@@ -164,26 +164,26 @@
       <div class="modal-body" style="padding: 18px 26px 26px 26px; max-height: 65vh; overflow-y: auto;">
         <!-- Account Details Box -->
         <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 13px 15px; margin-bottom: 16px;">
-          <div style="font-size: 11.5px; font-weight: 700; color: #334155; margin-bottom: 9px; display: flex; align-items: center; gap: 6px;">
+          <div style="font-size: 11.5px; font-weight: var(--type-heading-2-weight); color: #334155; margin-bottom: 9px; display: flex; align-items: center; gap: 6px;">
             <i data-lucide="user-check" style="width: 14px; height: 14px; color: #8f8cf0;"></i>
             <span>ข้อมูลบัญชีผู้ใช้งาน</span>
           </div>
           <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; font-size: 12.5px;">
             <div>
               <span style="color: #64748b; font-size: 11px; display: block; margin-bottom: 2px;">รหัสผู้ใช้</span>
-              <span id="modalProfileId" style="font-weight: 600; color: #1e293b;">-</span>
+              <span id="modalProfileId" style="font-weight: var(--type-heading-4-weight); color: #1e293b;">-</span>
             </div>
             <div>
               <span style="color: #64748b; font-size: 11px; display: block; margin-bottom: 2px;">อีเมลติดต่อ</span>
-              <span id="modalProfileEmail" style="font-weight: 600; color: #1e293b; word-break: break-all;">-</span>
+              <span id="modalProfileEmail" style="font-weight: var(--type-heading-4-weight); color: #1e293b; word-break: break-all;">-</span>
             </div>
             <div>
               <span style="color: #64748b; font-size: 11px; display: block; margin-bottom: 2px;">ห้องปฏิบัติการที่รับผิดชอบ</span>
-              <span id="modalProfileRooms" style="font-weight: 600; color: #1e293b;">ทุกห้องปฏิบัติการ</span>
+              <span id="modalProfileRooms" style="font-weight: var(--type-heading-4-weight); color: #1e293b;">ทุกห้องปฏิบัติการ</span>
             </div>
             <div>
               <span style="color: #64748b; font-size: 11px; display: block; margin-bottom: 2px;">สถานะการใช้งาน</span>
-              <span id="modalProfileStatus" style="font-weight: 600; color: #059669; display: inline-flex; align-items: center; gap: 5px;">
+              <span id="modalProfileStatus" style="font-weight: var(--type-heading-4-weight); color: #059669; display: inline-flex; align-items: center; gap: 5px;">
                 <span style="width: 6px; height: 6px; border-radius: 50%; background: #10b981; display: inline-block;"></span>
                 เข้าสู่ระบบอยู่ (Active)
               </span>
@@ -193,12 +193,12 @@
 
         <!-- Role Permissions & Privileges -->
         <div>
-          <div style="font-size: 11.5px; font-weight: 700; color: #334155; margin-bottom: 9px; display: flex; align-items: center; justify-content: space-between;">
+          <div style="font-size: 11.5px; font-weight: var(--type-heading-2-weight); color: #334155; margin-bottom: 9px; display: flex; align-items: center; justify-content: space-between;">
             <div style="display: flex; align-items: center; gap: 6px;">
               <i data-lucide="shield-check" style="width: 14px; height: 14px; color: #8f8cf0;"></i>
               <span>สิทธิ์การใช้งานที่ได้รับ</span>
             </div>
-            <span style="font-size: 10.5px; color: #64748b; font-weight: 500;">ตามระดับสิทธิ์</span>
+            <span style="font-size: 10.5px; color: #64748b; font-weight: var(--type-caption-weight);">ตามระดับสิทธิ์</span>
           </div>
           <div id="modalProfilePermissionsList" style="display: flex; flex-direction: column; gap: 5px;">
             <!-- Generated dynamically -->

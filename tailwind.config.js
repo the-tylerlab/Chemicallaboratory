@@ -62,6 +62,13 @@ module.exports = {
         inter: ['Inter', 'sans-serif'],
         mono: ['var(--font-code)', 'Geist Mono', 'monospace'],
       },
+      fontWeight: {
+        normal: '400',
+        medium: '500',
+        semibold: '550',
+        bold: '600',
+        extrabold: '600',
+      },
       boxShadow: {
         xs: 'var(--shadow-xs)',
         sm: 'var(--shadow-sm)',

@@ -7,7 +7,7 @@
             <i data-lucide="alert-triangle" style="width: 22px; height: 22px; color: #dc2626;"></i>
           </div>
           <div>
-            <h2 class="modal-title" style="margin: 0; font-size: 17px; font-weight: 700; color: #0f172a;">ยืนยันการลบพื้นที่ทำงาน</h2>
+            <h2 class="modal-title" style="margin: 0; font-size: 17px; font-weight: var(--type-heading-2-weight); color: #0f172a;">ยืนยันการลบพื้นที่ทำงาน</h2>
             <p style="margin: 2px 0 0; font-size: 12.5px; color: #64748b;">การกระทำนี้จะล้างข้อมูลทั้งหมดในระบบอย่างถาวร</p>
           </div>
         </div>
@@ -22,7 +22,7 @@
         <div style="display: flex; gap: 12px; margin-bottom: 6px; background: #fff5f5; padding: 14px 16px; border: 1px solid #fed7d7; border-left: 4px solid #ef4444; border-radius: 10px;">
           <i data-lucide="alert-octagon" style="width: 20px; height: 20px; color: #dc2626; flex-shrink: 0; margin-top: 2px;"></i>
           <div>
-            <div style="font-weight: 700; color: #991b1b; font-size: 13.5px;">คำเตือนสำคัญ: ข้อมูลจะไม่สามารถกู้คืนได้!</div>
+            <div style="font-weight: var(--type-heading-2-weight); color: #991b1b; font-size: 13.5px;">คำเตือนสำคัญ: ข้อมูลจะไม่สามารถกู้คืนได้!</div>
             <div style="font-size: 12.5px; color: #7f1d1d; margin-top: 4px; line-height: 1.55;">
               รายการสารเคมี ครุภัณฑ์ ประวัติเบิก-จ่าย และข้อมูลการจองห้องแล็บทั้งหมดจะถูกลบออกจากระบบอย่างสมบูรณ์ เพื่อความปลอดภัยโปรด <strong>กดปุ่มค้างไว้ (Hold to delete)</strong> เพื่อยืนยัน
             </div>
@@ -30,7 +30,7 @@
         </div>
       </div>
       <div class="modal-footer" style="padding: 16px 24px; background: #f8fafc; border-top: 1px solid #e2e8f0; display: flex; justify-content: flex-end; gap: 10px; align-items: center;">
-        <button type="button" class="btn btn-secondary" onclick="document.getElementById('dangerZoneModalWorkspace').style.display='none'" style="height: 42px; padding: 0 18px; border: 1px solid #cbd5e1; border-radius: 10px; background: white; color: #475569; font-weight: 600; font-size: 13.5px; cursor: pointer;">ยกเลิก</button>
+        <button type="button" class="btn btn-secondary" onclick="document.getElementById('dangerZoneModalWorkspace').style.display='none'" style="height: 42px; padding: 0 18px; border: 1px solid #cbd5e1; border-radius: 10px; background: white; color: #475569; font-weight: var(--type-heading-4-weight); font-size: 13.5px; cursor: pointer;">ยกเลิก</button>
         <button type="button" class="btn-hold-to-confirm" id="dangerZoneHoldBtn">
           <span class="hold-label-base">
             <i data-lucide="trash-2" style="width: 15px; height: 15px;"></i>
@@ -68,7 +68,7 @@
       gap: 12px;
       border-radius: 8px;
       color: var(--text-main);
-      font-weight: 500;
+      font-weight: var(--type-caption-weight);
       transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
     }
     .admin-menu-item i { width: 18px; height: 18px; color: var(--text-muted); transition: color 0.2s; }
@@ -79,7 +79,7 @@
     .admin-menu-item.active { 
       background: rgba(109, 40, 217, 0.08); 
       color: var(--primary-purple); 
-      font-weight: 600;
+      font-weight: var(--type-heading-4-weight);
     }
     .admin-menu-item.active i { color: var(--primary-purple); }
     
@@ -123,7 +123,7 @@
     <div class="chatbot-fab-content">
       <div class="chatbot-fab-headline">
         <span class="chatbot-fab-title">ถาม Stoki AI</span>
-        <span class="chatbot-fab-badge" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: #ffffff; font-size: 10px; font-weight: 700; padding: 1.5px 7px; border-radius: 9999px; white-space: nowrap; flex-shrink: 0;">Coming Soon</span>
+        <span class="chatbot-fab-badge" style="background: linear-gradient(135deg, #f59e0b, #d97706); color: #ffffff; font-size: 10px; font-weight: var(--type-heading-2-weight); padding: 1.5px 7px; border-radius: 9999px; white-space: nowrap; flex-shrink: 0;">Coming Soon</span>
       </div>
       <span class="chatbot-fab-subtitle">ระบบกำลังพัฒนา</span>
     </div>
@@ -174,7 +174,7 @@
         <div style="flex: 1;">
           <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 4px;">
             <strong style="font-size: 14px; color: #92400e;">ระบบผู้ช่วย AI อยู่ระหว่างการพัฒนา</strong>
-            <span style="font-size: 10.5px; font-weight: 700; padding: 1px 7px; border-radius: 9999px; background: #f59e0b; color: white;">Coming Soon</span>
+            <span style="font-size: 10.5px; font-weight: var(--type-heading-2-weight); padding: 1px 7px; border-radius: 9999px; background: #f59e0b; color: white;">Coming Soon</span>
           </div>
           <p style="font-size: 12.5px; color: #78350f; margin: 0; line-height: 1.5;">
             ฟังก์ชันแชทบอทกำลังอยู่ระหว่างการพัฒนา เพื่ออัปเกรดฐานข้อมูลและความปลอดภัยในการให้คำปรึกษาทางห้องแล็บ
@@ -318,7 +318,7 @@
         <div class="chatbot-footer-caption">
           <div class="chatbot-caption-item">
             <i data-lucide="sparkles" class="caption-sparkle-icon" style="color: #d97706;"></i>
-            <span style="color: #b45309; font-weight: 600;">Coming Soon</span>
+            <span style="color: #b45309; font-weight: var(--type-heading-4-weight);">Coming Soon</span>
           </div>
           <span class="chatbot-caption-dot">•</span>
           <div class="chatbot-caption-item">

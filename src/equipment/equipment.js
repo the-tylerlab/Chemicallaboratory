@@ -129,7 +129,7 @@ export async function openEquipmentModal(code) {
         <div class="modal-header" style="background: #1e1b4b; color: #fff; padding: 20px 24px;">
           <div>
             <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.8px; opacity: 0.8;">Equipment Master Card</span>
-            <h3 style="margin: 4px 0 0 0; font-size: 18px; font-weight: 700; color: #fff;">${escapeHtml(asset.name)}</h3>
+            <h3 style="margin: 4px 0 0 0; font-size: 18px; font-weight: var(--type-heading-2-weight); color: #fff;">${escapeHtml(asset.name)}</h3>
             <span style="font-family: monospace; font-size: 12px; color: #a5b4fc;">Code: ${escapeHtml(asset.code)} | Asset ID: ${escapeHtml(asset.assetId)}</span>
           </div>
           <button type="button" class="btn-close-modal" onclick="window.closeEquipmentModal()" aria-label="ปิดหน้าต่าง" title="ปิดหน้าต่าง"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
@@ -144,15 +144,15 @@ export async function openEquipmentModal(code) {
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px;">
               <span style="font-size: 11px; color: #64748b;">Serial Number</span>
-              <div style="font-family: monospace; font-weight: 600; color: #334155; margin-top: 4px;">${escapeHtml(asset.serialNumber)}</div>
+              <div style="font-family: monospace; font-weight: var(--type-heading-4-weight); color: #334155; margin-top: 4px;">${escapeHtml(asset.serialNumber)}</div>
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px;">
               <span style="font-size: 11px; color: #64748b;">ตำแหน่งจัดเก็บ</span>
-              <div style="font-weight: 600; color: #334155; margin-top: 4px;">${escapeHtml(asset.location.room)} / ${escapeHtml(asset.location.cabinet)}</div>
+              <div style="font-weight: var(--type-heading-4-weight); color: #334155; margin-top: 4px;">${escapeHtml(asset.location.room)} / ${escapeHtml(asset.location.cabinet)}</div>
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px;">
               <span style="font-size: 11px; color: #64748b;">วันหมดอายุประกัน (Warranty)</span>
-              <div style="font-weight: 600; color: #059669; margin-top: 4px;"><i data-lucide="calendar" class="inline-icon"></i> ${formatDate(asset.warrantyExpiry)}</div>
+              <div style="font-weight: var(--type-heading-4-weight); color: #059669; margin-top: 4px;"><i data-lucide="calendar" class="inline-icon"></i> ${formatDate(asset.warrantyExpiry)}</div>
             </div>
           </div>
 
@@ -170,7 +170,7 @@ export async function openEquipmentModal(code) {
           </div>
 
           <!-- Borrow / Usage History -->
-          <h4 style="margin: 20px 0 8px 0; font-size: 14px; font-weight: 700; color: #1e293b;">ประวัติการยืม-คืนและการใช้งาน (${historyLogs.length})</h4>
+          <h4 style="margin: 20px 0 8px 0; font-size: 14px; font-weight: var(--type-heading-2-weight); color: #1e293b;">ประวัติการยืม-คืนและการใช้งาน (${historyLogs.length})</h4>
           <div style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; max-height: 180px; overflow-y: auto;">
             <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
               <thead style="background: #f1f5f9; color: #475569; position: sticky; top: 0;">
@@ -198,14 +198,14 @@ export async function openEquipmentModal(code) {
         </div>
 
         <div class="modal-footer" style="padding: 14px 24px; background: #f8fafc; border-top: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center;">
-          <button type="button" class="btn" onclick="window.openEquipmentQRModal('${asset.code}')" style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;">
+          <button type="button" class="btn" onclick="window.openEquipmentQRModal('${asset.code}')" style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
             <i data-lucide="printer" class="inline-icon"></i> พิมพ์ฉลาก QR Code
           </button>
           <div style="display: flex; gap: 8px;">
-            <button type="button" class="btn" onclick="window.openRepairModal('${asset.code}', '${escapeHtml(asset.name)}')" style="background: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;">
+            <button type="button" class="btn" onclick="window.openRepairModal('${asset.code}', '${escapeHtml(asset.name)}')" style="background: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
               <i data-lucide="alert-triangle" class="inline-icon"></i> แจ้งเครื่องมือชำรุด/ส่งซ่อม
             </button>
-            <button type="button" class="btn" onclick="window.openMaintenanceModal('${asset.code}', '${escapeHtml(asset.assetId)}')" style="background: #8f8cf0; color: white; border: none; padding: 8px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;">
+            <button type="button" class="btn" onclick="window.openMaintenanceModal('${asset.code}', '${escapeHtml(asset.assetId)}')" style="background: #8f8cf0; color: white; border: none; padding: 8px 16px; border-radius: 8px; font-size: 13px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
               <i data-lucide="wrench" class="inline-icon"></i> บันทึกการบำรุงรักษา
             </button>
           </div>
@@ -237,17 +237,17 @@ export function openRepairModal(itemCode, itemName) {
     <div class="modal-dialog" style="max-width: 520px;">
       <div class="modal-content" style="border-radius: 16px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.18);">
         <div class="modal-header" style="background: #b91c1c; color: white; padding: 18px 24px;">
-          <h3 style="margin: 0; font-size: 16px; font-weight: 700;"><i data-lucide="alert-triangle" class="inline-icon"></i> แจ้งเครื่องมือชำรุด / ส่งซ่อม (Report Repair)</h3>
+          <h3 style="margin: 0; font-size: 16px; font-weight: var(--type-heading-2-weight);"><i data-lucide="alert-triangle" class="inline-icon"></i> แจ้งเครื่องมือชำรุด / ส่งซ่อม (Report Repair)</h3>
           <button type="button" class="btn-close-modal" onclick="window.closeRepairModal()" aria-label="ปิดหน้าต่าง" title="ปิดหน้าต่าง"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
         </div>
         <form id="formEquipmentRepair" onsubmit="window.submitEquipmentRepair(event)" style="padding: 20px;">
           <input type="hidden" name="itemCode" value="${escapeHtml(itemCode)}">
           <div style="margin-bottom: 12px;">
-            <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">รายการอุปกรณ์</label>
+            <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">รายการอุปกรณ์</label>
             <input type="text" value="${escapeHtml(itemName)} (${itemCode})" readonly style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; font-size: 13px;">
           </div>
           <div style="margin-bottom: 12px;">
-            <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">ระดับความเร่งด่วน</label>
+            <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">ระดับความเร่งด่วน</label>
             <select name="priority" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
               <option value="medium">ปานกลาง (Medium)</option>
               <option value="high">เร่งด่วน มีคลาสเรียนสัปดาห์นี้ (High)</option>
@@ -256,12 +256,12 @@ export function openRepairModal(itemCode, itemName) {
             </select>
           </div>
           <div style="margin-bottom: 16px;">
-            <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">อาการที่ชำรุด หรือข้อขัดข้อง <span style="color: red;">*</span></label>
+            <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">อาการที่ชำรุด หรือข้อขัดข้อง <span style="color: red;">*</span></label>
             <textarea name="issueDescription" required rows="4" placeholder="ระบุอาการชำรุด เช่น หน้าจอไม่แสดงผล, อุณหภูมิไม่คงที่, สายไฟชำรุด..." style="width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;"></textarea>
           </div>
           <div style="display: flex; justify-content: flex-end; gap: 8px;">
             <button type="button" onclick="window.closeRepairModal()" style="padding: 8px 16px; border: 1px solid #cbd5e1; background: #fff; border-radius: 8px; cursor: pointer;">ยกเลิก</button>
-            <button type="submit" style="padding: 8px 18px; background: #b91c1c; color: white; border: none; border-radius: 8px; font-weight: 600; cursor: pointer;">ส่งรายงานแจ้งซ่อม</button>
+            <button type="submit" style="padding: 8px 18px; background: #b91c1c; color: white; border: none; border-radius: 8px; font-weight: var(--type-heading-4-weight); cursor: pointer;">ส่งรายงานแจ้งซ่อม</button>
           </div>
         </form>
       </div>
@@ -322,14 +322,14 @@ export function openMaintenanceModal(itemCode, assetId) {
     <div class="modal-dialog" style="max-width: 520px;">
       <div class="modal-content" style="border-radius: 16px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.18);">
         <div class="modal-header" style="background: #716de3; color: white; padding: 18px 24px;">
-          <h3 style="margin: 0; font-size: 16px; font-weight: 700;"><i data-lucide="wrench" class="inline-icon"></i> บันทึกการบำรุงรักษา / สอบเทียบ (Maintenance & Calibration)</h3>
+          <h3 style="margin: 0; font-size: 16px; font-weight: var(--type-heading-2-weight);"><i data-lucide="wrench" class="inline-icon"></i> บันทึกการบำรุงรักษา / สอบเทียบ (Maintenance & Calibration)</h3>
           <button type="button" class="btn-close-modal" onclick="window.closeMaintenanceModal()" aria-label="ปิดหน้าต่าง" title="ปิดหน้าต่าง"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
         </div>
         <form id="formEquipmentMaint" onsubmit="window.submitEquipmentMaintenance(event)" style="padding: 20px;">
           <input type="hidden" name="itemCode" value="${escapeHtml(itemCode)}">
           <input type="hidden" name="assetId" value="${escapeHtml(assetId || '')}">
           <div style="margin-bottom: 12px;">
-            <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">ประเภทการดำเนินการ</label>
+            <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">ประเภทการดำเนินการ</label>
             <select name="type" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
               <option value="maintenance">บำรุงรักษาตามรอบ (Preventive Maintenance)</option>
               <option value="calibration">สอบเทียบความเที่ยงตรง (Calibration)</option>
@@ -339,31 +339,31 @@ export function openMaintenanceModal(itemCode, assetId) {
           </div>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;">
             <div>
-              <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">ช่างผู้ดำเนินการ / บริษัท</label>
+              <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">ช่างผู้ดำเนินการ / บริษัท</label>
               <input type="text" name="technician" placeholder="เช่น บจก. สอบเทียบสากล" required style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
             </div>
             <div>
-              <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">ค่าใช้จ่าย (บาท)</label>
+              <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">ค่าใช้จ่าย (บาท)</label>
               <input type="number" name="cost" value="0" min="0" step="any" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
             </div>
           </div>
           <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;">
             <div>
-              <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">เลขที่ใบรับรอง (Certificate No.)</label>
+              <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">เลขที่ใบรับรอง (Certificate No.)</label>
               <input type="text" name="certificateUrl" placeholder="เช่น CERT-2026-CAL-102" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
             </div>
             <div>
-              <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">วันครบกำหนดรอบถัดไป</label>
+              <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">วันครบกำหนดรอบถัดไป</label>
               <input type="date" name="nextDueDate" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
             </div>
           </div>
           <div style="margin-bottom: 16px;">
-            <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">บันทึกผลการทดสอบ / หมายเหตุ</label>
+            <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">บันทึกผลการทดสอบ / หมายเหตุ</label>
             <textarea name="notes" rows="3" placeholder="เช่น ผลการทดสอบผ่านเกณฑ์ ISO/IEC 17025..." style="width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;"></textarea>
           </div>
           <div style="display: flex; justify-content: flex-end; gap: 8px;">
             <button type="button" onclick="window.closeMaintenanceModal()" style="padding: 8px 16px; border: 1px solid #cbd5e1; background: #fff; border-radius: 8px; cursor: pointer;">ยกเลิก</button>
-            <button type="submit" style="padding: 8px 18px; background: #716de3; color: white; border: none; border-radius: 8px; font-weight: 600; cursor: pointer;">บันทึกการบำรุงรักษา</button>
+            <button type="submit" style="padding: 8px 18px; background: #716de3; color: white; border: none; border-radius: 8px; font-weight: var(--type-heading-4-weight); cursor: pointer;">บันทึกการบำรุงรักษา</button>
           </div>
         </form>
       </div>
@@ -436,14 +436,14 @@ export async function openEquipmentQRModal(code) {
       <div class="modal-overlay" onclick="window.closeEquipmentQRModal()"></div>
       <div class="modal-dialog" style="max-width: 400px; text-align: center;">
         <div class="modal-content" style="border-radius: 16px; padding: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.18);">
-          <h3 style="margin: 0 0 4px 0; font-size: 16px; font-weight: 700;">ฉลากครุภัณฑ์และอุปกรณ์</h3>
+          <h3 style="margin: 0 0 4px 0; font-size: 16px; font-weight: var(--type-heading-2-weight);">ฉลากครุภัณฑ์และอุปกรณ์</h3>
           <p style="font-size: 12px; color: #64748b; margin: 0 0 16px 0;">SCIPORTAL-EQ-V2 Standard</p>
           <div id="equipmentQrContainer" style="display: flex; justify-content: center; margin: 16px 0; padding: 16px; background: #fff; border: 2px dashed #cbd5e1; border-radius: 12px;"></div>
-          <div style="font-family: monospace; font-size: 14px; font-weight: 700; color: #312e81;">${escapeHtml(data.summary.assetId)}</div>
-          <div style="font-size: 13px; font-weight: 600; color: #1e293b; margin-top: 4px;">${escapeHtml(data.summary.name)}</div>
+          <div style="font-family: monospace; font-size: 14px; font-weight: var(--type-heading-2-weight); color: #312e81;">${escapeHtml(data.summary.assetId)}</div>
+          <div style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #1e293b; margin-top: 4px;">${escapeHtml(data.summary.name)}</div>
           <div style="font-size: 11px; color: #64748b; margin-top: 4px;">ตำแหน่ง: ${escapeHtml(data.summary.location)}</div>
           <div style="display: flex; gap: 8px; justify-content: center; margin-top: 20px;">
-            <button type="button" onclick="window.print()" style="padding: 8px 16px; background: #716de3; color: white; border: none; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;"><i data-lucide="printer" class="inline-icon"></i> สั่งพิมพ์ฉลาก</button>
+            <button type="button" onclick="window.print()" style="padding: 8px 16px; background: #716de3; color: white; border: none; border-radius: 8px; font-size: 13px; font-weight: var(--type-heading-4-weight); cursor: pointer;"><i data-lucide="printer" class="inline-icon"></i> สั่งพิมพ์ฉลาก</button>
             <button type="button" onclick="window.closeEquipmentQRModal()" style="padding: 8px 16px; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 13px; cursor: pointer;">ปิด</button>
           </div>
         </div>
@@ -508,7 +508,7 @@ export function batchPrintQR() {
         body { font-family: 'IBM Plex Sans Thai', sans-serif; margin: 20px; color: #1e293b; }
         .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
         .label-card { border: 1px dashed #cbd5e1; padding: 12px; border-radius: 8px; text-align: center; page-break-inside: avoid; }
-        .code { font-family: monospace; font-size: 13px; font-weight: bold; margin-top: 6px; color: #716de3; }
+        .code { font-family: monospace; font-size: 13px; font-weight: var(--type-heading-2-weight); margin-top: 6px; color: #716de3; }
         .name { font-size: 12px; margin-top: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .loc { font-size: 10px; color: #64748b; margin-top: 2px; }
         @media print {

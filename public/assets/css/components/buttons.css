@@ -19,7 +19,7 @@
   background-color: #fef2f2;
   color: #dc2626;
   padding: 0 18px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 13.5px;
   outline: none;
   transition: transform 0.15s cubic-bezier(0.23, 1, 0.32, 1),

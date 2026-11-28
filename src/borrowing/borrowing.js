@@ -156,20 +156,20 @@ export function openReturnModal(txId) {
     <div class="modal-dialog" style="max-width: 520px;">
       <div class="modal-content" style="border-radius: 16px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.18);">
         <div class="modal-header" style="background: #059669; color: white; padding: 18px 24px;">
-          <h3 style="margin: 0; font-size: 16px; font-weight: 700;"><i data-lucide="package-check" style="width: 18px; height: 18px; vertical-align: middle; margin-right: 6px;"></i>ตรวจรับคืนพัสดุ / สารเคมี (Return Inspection)</h3>
+          <h3 style="margin: 0; font-size: 16px; font-weight: var(--type-heading-2-weight);"><i data-lucide="package-check" style="width: 18px; height: 18px; vertical-align: middle; margin-right: 6px;"></i>ตรวจรับคืนพัสดุ / สารเคมี (Return Inspection)</h3>
           <button type="button" class="btn-close-modal" onclick="window.closeReturnModal()" aria-label="ปิดหน้าต่าง" title="ปิดหน้าต่าง"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
         </div>
         <form id="formReturnItem" onsubmit="window.submitItemReturn(event)" style="padding: 20px;">
           <input type="hidden" name="txId" value="${escapeHtml(tx.id)}">
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; margin-bottom: 16px;">
-            <div style="font-weight: 700; color: #1e293b; font-size: 14px;">${escapeHtml(tx.itemName)}</div>
+            <div style="font-weight: var(--type-heading-2-weight); color: #1e293b; font-size: 14px;">${escapeHtml(tx.itemName)}</div>
             <div style="font-size: 12px; color: #64748b; margin-top: 2px;">
               รหัส: ${escapeHtml(tx.itemCode)} | จำนวน: <strong>${tx.quantity} ${escapeHtml(tx.unit || 'ชิ้น')}</strong> | ผู้ยืม: <strong>${escapeHtml(tx.borrower)}</strong>
             </div>
           </div>
 
           <div style="margin-bottom: 14px;">
-            <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">สภาพของพัสดุขณะรับคืน <span style="color: red;">*</span></label>
+            <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">สภาพของพัสดุขณะรับคืน <span style="color: red;">*</span></label>
             <select name="condition" id="returnConditionSelect" onchange="window.handleReturnConditionChange(this.value)" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
               <option value="สมบูรณ์">สมบูรณ์ เรียบร้อย (Good Condition)</option>
               <option value="ชำรุดเล็กน้อย">ชำรุดเล็กน้อย ยังใช้งานได้ (Minor Damage)</option>
@@ -180,18 +180,18 @@ export function openReturnModal(txId) {
           </div>
 
           <div id="damageFineSection" style="display: none; background: #fef2f2; border: 1px solid #fecaca; border-radius: 8px; padding: 12px; margin-bottom: 14px;">
-            <label style="display: block; font-size: 12px; font-weight: 600; color: #991b1b; margin-bottom: 4px;">ค่าปรับหรือค่าชดเชยความเสียหาย (บาท)</label>
+            <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #991b1b; margin-bottom: 4px;">ค่าปรับหรือค่าชดเชยความเสียหาย (บาท)</label>
             <input type="number" name="damageFine" value="0" min="0" step="any" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #fca5a5; font-size: 13px;">
           </div>
 
           <div style="margin-bottom: 16px;">
-            <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">หมายเหตุการรับคืน</label>
+            <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">หมายเหตุการรับคืน</label>
             <textarea name="damageNotes" rows="3" placeholder="ระบุรายละเอียดเพิ่มเติม (ถ้ามี)" style="width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;"></textarea>
           </div>
 
           <div style="display: flex; justify-content: flex-end; gap: 8px;">
             <button type="button" onclick="window.closeReturnModal()" style="padding: 8px 16px; border: 1px solid #cbd5e1; background: #fff; border-radius: 8px; cursor: pointer;">ยกเลิก</button>
-            <button type="submit" style="padding: 8px 18px; background: #059669; color: white; border: none; border-radius: 8px; font-weight: 600; cursor: pointer;">ยืนยันการรับคืน</button>
+            <button type="submit" style="padding: 8px 18px; background: #059669; color: white; border: none; border-radius: 8px; font-weight: var(--type-heading-4-weight); cursor: pointer;">ยืนยันการรับคืน</button>
           </div>
         </form>
       </div>
@@ -306,14 +306,14 @@ export function renderTransactions() {
 
     return `
       <tr>
-        <td style="font-family: monospace; font-size: 12px; color: #8f8cf0; font-weight: 700;">${isL3L4 ? escapeHtml(t.id) : '-'}</td>
-        <td style="font-weight: 600; color: #1e293b;">
+        <td style="font-family: monospace; font-size: 12px; color: #8f8cf0; font-weight: var(--type-heading-2-weight);">${isL3L4 ? escapeHtml(t.id) : '-'}</td>
+        <td style="font-weight: var(--type-heading-4-weight); color: #1e293b;">
           ${escapeHtml(t.itemName)}
           <span style="display: block; font-size: 11px; color: #64748b; font-family: monospace;">${escapeHtml(t.itemCode)}</span>
         </td>
-        <td style="font-weight: 600;">${t.quantity} ${escapeHtml(t.unit || 'ชิ้น')}</td>
+        <td style="font-weight: var(--type-heading-4-weight);">${t.quantity} ${escapeHtml(t.unit || 'ชิ้น')}</td>
         <td>
-          <div style="font-weight: 600; color: #334155;">${escapeHtml(t.borrower)}</div>
+          <div style="font-weight: var(--type-heading-4-weight); color: #334155;">${escapeHtml(t.borrower)}</div>
           <span style="font-size: 11px; color: #64748b;">${escapeHtml(t.teacherId || '-')}</span>
         </td>
         <td>
@@ -323,7 +323,7 @@ export function renderTransactions() {
         <td>${statusBadge}</td>
         <td>
           ${!isReturned && canManageReturns ? `
-            <button class="btn btn-sm" onclick="window.openReturnModal('${escapeHtml(t.id)}')" style="padding: 5px 12px; background: #059669; color: white; border: none; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer;">
+            <button class="btn btn-sm" onclick="window.openReturnModal('${escapeHtml(t.id)}')" style="padding: 5px 12px; background: #059669; color: white; border: none; border-radius: 6px; font-size: 12px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
               คืนพัสดุ
             </button>
           ` : (isReturned ? `<span style="font-size: 11px; color: #64748b;">${formatDate(t.returnDate)}</span>` : '-')}

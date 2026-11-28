@@ -18,7 +18,7 @@
 .form-panel-header h2,
 .content-header h2 {
   font-size: 15px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main);
   margin-bottom: 8px;
 }
@@ -123,7 +123,7 @@
 
 .transaction-card-title {
   font-size: 13px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main);
   transition: color var(--transition-normal);
 }
@@ -195,7 +195,7 @@
 .form-label,
 label {
   font-size: 13.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #1e293b;
   margin-bottom: 6px;
   display: block;
@@ -323,7 +323,7 @@ input:focus, select:focus, textarea:focus {
 .location-subbox-title {
   grid-column: span 3;
   font-size: 12.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--primary-purple);
   display: flex;
   align-items: center;
@@ -347,7 +347,7 @@ input:focus, select:focus, textarea:focus {
 .safety-subbox-title {
   grid-column: span 2;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: var(--accent-red);
   display: inline-flex;
   align-items: center;
@@ -373,7 +373,7 @@ input:focus, select:focus, textarea:focus {
   align-items: center !important;
   gap: 8px !important;
   font-size: 12px !important;
-  font-weight: 500 !important;
+  font-weight: var(--type-caption-weight) !important;
   cursor: pointer !important;
   padding: 6px 10px !important;
   background: #ffffff !important;
@@ -405,7 +405,7 @@ input:focus, select:focus, textarea:focus {
   border-color: var(--accent-red) !important;
   background-color: rgba(239, 68, 68, 0.06) !important;
   box-shadow: 0 2px 8px rgba(239, 68, 68, 0.1) !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   color: var(--accent-red) !important;
 }
 
@@ -436,7 +436,7 @@ input:focus, select:focus, textarea:focus {
   gap: 8px;
   padding: 10px 18px;
   font-size: 13.5px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   border-radius: var(--border-radius-md);
   transition-property: background-color, color, border-color, box-shadow, opacity, transform, scale;
   transition-duration: 150ms;
@@ -477,7 +477,7 @@ input:focus, select:focus, textarea:focus {
   color: #ffffff !important;
   border: 1px solid #0f172a !important;
   border-radius: 999px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   box-shadow: 0 4px 14px rgba(15, 23, 42, 0.16) !important;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
@@ -487,7 +487,7 @@ input:focus, select:focus, textarea:focus {
   color: #0f172a !important;
   border: 1px solid #e2e8f0 !important;
   border-radius: 999px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04) !important;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
@@ -515,7 +515,7 @@ input:focus, select:focus, textarea:focus {
   color: #ffffff !important;
   border: 1px solid #059669 !important;
   border-radius: 999px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   box-shadow: 0 4px 14px rgba(5, 150, 105, 0.22) !important;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
@@ -533,7 +533,7 @@ input:focus, select:focus, textarea:focus {
   color: #ffffff !important;
   border: 1px solid #dc2626 !important;
   border-radius: 999px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   box-shadow: 0 4px 14px rgba(220, 38, 38, 0.22) !important;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
@@ -635,7 +635,7 @@ input:focus, select:focus, textarea:focus {
 
 .custom-select-trigger-text.has-value {
   color: var(--text-main);
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
 }
 
 .custom-select-chevron {
@@ -768,7 +768,7 @@ input:focus, select:focus, textarea:focus {
 
 .custom-opt-name {
   font-size: 13.5px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: var(--text-main);
   line-height: 1.5;
 }
@@ -789,7 +789,7 @@ input:focus, select:focus, textarea:focus {
 }
 
 .custom-opt-qty {
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
 }
 
 .custom-select-no-results {

@@ -41,7 +41,7 @@
 #helpSafetyModal .help-modal-header .modal-title {
   color: var(--text-main);
   font-size: 18px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   line-height: 1.3;
   letter-spacing: -0.02em;
 }
@@ -118,7 +118,7 @@
   color: var(--text-muted);
   font-family: inherit;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   text-align: start;
   appearance: none;
 }
@@ -192,7 +192,7 @@
   padding: 10px 13px;
   color: var(--text-main);
   font-size: 15px;
-  font-weight: 650;
+  font-weight: var(--type-heading-4-weight);
   line-height: 1.4;
 }
 

@@ -63,7 +63,7 @@
                 <p style="font-size: 12.5px; color: #64748b; margin: 0 0 12px 0; line-height: 1.5;">
                   บุคคลทั่วไปสามารถตรวจสอบตารางความว่างของห้องแล็บได้ หากต้องการบันทึกการจองห้องปฏิบัติการ กรุณาเข้าสู่ระบบด้วย Teacher ID
                 </p>
-                <button type="button" class="btn btn-primary" onclick="openLoginModal()" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 18px; font-size: 12.5px; font-weight: 600; background: var(--primary-purple); border: none; border-radius: 8px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.25);">
+                <button type="button" class="btn btn-primary" onclick="openLoginModal()" style="display: inline-flex; align-items: center; gap: 6px; padding: 8px 18px; font-size: 12.5px; font-weight: var(--type-heading-4-weight); background: var(--primary-purple); border: none; border-radius: 8px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.25);">
                   <i data-lucide="log-in" style="width: 14px; height: 14px;"></i>
                   <span>เข้าสู่ระบบเพื่อจองห้อง</span>
                 </button>
@@ -73,7 +73,7 @@
                 <div class="form-row-2" style="margin-top: 14px; gap: 14px;">
                   <div class="form-group" style="margin-bottom: 0;">
                     <label for="bookingGradeLevel" class="form-label">ระดับชั้นเรียนของนักเรียนที่เข้าใช้งาน <span style="color: var(--accent-red);">*</span></label>
-                    <select id="bookingGradeLevel" class="form-control" required style="font-weight: 500;">
+                    <select id="bookingGradeLevel" class="form-control" required style="font-weight: var(--type-caption-weight);">
                       <option value="" disabled selected>-- เลือกระดับชั้นเรียน --</option>
                       <optgroup label="มัธยมศึกษาตอนปลาย">
                         <option value="ม.4/1">ม.4/1</option>
@@ -125,7 +125,7 @@
                     <label for="bookingStudentCount" class="form-label">จำนวนนักเรียนที่เข้าใช้งานทั้งหมด <span style="color: var(--accent-red);">*</span></label>
                     <div class="booking-count-control" style="position: relative; width: 100%; display: flex; align-items: center;">
                       <input type="number" id="bookingStudentCount" class="form-control" placeholder="เช่น 35" min="1" max="150" data-rolling-counter required style="padding-right: 48px;">
-                      <span style="position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 13px; color: var(--text-muted); font-weight: 500; pointer-events: none;">คน</span>
+                      <span style="position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 13px; color: var(--text-muted); font-weight: var(--type-caption-weight); pointer-events: none;">คน</span>
                     </div>
                   </div>
                 </div>
@@ -141,7 +141,7 @@
                 </div>
 
                 <div class="form-actions" style="margin-top: 20px;">
-                  <button type="submit" class="btn btn-primary" id="btnSubmitBooking" style="background: #9996f2; display: inline-flex; align-items: center; gap: 8px; font-weight: 600;">
+                  <button type="submit" class="btn btn-primary" id="btnSubmitBooking" style="background: #9996f2; display: inline-flex; align-items: center; gap: 8px; font-weight: var(--type-heading-4-weight);">
                     <i data-lucide="check-circle" style="width: 18px; height: 18px;"></i>
                     <span>บันทึกการจอง</span>
                   </button>
@@ -182,7 +182,7 @@
               <!-- Filter & Actions Toolbar (Matches Borrow/Return Layout - Single Row) -->
               <div id="bookingListToolbar" class="borrow-action-toolbar" style="display: flex; gap: 8px; align-items: center; width: 100%; flex-wrap: nowrap; overflow-x: auto;">
                 <div class="borrow-filter-container" style="flex: 1 1 200px; min-width: 160px; position: relative;">
-                  <select id="exportBookingRoomFilter" class="booking-filter-select" style="width: 100%; padding-left: 34px; padding-right: 28px; cursor: pointer; text-align: left; appearance: none; -webkit-appearance: none; font-size: 13px; font-weight: 500; color: #334155;">
+                  <select id="exportBookingRoomFilter" class="booking-filter-select" style="width: 100%; padding-left: 34px; padding-right: 28px; cursor: pointer; text-align: left; appearance: none; -webkit-appearance: none; font-size: 13px; font-weight: var(--type-caption-weight); color: #334155;">
                     <option value="all">ทุกห้องปฏิบัติการ</option>
                     <option value="Lab 1">ห้องปฏิบัติการเคมี อาคารอัสสัมชัญ</option>
                     <option value="Lab 2">ห้องปฏิบัติการฟิสิกส์ อาคารเซนต์ปีเตอร์</option>
@@ -198,7 +198,7 @@
                 </div>
 
                 <div class="borrow-filter-container" style="flex: 0 0 125px; min-width: 110px; position: relative;">
-                  <select id="exportBookingStatusFilter" class="booking-filter-select" style="width: 100%; padding-left: 30px; padding-right: 26px; cursor: pointer; text-align: left; appearance: none; -webkit-appearance: none; font-size: 13px; font-weight: 500; color: #334155;">
+                  <select id="exportBookingStatusFilter" class="booking-filter-select" style="width: 100%; padding-left: 30px; padding-right: 26px; cursor: pointer; text-align: left; appearance: none; -webkit-appearance: none; font-size: 13px; font-weight: var(--type-caption-weight); color: #334155;">
                     <option value="all">ทุกสถานะ</option>
                     <option value="approved">อนุมัติแล้ว</option>
                     <option value="pending">รออนุมัติ</option>
@@ -263,7 +263,7 @@
                     <button type="button" class="btn btn-secondary" id="btnPrevMonth" style="padding: 4px 8px; font-size: 11px; height: 28px;">
                       <i data-lucide="chevron-left" style="width: 14px; height: 14px;"></i>
                     </button>
-                    <button type="button" class="btn btn-secondary" id="btnTodayMonth" style="padding: 4px 8px; font-size: 11px; height: 28px; font-weight: 600;">วันนี้</button>
+                    <button type="button" class="btn btn-secondary" id="btnTodayMonth" style="padding: 4px 8px; font-size: 11px; height: 28px; font-weight: var(--type-heading-4-weight);">วันนี้</button>
                     <button type="button" class="btn btn-secondary" id="btnNextMonth" style="padding: 4px 8px; font-size: 11px; height: 28px;">
                       <i data-lucide="chevron-right" style="width: 14px; height: 14px;"></i>
                     </button>
@@ -282,7 +282,7 @@
                   <!-- Dynamically populated -->
                 </div>
                 <!-- Calendar Legend -->
-                <div id="bookingCalendarLegend" style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border-color); font-size: 10.5px; font-weight: 600; color: var(--text-muted);">
+                <div id="bookingCalendarLegend" style="display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border-color); font-size: 10.5px; font-weight: var(--type-heading-4-weight); color: var(--text-muted);">
                   <!-- Dynamically populated by app.js -->
                 </div>
               </div>

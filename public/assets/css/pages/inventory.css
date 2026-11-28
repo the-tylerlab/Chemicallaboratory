@@ -22,7 +22,7 @@
   border: 1px solid var(--border-color);
   border-radius: 9999px;
   font-size: 13px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: var(--text-muted);
   cursor: pointer;
   white-space: nowrap;
@@ -38,7 +38,7 @@
   background: var(--primary-purple);
   border-color: var(--primary-purple);
   color: #ffffff;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   box-shadow: 0 2px 8px rgba(139, 92, 246, 0.25);
 }
 .category-pill-btn .pill-count {
@@ -46,7 +46,7 @@
   align-items: center;
   justify-content: center;
   font-size: 11px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   padding: 1px 7px;
   border-radius: 9999px;
   background: rgba(0, 0, 0, 0.06);
@@ -128,7 +128,7 @@
   height: 44px !important;
   padding: 0 24px !important;
   font-size: 14px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   border-radius: 12px !important;
   margin: 0 !important;
   background: var(--primary-purple, var(--color-primary)) !important;
@@ -188,7 +188,7 @@
 .report-issue-title {
   margin: 0;
   font-size: 16px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #0f172a;
   line-height: 1.3;
 }
@@ -266,7 +266,7 @@
 }
 
 .report-issue-user-bar-name {
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #1e293b;
   font-size: 12px;
 }
@@ -275,7 +275,7 @@
   color: var(--color-primary);
   background: var(--accent-blue-light);
   border: 1px solid #d8d6fb;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   font-size: 10.5px;
   padding: 1px 7px;
   border-radius: 6px;
@@ -286,7 +286,7 @@
   align-items: center;
   gap: 5px;
   font-size: 11px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #059669;
   background: #ecfdf5;
   padding: 2px 8px;
@@ -326,7 +326,7 @@
   border-radius: 8px;
   padding: 6px 12px;
   font-size: 11.5px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #334155;
   cursor: pointer;
   transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
@@ -359,7 +359,7 @@
   background: var(--primary-purple, var(--color-primary)) !important;
   border-color: var(--primary-purple, var(--color-primary)) !important;
   color: #ffffff !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   box-shadow: 0 2px 8px rgba(143, 140, 240, 0.25) !important;
 }
 
@@ -387,7 +387,7 @@
   display: flex;
   align-items: center;
   gap: 5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 12px;
   color: #334155;
 }
@@ -479,7 +479,7 @@
   background: transparent;
   border-radius: 7px;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #64748b;
   cursor: pointer;
   transition: all 0.15s ease;
@@ -496,7 +496,7 @@
 .urgency-pill-btn.active {
   background: #ffffff;
   color: #0f172a;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
 }
 

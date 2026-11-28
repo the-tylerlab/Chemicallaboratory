@@ -64,7 +64,7 @@
               <p class="admin-tab-desc">กำหนดระดับสิทธิ์ (L1 - L4) มอบหมายห้องปฏิบัติการ และตรวจสอบบัญชีผู้ใช้งานในระบบ</p>
             </div>
             <div class="admin-tab-header-right">
-              <span class="badge badge-purple" style="font-size: 11px; padding: 4px 10px; border-radius: 9999px; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;">
+              <span class="badge badge-purple" style="font-size: 11px; padding: 4px 10px; border-radius: 9999px; font-weight: var(--type-heading-4-weight); display: inline-flex; align-items: center; gap: 4px;">
                 <i data-lucide="shield-check" style="width: 13px; height: 13px;"></i>
                 <span>L3 Console</span>
               </span>
@@ -79,8 +79,8 @@
               </div>
               <div>
                 <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-                  <h3 style="margin: 0; font-size: 15px; font-weight: 700; color: #0f172a;">ข้อมูลบัญชีผู้ดูแลระบบ (Admin Credentials)</h3>
-                  <span style="font-size: 11px; font-weight: 700; color: #dc2626; background: #fef2f2; border: 1px solid #fecaca; padding: 2px 8px; border-radius: 9999px; display: inline-flex; align-items: center; gap: 4px;">
+                  <h3 style="margin: 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #0f172a;">ข้อมูลบัญชีผู้ดูแลระบบ (Admin Credentials)</h3>
+                  <span style="font-size: 11px; font-weight: var(--type-heading-2-weight); color: #dc2626; background: #fef2f2; border: 1px solid #fecaca; padding: 2px 8px; border-radius: 9999px; display: inline-flex; align-items: center; gap: 4px;">
                     <i data-lucide="lock" style="width: 11px; height: 11px;"></i>
                     <span>ห้ามลบข้อมูลแอดมิน</span>
                   </span>
@@ -93,8 +93,8 @@
             <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
               <!-- Username -->
               <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 6px 12px; display: flex; align-items: center; gap: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.04);">
-                <span style="font-size: 11.5px; font-weight: 600; color: #64748b;">Username:</span>
-                <code style="font-family: monospace; font-size: 13.5px; font-weight: 700; color: #0f172a; background: #f1f5f9; padding: 2px 8px; border-radius: 6px;">admin</code>
+                <span style="font-size: 11.5px; font-weight: var(--type-heading-4-weight); color: #64748b;">Username:</span>
+                <code style="font-family: monospace; font-size: 13.5px; font-weight: var(--type-heading-2-weight); color: #0f172a; background: #f1f5f9; padding: 2px 8px; border-radius: 6px;">admin</code>
                 <button type="button" class="btn-copy-cred" onclick="copyCredText('admin', 'Username')" title="คัดลอก Username" style="border: none; background: transparent; cursor: pointer; color: #6366f1; padding: 2px; display: flex; align-items: center;">
                   <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
                 </button>
@@ -102,8 +102,8 @@
 
               <!-- Password -->
               <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 6px 12px; display: flex; align-items: center; gap: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.04);">
-                <span style="font-size: 11.5px; font-weight: 600; color: #64748b;">Password:</span>
-                <code id="adminDisplayPassword" style="font-family: monospace; font-size: 13.5px; font-weight: 700; color: #0f172a; background: #f1f5f9; padding: 2px 8px; border-radius: 6px; letter-spacing: 2px;">••••••••••••</code>
+                <span style="font-size: 11.5px; font-weight: var(--type-heading-4-weight); color: #64748b;">Password:</span>
+                <code id="adminDisplayPassword" style="font-family: monospace; font-size: 13.5px; font-weight: var(--type-heading-2-weight); color: #0f172a; background: #f1f5f9; padding: 2px 8px; border-radius: 6px; letter-spacing: 2px;">••••••••••••</code>
                 <button type="button" id="btnToggleAdminPw" onclick="toggleAdminMasterPassword()" title="แสดง/ซ่อนรหัสผ่าน" style="border: none; background: transparent; cursor: pointer; color: #64748b; padding: 2px; display: flex; align-items: center;">
                   <i data-lucide="eye" style="width: 14px; height: 14px;"></i>
                 </button>
@@ -308,7 +308,7 @@
                     <input type="checkbox" id="adminAnnouncementEnabled" checked onchange="updateAnnouncementToggleLabel(this.checked, 'adminAnnouncementStatusText'); triggerAnnouncementLivePreview('admin');">
                     <span class="toggle-slider"></span>
                   </div>
-                  <span class="admin-toggle-status" id="adminAnnouncementStatusText" style="font-size: 12.5px; font-weight: 600; color: #1e293b; min-width: auto;">เปิด</span>
+                  <span class="admin-toggle-status" id="adminAnnouncementStatusText" style="font-size: 12.5px; font-weight: var(--type-heading-4-weight); color: #1e293b; min-width: auto;">เปิด</span>
                 </label>
               </div>
             </div>
@@ -317,12 +317,12 @@
           <form id="adminAnnouncementForm" onsubmit="saveAdminAnnouncement(event)" style="display: flex; flex-direction: column; gap: 16px; width: 100%;">
             <!-- Announcement Text Box -->
             <div class="admin-form-box">
-              <div style="font-size: 13.5px; font-weight: 700; color: var(--text-main); display: flex; align-items: center; gap: 8px;">
+              <div style="font-size: 13.5px; font-weight: var(--type-heading-2-weight); color: var(--text-main); display: flex; align-items: center; gap: 8px;">
                 <i data-lucide="message-square" style="width: 16px; height: 16px; color: #ea580c;"></i>
                 <span>ข้อความและเนื้อหาประกาศ (Announcement Content)</span>
               </div>
               <div class="form-group" style="margin: 0; width: 100%;">
-                <label for="adminAnnouncementText" class="form-label" style="font-weight: 600; font-size: 13px; margin-bottom: 6px; display: block;">ข้อความประกาศ (คั่นแต่ละข้อความด้วยเครื่องหมาย <code>|</code> หรือขึ้นบรรทัดใหม่)</label>
+                <label for="adminAnnouncementText" class="form-label" style="font-weight: var(--type-heading-4-weight); font-size: 13px; margin-bottom: 6px; display: block;">ข้อความประกาศ (คั่นแต่ละข้อความด้วยเครื่องหมาย <code>|</code> หรือขึ้นบรรทัดใหม่)</label>
                 <textarea id="adminAnnouncementText" class="form-control" rows="3" placeholder="สวมใส่อุปกรณ์ PPE ทุกครั้งที่เข้าแล็บ | การทดลองที่มีไอระเหยต้องทำในตู้ดูดควัน Fume Hood | ติดต่อฉุกเฉินและอุบัติเหตุ แจ้งผ่านเมนู 'แจ้งปัญหา'" style="font-size: 13.5px; line-height: 1.6; width: 100%; min-height: 76px; padding: 10px 14px; box-sizing: border-box; border-radius: 10px;" oninput="triggerAnnouncementLivePreview('admin')"></textarea>
               </div>
 
@@ -342,7 +342,7 @@
 
             <!-- Customization Settings Box -->
             <div class="admin-form-box">
-              <div style="font-size: 13.5px; font-weight: 700; color: var(--text-main); display: flex; align-items: center; gap: 8px;">
+              <div style="font-size: 13.5px; font-weight: var(--type-heading-2-weight); color: var(--text-main); display: flex; align-items: center; gap: 8px;">
                 <i data-lucide="sliders" style="width: 16px; height: 16px; color: #68c8e5;"></i>
                 <span>ปรับแต่งการแสดงผลและความเร็ว (Customization & Motion)</span>
               </div>
@@ -350,11 +350,11 @@
               <!-- Badge Title & Theme -->
               <div class="admin-form-grid-2col">
                 <div>
-                  <label for="adminAnnouncementBadgeText" class="form-label" style="font-size: 12.5px; font-weight: 600; margin-bottom: 6px; display: block;">ข้อความหัวข้อป้าย (Badge Text)</label>
+                  <label for="adminAnnouncementBadgeText" class="form-label" style="font-size: 12.5px; font-weight: var(--type-heading-4-weight); margin-bottom: 6px; display: block;">ข้อความหัวข้อป้าย (Badge Text)</label>
                   <input type="text" id="adminAnnouncementBadgeText" class="form-control" value="ประกาศ & ความปลอดภัย" placeholder="เช่น ประกาศ, ข่าวด่วน" style="font-size: 13px; height: 36px; padding: 6px 12px; width: 100%; box-sizing: border-box; border-radius: 8px;" oninput="triggerAnnouncementLivePreview('admin')">
                 </div>
                 <div>
-                  <label class="form-label" style="font-size: 12.5px; font-weight: 600; margin-bottom: 6px; display: block;">ธีมสีของป้าย (Badge Theme)</label>
+                  <label class="form-label" style="font-size: 12.5px; font-weight: var(--type-heading-4-weight); margin-bottom: 6px; display: block;">ธีมสีของป้าย (Badge Theme)</label>
                   <div class="ticker-theme-chips" id="adminTickerThemeChips">
                     <button type="button" class="ticker-theme-chip active" data-theme="orange" onclick="selectAnnouncementTheme('orange', 'admin')">
                       <span class="ticker-theme-dot" style="background: #ea580c;"></span>
@@ -376,7 +376,7 @@
               <div class="admin-form-grid-2col">
                 <div>
                   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-                    <label for="adminAnnouncementSpeed" class="form-label" style="font-size: 12.5px; font-weight: 600; margin: 0;">ความเร็วในการเลื่อน (Scroll Speed)</label>
+                    <label for="adminAnnouncementSpeed" class="form-label" style="font-size: 12.5px; font-weight: var(--type-heading-4-weight); margin: 0;">ความเร็วในการเลื่อน (Scroll Speed)</label>
                     <span class="ticker-slider-val" id="adminAnnouncementSpeedVal">55 วินาที</span>
                   </div>
                   <div class="ticker-slider-control">
@@ -387,7 +387,7 @@
                 </div>
                 <div>
                   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-                    <label for="adminAnnouncementGap" class="form-label" style="font-size: 12.5px; font-weight: 600; margin: 0;">ระยะเว้นวรรค (Item Spacing)</label>
+                    <label for="adminAnnouncementGap" class="form-label" style="font-size: 12.5px; font-weight: var(--type-heading-4-weight); margin: 0;">ระยะเว้นวรรค (Item Spacing)</label>
                     <span class="ticker-slider-val" id="adminAnnouncementGapVal">36 px</span>
                   </div>
                   <div class="ticker-slider-control">
@@ -415,7 +415,7 @@
 
             <!-- Live Preview -->
             <div class="ticker-preview-container admin-announcement-live-preview" style="width: 100%; box-sizing: border-box; margin-top: 0;">
-              <div style="font-size: 11.5px; font-weight: 600; color: var(--text-muted); margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
+              <div style="font-size: 11.5px; font-weight: var(--type-heading-4-weight); color: var(--text-muted); margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
                 <i data-lucide="eye" style="width: 14px; height: 14px;"></i>
                 <span>ตัวอย่างสด (Live Preview):</span>
               </div>
@@ -456,7 +456,7 @@
                 <i data-lucide="rotate-ccw" style="width: 14px; height: 14px;"></i>
                 <span>คืนค่าเริ่มต้น</span>
               </button>
-              <button type="button" class="btn btn-primary btn-sm" onclick="openLabRoomModal()" style="border-radius: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; font-size: 13px; font-weight: 600;">
+              <button type="button" class="btn btn-primary btn-sm" onclick="openLabRoomModal()" style="border-radius: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; font-size: 13px; font-weight: var(--type-heading-4-weight);">
                 <i data-lucide="plus" style="width: 15px; height: 15px;"></i>
                 <span>เพิ่มห้องปฏิบัติการ</span>
               </button>
@@ -526,11 +526,11 @@
                 <i data-lucide="rotate-ccw" style="width: 14px; height: 14px;"></i>
                 <span>คืนค่าเริ่มต้น</span>
               </button>
-              <button type="button" class="btn btn-secondary btn-sm" onclick="openProgramModal()" style="border-radius: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; font-size: 13px; font-weight: 600;">
+              <button type="button" class="btn btn-secondary btn-sm" onclick="openProgramModal()" style="border-radius: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; font-size: 13px; font-weight: var(--type-heading-4-weight);">
                 <i data-lucide="award" style="width: 14px; height: 14px; color: var(--primary-purple);"></i>
                 <span>เพิ่มโปรแกรม (EP/อื่นๆ)</span>
               </button>
-              <button type="button" class="btn btn-primary btn-sm" onclick="openGradeLevelModal()" style="border-radius: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; font-size: 13px; font-weight: 600;">
+              <button type="button" class="btn btn-primary btn-sm" onclick="openGradeLevelModal()" style="border-radius: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; font-size: 13px; font-weight: var(--type-heading-4-weight);">
                 <i data-lucide="plus" style="width: 15px; height: 15px;"></i>
                 <span>เพิ่มระดับชั้น</span>
               </button>
@@ -596,7 +596,7 @@
           <div class="admin-section-block" style="margin-top: 24px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
               <div>
-                <h3 style="margin: 0; font-size: 15px; font-weight: 700; color: #1e293b; display: flex; align-items: center; gap: 8px;">
+                <h3 style="margin: 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #1e293b; display: flex; align-items: center; gap: 8px;">
                   <i data-lucide="layers" style="width: 18px; height: 18px; color: #10b981;"></i>
                   <span>1. ระดับชั้นและจำนวนห้องเรียนปกติ (Grade Levels & Room Counts)</span>
                 </h3>
@@ -613,7 +613,7 @@
           <div class="admin-section-block" style="margin-top: 28px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
               <div>
-                <h3 style="margin: 0; font-size: 15px; font-weight: 700; color: #1e293b; display: flex; align-items: center; gap: 8px;">
+                <h3 style="margin: 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #1e293b; display: flex; align-items: center; gap: 8px;">
                   <i data-lucide="sparkles" style="width: 18px; height: 18px; color: #f59e0b;"></i>
                   <span>2. โปรแกรมและแผนการเรียนพิเศษ (Special Programs เช่น EP, Gifted, MEP)</span>
                 </h3>
@@ -634,7 +634,7 @@
           <div class="admin-section-block" style="margin-top: 28px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
               <div>
-                <h3 style="margin: 0; font-size: 15px; font-weight: 700; color: #1e293b; display: flex; align-items: center; gap: 8px;">
+                <h3 style="margin: 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #1e293b; display: flex; align-items: center; gap: 8px;">
                   <i data-lucide="users-round" style="width: 18px; height: 18px; color: #6366f1;"></i>
                   <span>3. ตัวเลือกกลุ่มภาพรวม / อื่นๆ (Overview & Group Options)</span>
                 </h3>
@@ -655,19 +655,19 @@
           <div class="admin-section-block" style="margin-top: 28px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
               <div>
-                <h4 style="margin: 0; font-size: 14px; font-weight: 700; color: #0f172a; display: flex; align-items: center; gap: 6px;">
+                <h4 style="margin: 0; font-size: 14px; font-weight: var(--type-heading-2-weight); color: #0f172a; display: flex; align-items: center; gap: 6px;">
                   <i data-lucide="eye" style="width: 16px; height: 16px; color: #64748b;"></i>
                   <span>ตัวอย่าง Dropdown ที่จะแสดงผลในหน้าจองห้องแล็บ (Live Booking Preview)</span>
                 </h4>
                 <p style="margin: 2px 0 0; font-size: 12px; color: #64748b;">ผลลัพธ์ที่จะแสดงต่อคุณครูเมื่อเข้ามาทำการจองห้องปฏิบัติการ</p>
               </div>
-              <button type="button" class="btn btn-primary btn-sm" onclick="saveAllAcademicClasses()" id="btnSaveAllClasses" style="border-radius: 8px; padding: 8px 18px; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
+              <button type="button" class="btn btn-primary btn-sm" onclick="saveAllAcademicClasses()" id="btnSaveAllClasses" style="border-radius: 8px; padding: 8px 18px; font-size: 13px; font-weight: var(--type-heading-4-weight); display: inline-flex; align-items: center; gap: 6px;">
                 <i data-lucide="save" style="width: 14px; height: 14px;"></i>
                 <span>บันทึกการตั้งค่าทั้งหมด</span>
               </button>
             </div>
             <div style="max-width: 480px;">
-              <select id="adminClassesLivePreview" class="form-control" style="background: #ffffff; font-weight: 500;">
+              <select id="adminClassesLivePreview" class="form-control" style="background: #ffffff; font-weight: var(--type-caption-weight);">
                 <!-- Populated dynamically -->
               </select>
             </div>
@@ -739,15 +739,15 @@
               <div class="form-group">
                 <label class="form-label" for="inviteUserTeacherId">
                   <span>รหัสประจำตัวครู (ID)</span>
-                  <span style="font-size: 11px; font-weight: 500; color: #8f8cf0;">(สร้างอัตโนมัติ/กำหนดเอง)</span>
+                  <span style="font-size: 11px; font-weight: var(--type-caption-weight); color: #8f8cf0;">(สร้างอัตโนมัติ/กำหนดเอง)</span>
                 </label>
-                <input type="text" class="form-control" id="inviteUserTeacherId" placeholder="เช่น 2003, T005, SC101" style="font-weight: 600;">
+                <input type="text" class="form-control" id="inviteUserTeacherId" placeholder="เช่น 2003, T005, SC101" style="font-weight: var(--type-heading-4-weight);">
               </div>
 
               <div class="form-group">
                 <label class="form-label" for="inviteUserName">
                   <span>ชื่อ - นามสกุล</span>
-                  <span style="color: #ef4444; font-weight: 700;">*</span>
+                  <span style="color: #ef4444; font-weight: var(--type-heading-2-weight);">*</span>
                 </label>
                 <input type="text" class="form-control" id="inviteUserName" required placeholder="เช่น ครูสมหมาย ใจมั่น">
               </div>
@@ -771,9 +771,9 @@
               <div class="form-group form-col-full">
                 <label class="form-label" for="inviteUserRole">
                   <span>ระดับบทบาทและสิทธิ์การใช้งาน (Role Level)</span>
-                  <span style="color: #ef4444; font-weight: 700;">*</span>
+                  <span style="color: #ef4444; font-weight: var(--type-heading-2-weight);">*</span>
                 </label>
-                <select class="form-control" id="inviteUserRole" required onchange="toggleAssignedRoomsField('invite')" style="font-weight: 600;">
+                <select class="form-control" id="inviteUserRole" required onchange="toggleAssignedRoomsField('invite')" style="font-weight: var(--type-heading-4-weight);">
                   <option value="L1">L1 — Teacher / User (ครูผู้สอน: ยืม-คืน, จองห้อง, แจ้งชำรุด)</option>
                   <option value="L2">L2 — Staff / Operator (เจ้าหน้าที่แล็บ: ดูแลคลัง, ตรวจรับคืน, ผังตู้, ซ่อมบำรุง)</option>
                   <option value="L3">L3 — Manager / System Manager (ผู้ดูแลระบบ: จัดการทุก Function)</option>
@@ -787,7 +787,7 @@
 
               <!-- Assigned Rooms for L2 (Span 2) -->
               <div class="form-col-full" id="inviteAssignedRoomsContainer" style="display: none; background: #fff7ed; border: 1px solid #ffedd5; border-radius: 10px; padding: 12px 14px;">
-                <div style="font-weight: 700; font-size: 12.5px; color: #9a3412; margin-bottom: 3px; display: flex; align-items: center; gap: 6px;">
+                <div style="font-weight: var(--type-heading-2-weight); font-size: 12.5px; color: #9a3412; margin-bottom: 3px; display: flex; align-items: center; gap: 6px;">
                   <i data-lucide="shield-check" style="width: 14px; height: 14px;"></i>
                   <span>กำหนดห้องปฏิบัติการที่รับผิดชอบ (สำหรับระดับ L2)</span>
                 </div>
@@ -827,8 +827,8 @@
           <div class="modal-footer admin-user-modal-footer">
             <div></div>
             <div style="display: flex; gap: 10px;">
-              <button type="button" class="btn btn-secondary" style="height: 38px; padding: 0 16px; border: 1px solid #cbd5e1; background: white; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; color: #475569;" onclick="closeInviteUserModal()">ยกเลิก</button>
-              <button type="submit" class="btn btn-primary" style="height: 38px; padding: 0 18px; background: #8f8cf0; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(143, 140, 240, 0.25);">
+              <button type="button" class="btn btn-secondary" style="height: 38px; padding: 0 16px; border: 1px solid #cbd5e1; background: white; border-radius: 8px; cursor: pointer; font-weight: var(--type-heading-4-weight); font-size: 13px; color: #475569;" onclick="closeInviteUserModal()">ยกเลิก</button>
+              <button type="submit" class="btn btn-primary" style="height: 38px; padding: 0 18px; background: #8f8cf0; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: var(--type-heading-4-weight); font-size: 13px; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(143, 140, 240, 0.25);">
                 <i data-lucide="check" style="width: 14px; height: 14px;"></i>
                 <span>บันทึกผู้ใช้</span>
               </button>
@@ -852,8 +852,8 @@
             </div>
             <div>
               <div style="display: flex; align-items: center; gap: 6px;">
-                <h2 class="modal-title" style="margin: 0; font-size: 15px; font-weight: 700; color: #0f172a;">นำเข้าผู้ใช้งานหลายคน (Batch User Import)</h2>
-                <span style="background: #f1f0ff; color: #8f8cf0; font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 12px; border: 1px solid #d8d6fb;">v2.0</span>
+                <h2 class="modal-title" style="margin: 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #0f172a;">นำเข้าผู้ใช้งานหลายคน (Batch User Import)</h2>
+                <span style="background: #f1f0ff; color: #8f8cf0; font-size: 10px; font-weight: var(--type-heading-2-weight); padding: 1px 6px; border-radius: 12px; border: 1px solid #d8d6fb;">v2.0</span>
               </div>
               <p style="margin: 1px 0 0 0; font-size: 11px; color: var(--text-muted);">เลือกวิธีนำเข้าข้อมูล: อัปโหลดไฟล์ Excel / CSV, วางข้อความจากตาราง, หรือกรอกข้อมูลโดยตรง</p>
             </div>
@@ -891,14 +891,14 @@
               <span>คู่มือรูปแบบคอลัมน์</span>
             </button>
             <div style="height: 14px; width: 1px; background: #cbd5e1; margin: 0 1px;"></div>
-            <span style="font-size: 11px; color: var(--text-muted); font-weight: 500;">ดาวน์โหลดตัวอย่าง:</span>
+            <span style="font-size: 11px; color: var(--text-muted); font-weight: var(--type-caption-weight);">ดาวน์โหลดตัวอย่าง:</span>
             <button type="button" class="batch-quick-btn" onclick="downloadUserTemplate('xlsx')" title="ดาวน์โหลดไฟล์ตัวอย่าง Excel พร้อมหัวตารางที่ถูกต้อง">
               <i data-lucide="download" style="width: 12px; height: 12px; color: #16a34a;"></i>
-              <span style="color: #15803d; font-weight: 600;">Excel (.xlsx)</span>
+              <span style="color: #15803d; font-weight: var(--type-heading-4-weight);">Excel (.xlsx)</span>
             </button>
             <button type="button" class="batch-quick-btn" onclick="downloadUserTemplate('csv')" title="ดาวน์โหลดไฟล์ตัวอย่าง CSV">
               <i data-lucide="download" style="width: 12px; height: 12px; color: #68c8e5;"></i>
-              <span style="color: #438fa9; font-weight: 600;">CSV (.csv)</span>
+              <span style="color: #438fa9; font-weight: var(--type-heading-4-weight);">CSV (.csv)</span>
             </button>
           </div>
         </div>
@@ -913,12 +913,12 @@
             <button type="button" onclick="toggleBatchGuidelines()" style="background: none; border: none; color: #8f8cf0; font-size: 11px; cursor: pointer; text-decoration: underline;">ปิดคู่มือ</button>
           </div>
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 6px; background: #ffffff; padding: 8px 10px; border-radius: 7px; border: 1px solid #e9d5ff;">
-            <div><span style="color: #dc2626; font-weight: 700;">1. Teacher ID *</span> <br><span style="color: #64748b; font-size: 10.5px;">(เช่น 1001, T045)</span></div>
-            <div><span style="color: #dc2626; font-weight: 700;">2. ชื่อ - นามสกุล *</span> <br><span style="color: #64748b; font-size: 10.5px;">(เช่น ครูสมใจ หมายมั่น)</span></div>
-            <div><span style="color: #475569; font-weight: 700;">3. สิทธิ์ (Role)</span> <br><span style="color: #64748b; font-size: 10.5px;">(L1 ครู, L2 จนท., L3 แอดมิน, L4 ผู้บริหาร)</span></div>
-            <div><span style="color: #475569; font-weight: 700;">4. กลุ่มสาระ / แผนก</span> <br><span style="color: #64748b; font-size: 10.5px;">(ค่าเริ่มต้น: กลุ่มสาระวิทยาศาสตร์)</span></div>
-            <div><span style="color: #475569; font-weight: 700;">5. อีเมล</span> <br><span style="color: #64748b; font-size: 10.5px;">(เช่น user@school.ac.th)</span></div>
-            <div><span style="color: #475569; font-weight: 700;">6. ห้องแล็บ (เฉพาะ L2)</span> <br><span style="color: #64748b; font-size: 10.5px;">(เช่น Lab 1, Lab 6)</span></div>
+            <div><span style="color: #dc2626; font-weight: var(--type-heading-2-weight);">1. Teacher ID *</span> <br><span style="color: #64748b; font-size: 10.5px;">(เช่น 1001, T045)</span></div>
+            <div><span style="color: #dc2626; font-weight: var(--type-heading-2-weight);">2. ชื่อ - นามสกุล *</span> <br><span style="color: #64748b; font-size: 10.5px;">(เช่น ครูสมใจ หมายมั่น)</span></div>
+            <div><span style="color: #475569; font-weight: var(--type-heading-2-weight);">3. สิทธิ์ (Role)</span> <br><span style="color: #64748b; font-size: 10.5px;">(L1 ครู, L2 จนท., L3 แอดมิน, L4 ผู้บริหาร)</span></div>
+            <div><span style="color: #475569; font-weight: var(--type-heading-2-weight);">4. กลุ่มสาระ / แผนก</span> <br><span style="color: #64748b; font-size: 10.5px;">(ค่าเริ่มต้น: กลุ่มสาระวิทยาศาสตร์)</span></div>
+            <div><span style="color: #475569; font-weight: var(--type-heading-2-weight);">5. อีเมล</span> <br><span style="color: #64748b; font-size: 10.5px;">(เช่น user@school.ac.th)</span></div>
+            <div><span style="color: #475569; font-weight: var(--type-heading-2-weight);">6. ห้องแล็บ (เฉพาะ L2)</span> <br><span style="color: #64748b; font-size: 10.5px;">(เช่น Lab 1, Lab 6)</span></div>
           </div>
         </div>
 
@@ -934,7 +934,7 @@
                   <i data-lucide="file-check" style="width: 17px; height: 17px;"></i>
                 </div>
                 <div>
-                  <div style="font-weight: 700; font-size: 12px; color: #14532d;" id="batchActiveFileName">ไฟล์: data.xlsx</div>
+                  <div style="font-weight: var(--type-heading-2-weight); font-size: 12px; color: #14532d;" id="batchActiveFileName">ไฟล์: data.xlsx</div>
                   <div style="font-size: 11px; color: #166534;" id="batchActiveFileDetails">ตรวจพบข้อมูล 0 รายการ</div>
                 </div>
               </div>
@@ -954,7 +954,7 @@
               <div style="width: 42px; height: 42px; margin: 0 auto 8px; border-radius: 10px; background: #f0fdf4; color: #16a34a; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 10px rgba(22, 163, 74, 0.12);">
                 <i data-lucide="cloud-upload" style="width: 22px; height: 22px;"></i>
               </div>
-              <div style="font-weight: 700; font-size: 13.5px; color: #0f172a; margin-bottom: 3px;">คลิกเพื่อเลือกไฟล์ หรือลากไฟล์ Excel / CSV มาวางที่นี่</div>
+              <div style="font-weight: var(--type-heading-2-weight); font-size: 13.5px; color: #0f172a; margin-bottom: 3px;">คลิกเพื่อเลือกไฟล์ หรือลากไฟล์ Excel / CSV มาวางที่นี่</div>
               <div style="font-size: 11px; color: #64748b; margin-bottom: 6px;">รองรับไฟล์นามสกุล <strong>.xlsx, .xls, .csv</strong> (ระบบจะอ่านข้อมูลและแสดงในตารางด้านล่างอัตโนมัติ)</div>
               <div style="display: inline-flex; align-items: center; gap: 5px; padding: 2px 10px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; font-size: 10.5px; color: #475569;">
                 <i data-lucide="sparkles" style="width: 12px; height: 12px; color: #eab308;"></i> ระบบจะตรวจจับชื่อหัวตารางและแมปให้อัตโนมัติ
@@ -965,11 +965,11 @@
           <!-- Mode 2: Quick Copy-Paste Textarea Section -->
           <div id="batchModePasteSection" style="display: none; flex-direction: column; gap: 8px;">
             <div style="display: flex; justify-content: space-between; align-items: center;">
-              <label for="batchPasteInput" style="font-size: 11.5px; font-weight: 600; color: #334155; display: flex; align-items: center; gap: 5px;">
+              <label for="batchPasteInput" style="font-size: 11.5px; font-weight: var(--type-heading-4-weight); color: #334155; display: flex; align-items: center; gap: 5px;">
                 <i data-lucide="clipboard-copy" style="width: 14px; height: 14px; color: #8f8cf0;"></i>
                 <span>วางข้อมูลที่คัดลอกจาก Excel หรือ Google Sheets:</span>
               </label>
-              <button type="button" onclick="fillBatchPasteExample()" style="background: none; border: none; color: #8f8cf0; font-size: 11px; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 4px;">
+              <button type="button" onclick="fillBatchPasteExample()" style="background: none; border: none; color: #8f8cf0; font-size: 11px; font-weight: var(--type-heading-4-weight); cursor: pointer; display: flex; align-items: center; gap: 4px;">
                 <i data-lucide="sparkles" style="width: 12px; height: 12px;"></i> ใส่ตัวอย่างทดสอบ
               </button>
             </div>
@@ -988,7 +988,7 @@
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 7px 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
             <!-- Left: Add Rows & Sample Data -->
             <div style="display: flex; align-items: center; gap: 5px; flex-wrap: wrap;">
-              <span style="font-size: 11px; font-weight: 600; color: #475569; margin-right: 2px;">เพิ่มแถว:</span>
+              <span style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #475569; margin-right: 2px;">เพิ่มแถว:</span>
               <button type="button" class="batch-quick-btn" onclick="addBatchUserRow()" title="เพิ่มแถวว่าง 1 แถว">
                 <i data-lucide="plus" style="width: 12px; height: 12px; color: #16a34a;"></i> +1 แถว
               </button>
@@ -1002,7 +1002,7 @@
 
             <!-- Right: Smart Auto-Fill & Clean Helpers -->
             <div style="display: flex; align-items: center; gap: 5px; flex-wrap: wrap;">
-              <span style="font-size: 11px; font-weight: 600; color: #475569; margin-right: 2px;"><i data-lucide="zap" style="width: 12px; height: 12px; color: #f59e0b; display: inline-block; vertical-align: middle; margin-right: 2px;"></i> เครื่องมือด่วน:</span>
+              <span style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #475569; margin-right: 2px;"><i data-lucide="zap" style="width: 12px; height: 12px; color: #f59e0b; display: inline-block; vertical-align: middle; margin-right: 2px;"></i> เครื่องมือด่วน:</span>
               <button type="button" class="batch-quick-btn" onclick="autoFillBatchEmails()" title="เติมอีเมลอัตโนมัติ (เช่น 1001@lab.school.ac.th) สำหรับแถวที่ยังไม่มีอีเมล">
                 <i data-lucide="mail" style="width: 12px; height: 12px; color: #8f8cf0;"></i> เติมอีเมลอัตโนมัติ
               </button>
@@ -1020,7 +1020,7 @@
             <!-- Filter & Status Summary Bar -->
             <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;">
               <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-                <span style="font-weight: 700; font-size: 12px; color: #0f172a; display: flex; align-items: center; gap: 5px;">
+                <span style="font-weight: var(--type-heading-2-weight); font-size: 12px; color: #0f172a; display: flex; align-items: center; gap: 5px;">
                   <i data-lucide="list-checks" style="width: 15px; height: 15px; color: #8f8cf0;"></i>
                   <span>ตารางข้อมูลผู้ใช้งาน</span>
                 </span>
@@ -1080,7 +1080,7 @@
                 <div style="width: 40px; height: 40px; margin: 0 auto 8px; border-radius: 50%; background: #f1f5f9; display: flex; align-items: center; justify-content: center; color: #64748b;">
                   <i data-lucide="users" style="width: 20px; height: 20px;"></i>
                 </div>
-                <div style="font-size: 13px; font-weight: 600; color: #475569; margin-bottom: 3px;">ยังไม่มีข้อมูลในตาราง</div>
+                <div style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 3px;">ยังไม่มีข้อมูลในตาราง</div>
                 <div style="font-size: 11.5px; color: #94a3b8; max-width: 420px; margin: 0 auto 10px;">อัปโหลดไฟล์ Excel/CSV, คัดลอกข้อความมาวาง, หรือกดปุ่มด้านล่างเพื่อเริ่มกรอกข้อมูลทันที</div>
                 <div style="display: flex; justify-content: center; gap: 6px;">
                   <button type="button" class="batch-quick-btn batch-quick-btn-primary" onclick="addBatchUserRows(3)">
@@ -1100,19 +1100,19 @@
               <i data-lucide="shield-check" style="width: 15px; height: 15px; color: #166534; display: inline-block; vertical-align: middle;"></i>
               <span><strong>ความปลอดภัย & รหัสผ่านเริ่มต้น:</strong> ผู้ใช้ใหม่จะใช้รหัสผ่านเป็น <strong>Teacher ID</strong> ในการเข้าสู่ระบบครั้งแรก (ผู้ใช้เปลี่ยนรหัสผ่านเองได้ตลอดเวลา)</span>
             </div>
-            <div style="font-size: 11px; color: #15803d; font-weight: 600;" id="batchSummaryNotice">พร้อมบันทึก: 0 คน</div>
+            <div style="font-size: 11px; color: #15803d; font-weight: var(--type-heading-4-weight);" id="batchSummaryNotice">พร้อมบันทึก: 0 คน</div>
           </div>
 
         </div>
 
         <!-- Footer -->
         <div class="modal-footer" style="padding: 10px 20px; border-top: 1px solid var(--border-color); background: #f8fafc; display: flex; justify-content: space-between; align-items: center;">
-          <button type="button" class="btn btn-secondary" onclick="closeBatchAddUsersModal()" style="height: 34px; border-radius: 7px; padding: 0 14px; font-size: 12px; font-weight: 500; border: 1px solid #cbd5e1; background: #ffffff; cursor: pointer;">
+          <button type="button" class="btn btn-secondary" onclick="closeBatchAddUsersModal()" style="height: 34px; border-radius: 7px; padding: 0 14px; font-size: 12px; font-weight: var(--type-caption-weight); border: 1px solid #cbd5e1; background: #ffffff; cursor: pointer;">
             ยกเลิก
           </button>
           
           <div style="display: flex; align-items: center; gap: 8px;">
-            <button type="button" class="btn btn-primary" id="btnSubmitBatchUsers" onclick="submitBatchAddUsers()" style="height: 34px; border-radius: 7px; padding: 0 18px; font-size: 12px; font-weight: 600; background: #8f8cf0; color: #ffffff; border: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(143, 140, 240, 0.25); cursor: pointer; transition: all 0.2s;" disabled>
+            <button type="button" class="btn btn-primary" id="btnSubmitBatchUsers" onclick="submitBatchAddUsers()" style="height: 34px; border-radius: 7px; padding: 0 18px; font-size: 12px; font-weight: var(--type-heading-4-weight); background: #8f8cf0; color: #ffffff; border: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 3px 10px rgba(143, 140, 240, 0.25); cursor: pointer; transition: all 0.2s;" disabled>
               <i data-lucide="check-check" style="width: 15px; height: 15px;"></i>
               <span id="btnSubmitBatchUsersText">บันทึกและนำเข้าข้อมูล</span>
             </button>
@@ -1150,15 +1150,15 @@
               <div class="form-group">
                 <label class="form-label" for="editUserTeacherId">
                   <span>รหัสประจำตัวครู (ID)</span>
-                  <span style="color: #ef4444; font-weight: 700;">*</span>
+                  <span style="color: #ef4444; font-weight: var(--type-heading-2-weight);">*</span>
                 </label>
-                <input type="text" class="form-control" id="editUserTeacherId" required style="font-weight: 600;">
+                <input type="text" class="form-control" id="editUserTeacherId" required style="font-weight: var(--type-heading-4-weight);">
               </div>
 
               <div class="form-group">
                 <label class="form-label" for="editUserName">
                   <span>ชื่อ - นามสกุล</span>
-                  <span style="color: #ef4444; font-weight: 700;">*</span>
+                  <span style="color: #ef4444; font-weight: var(--type-heading-2-weight);">*</span>
                 </label>
                 <input type="text" class="form-control" id="editUserName" required>
               </div>
@@ -1182,9 +1182,9 @@
               <div class="form-group form-col-full">
                 <label class="form-label" for="editUserRole">
                   <span>ระดับบทบาทและสิทธิ์การใช้งาน (Role Level)</span>
-                  <span style="color: #ef4444; font-weight: 700;">*</span>
+                  <span style="color: #ef4444; font-weight: var(--type-heading-2-weight);">*</span>
                 </label>
-                <select class="form-control" id="editUserRole" required onchange="toggleAssignedRoomsField('edit')" style="font-weight: 600;">
+                <select class="form-control" id="editUserRole" required onchange="toggleAssignedRoomsField('edit')" style="font-weight: var(--type-heading-4-weight);">
                   <option value="L1">L1 — Teacher / User (ครูผู้สอน: ยืม-คืน, จองห้อง, แจ้งชำรุด)</option>
                   <option value="L2">L2 — Staff / Operator (เจ้าหน้าที่แล็บ: ดูแลคลัง, ตรวจรับคืน, ผังตู้, ซ่อมบำรุง)</option>
                   <option value="L3">L3 — Manager / System Manager (ผู้ดูแลระบบ: จัดการทุก Function)</option>
@@ -1194,7 +1194,7 @@
 
               <!-- Assigned Rooms for L2 (Span 2) -->
               <div class="form-col-full" id="editAssignedRoomsContainer" style="display: none; background: #fff7ed; border: 1px solid #ffedd5; border-radius: 10px; padding: 12px 14px;">
-                <div style="font-weight: 700; font-size: 12.5px; color: #9a3412; margin-bottom: 3px; display: flex; align-items: center; gap: 6px;">
+                <div style="font-weight: var(--type-heading-2-weight); font-size: 12.5px; color: #9a3412; margin-bottom: 3px; display: flex; align-items: center; gap: 6px;">
                   <i data-lucide="shield-check" style="width: 14px; height: 14px;"></i>
                   <span>กำหนดห้องปฏิบัติการที่รับผิดชอบ (สำหรับระดับ L2)</span>
                 </div>
@@ -1275,13 +1275,13 @@
           </div>
 
           <div class="modal-footer admin-user-modal-footer">
-            <button type="button" class="btn btn-danger" style="height: 38px; padding: 0 14px; background: #fff1f2; color: #e11d48; border: 1px solid #fecdd3; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 12.5px; display: inline-flex; align-items: center; gap: 5px;" onclick="deleteAdminUser()">
+            <button type="button" class="btn btn-danger" style="height: 38px; padding: 0 14px; background: #fff1f2; color: #e11d48; border: 1px solid #fecdd3; border-radius: 8px; cursor: pointer; font-weight: var(--type-heading-4-weight); font-size: 12.5px; display: inline-flex; align-items: center; gap: 5px;" onclick="deleteAdminUser()">
               <i data-lucide="trash-2" style="width: 14px; height: 14px;"></i>
               <span>ลบผู้ใช้นี้</span>
             </button>
             <div style="display: flex; gap: 10px;">
-              <button type="button" class="btn btn-secondary" style="height: 38px; padding: 0 16px; border: 1px solid #cbd5e1; background: white; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; color: #475569;" onclick="closeEditUserModal()">ยกเลิก</button>
-              <button type="submit" class="btn btn-primary" style="height: 38px; padding: 0 18px; background: #8f8cf0; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(143, 140, 240, 0.25);">
+              <button type="button" class="btn btn-secondary" style="height: 38px; padding: 0 16px; border: 1px solid #cbd5e1; background: white; border-radius: 8px; cursor: pointer; font-weight: var(--type-heading-4-weight); font-size: 13px; color: #475569;" onclick="closeEditUserModal()">ยกเลิก</button>
+              <button type="submit" class="btn btn-primary" style="height: 38px; padding: 0 18px; background: #8f8cf0; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: var(--type-heading-4-weight); font-size: 13px; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(143, 140, 240, 0.25);">
                 <i data-lucide="check" style="width: 14px; height: 14px;"></i>
                 <span>บันทึกการแก้ไข</span>
               </button>
@@ -1300,7 +1300,7 @@
               <i data-lucide="graduation-cap" style="width: 20px; height: 20px;"></i>
             </div>
             <div>
-              <h3 id="gradeLevelModalTitle" style="margin: 0; font-size: 15px; font-weight: 700; color: #0f172a;">เพิ่มระดับชั้นเรียน</h3>
+              <h3 id="gradeLevelModalTitle" style="margin: 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #0f172a;">เพิ่มระดับชั้นเรียน</h3>
               <p style="margin: 2px 0 0; font-size: 12px; color: #64748b;">ระบุชื่อระดับชั้น หมวดหมู่ และจำนวนห้องเรียน</p>
             </div>
           </div>
@@ -1330,8 +1330,8 @@
               <input type="number" id="gradeLevelRoomCountInput" class="form-control" min="1" max="25" value="4" required oninput="updateGradeLevelModalPreview()">
             </div>
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px;">
-              <div style="font-size: 11px; font-weight: 600; color: #64748b; margin-bottom: 4px;">ตัวอย่างห้องที่จะสร้าง:</div>
-              <div id="gradeLevelModalPreview" style="font-size: 13px; font-weight: 600; color: #10b981;">ม.1/1, ม.1/2, ม.1/3, ม.1/4</div>
+              <div style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #64748b; margin-bottom: 4px;">ตัวอย่างห้องที่จะสร้าง:</div>
+              <div id="gradeLevelModalPreview" style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #10b981;">ม.1/1, ม.1/2, ม.1/3, ม.1/4</div>
             </div>
           </div>
           <div class="modal-footer" style="padding: 12px 20px; border-top: 1px solid #f1f5f9; background: #fafafa; display: flex; justify-content: flex-end; gap: 10px;">
@@ -1351,7 +1351,7 @@
               <i data-lucide="sparkles" style="width: 20px; height: 20px;"></i>
             </div>
             <div>
-              <h3 id="programModalTitle" style="margin: 0; font-size: 15px; font-weight: 700; color: #0f172a;">เพิ่มโปรแกรมพิเศษ</h3>
+              <h3 id="programModalTitle" style="margin: 0; font-size: 15px; font-weight: var(--type-heading-2-weight); color: #0f172a;">เพิ่มโปรแกรมพิเศษ</h3>
               <p style="margin: 2px 0 0; font-size: 12px; color: #64748b;">กำหนดโปรแกรม เช่น English Program (EP), Gifted หรือ MEP</p>
             </div>
           </div>
@@ -1379,11 +1379,11 @@
             </div>
             <div class="form-group" style="margin: 0; display: flex; align-items: center; gap: 8px;">
               <input type="checkbox" id="programEnabledInput" checked style="width: 16px; height: 16px; accent-color: #10b981; cursor: pointer;">
-              <label for="programEnabledInput" style="margin: 0; font-size: 13px; font-weight: 500; cursor: pointer;">เปิดใช้งานโปรแกรมนี้ในฟอร์มจองห้องแล็บ</label>
+              <label for="programEnabledInput" style="margin: 0; font-size: 13px; font-weight: var(--type-caption-weight); cursor: pointer;">เปิดใช้งานโปรแกรมนี้ในฟอร์มจองห้องแล็บ</label>
             </div>
             <div style="background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 12px;">
-              <div style="font-size: 11px; font-weight: 600; color: #92400e; margin-bottom: 4px;">ตัวอย่างตัวเลือกที่จะสร้าง:</div>
-              <div id="programModalPreview" style="font-size: 13px; font-weight: 600; color: #b45309;">EP-M.1, EP-M.2, EP-M.3, EP-M.4, EP-M.5, EP-M.6</div>
+              <div style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #92400e; margin-bottom: 4px;">ตัวอย่างตัวเลือกที่จะสร้าง:</div>
+              <div id="programModalPreview" style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #b45309;">EP-M.1, EP-M.2, EP-M.3, EP-M.4, EP-M.5, EP-M.6</div>
             </div>
           </div>
           <div class="modal-footer" style="padding: 12px 20px; border-top: 1px solid #f1f5f9; background: #fafafa; display: flex; justify-content: flex-end; gap: 10px;">

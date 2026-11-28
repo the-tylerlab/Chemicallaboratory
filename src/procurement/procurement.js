@@ -126,24 +126,24 @@ export function openReceivingModal(poId) {
     <div class="modal-dialog" style="max-width: 600px;">
       <div class="modal-content" style="border-radius: 16px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.18);">
         <div class="modal-header" style="background: #716de3; color: white; padding: 18px 24px;">
-          <h3 style="margin: 0; font-size: 16px; font-weight: 700;"><i data-lucide="package-plus" style="width: 18px; height: 18px; vertical-align: middle; margin-right: 6px;"></i>ตรวจรับพัสดุเข้าคลัง (Goods Receiving & Stock In)</h3>
+          <h3 style="margin: 0; font-size: 16px; font-weight: var(--type-heading-2-weight);"><i data-lucide="package-plus" style="width: 18px; height: 18px; vertical-align: middle; margin-right: 6px;"></i>ตรวจรับพัสดุเข้าคลัง (Goods Receiving & Stock In)</h3>
           <button type="button" class="btn-close-modal" onclick="window.closeReceivingModal()" aria-label="ปิดหน้าต่าง" title="ปิดหน้าต่าง"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
         </div>
         <form id="formReceiveGoods" onsubmit="window.submitReceiveGoods(event)" style="padding: 20px;">
           <input type="hidden" name="poId" value="${escapeHtml(po.id)}">
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px; margin-bottom: 16px;">
-            <div style="font-weight: 700; color: #1e293b; font-size: 14px;">${escapeHtml(po.title)}</div>
+            <div style="font-weight: var(--type-heading-2-weight); color: #1e293b; font-size: 14px;">${escapeHtml(po.title)}</div>
             <div style="font-size: 12px; color: #64748b; margin-top: 2px;">
               เลขที่ใบสั่งซื้อ: <strong>${escapeHtml(po.id)}</strong> | ผู้จัดจำหน่าย: <strong>${escapeHtml(po.supplierName || '-')}</strong>
             </div>
           </div>
 
           <div style="margin-bottom: 14px;">
-            <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 4px;">เลขที่ใบแจ้งหนี้ / ใบเสร็จรับเงิน (Invoice Ref)</label>
+            <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 4px;">เลขที่ใบแจ้งหนี้ / ใบเสร็จรับเงิน (Invoice Ref)</label>
             <input type="text" name="invoiceRef" placeholder="เช่น INV-2026-0887" required style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px;">
           </div>
 
-          <label style="display: block; font-size: 12px; font-weight: 600; color: #475569; margin-bottom: 8px;">รายการพัสดุและจำนวนที่รับจริง</label>
+          <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; margin-bottom: 8px;">รายการพัสดุและจำนวนที่รับจริง</label>
           <div style="border: 1px solid #e2e8f0; border-radius: 8px; overflow: hidden; margin-bottom: 16px;">
             <table style="width: 100%; border-collapse: collapse; font-size: 12px;">
               <thead style="background: #f1f5f9; color: #475569;">
@@ -179,7 +179,7 @@ export function openReceivingModal(poId) {
 
           <div style="display: flex; justify-content: flex-end; gap: 8px;">
             <button type="button" onclick="window.closeReceivingModal()" style="padding: 8px 16px; border: 1px solid #cbd5e1; background: #fff; border-radius: 8px; cursor: pointer;">ยกเลิก</button>
-            <button type="submit" style="padding: 8px 18px; background: #716de3; color: white; border: none; border-radius: 8px; font-weight: 600; cursor: pointer;">ยืนยันรับเข้าคลัง</button>
+            <button type="submit" style="padding: 8px 18px; background: #716de3; color: white; border: none; border-radius: 8px; font-weight: var(--type-heading-4-weight); cursor: pointer;">ยืนยันรับเข้าคลัง</button>
           </div>
         </form>
       </div>
@@ -244,7 +244,7 @@ export function renderPurchaseOrders() {
   if (orders.length === 0) {
     container.innerHTML = `
       <div style="text-align: center; padding: 40px; color: #94a3b8; background: #fff; border-radius: 12px; border: 1px dashed #cbd5e1;">
-        <p style="margin: 0; font-size: 14px; font-weight: 600;">ยังไม่มีรายการขอจัดซื้อพัสดุ</p>
+        <p style="margin: 0; font-size: 14px; font-weight: var(--type-heading-4-weight);">ยังไม่มีรายการขอจัดซื้อพัสดุ</p>
       </div>
     `;
     return;
@@ -265,30 +265,30 @@ export function renderPurchaseOrders() {
       <div class="po-card" style="background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; margin-bottom: 14px; box-shadow: 0 2px 6px rgba(0,0,0,0.04);">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px;">
           <div>
-            <span style="font-family: monospace; font-size: 12px; color: #716de3; font-weight: 700;">${escapeHtml(po.id)}</span>
-            <h4 style="margin: 4px 0; font-size: 16px; font-weight: 700; color: #1e293b;">${escapeHtml(po.title)}</h4>
+            <span style="font-family: monospace; font-size: 12px; color: #716de3; font-weight: var(--type-heading-2-weight);">${escapeHtml(po.id)}</span>
+            <h4 style="margin: 4px 0; font-size: 16px; font-weight: var(--type-heading-2-weight); color: #1e293b;">${escapeHtml(po.title)}</h4>
             <div style="font-size: 12px; color: #64748b;">ผู้จัดจำหน่าย: <strong>${escapeHtml(po.supplierName || 'N/A')}</strong></div>
           </div>
           <div>${statusBadge}</div>
         </div>
 
         <div style="font-size: 13px; color: #475569; margin-bottom: 12px; background: #f8fafc; padding: 10px 14px; border-radius: 8px;">
-          <strong>ผู้ขอจัดซื้อ:</strong> ${escapeHtml(po.requester)} | <strong>ยอดรวม:</strong> <span style="font-weight: 700; color: #047857;">${formatCurrency(po.estimatedCost || po.totalPrice)} บาท</span>
+          <strong>ผู้ขอจัดซื้อ:</strong> ${escapeHtml(po.requester)} | <strong>ยอดรวม:</strong> <span style="font-weight: var(--type-heading-2-weight); color: #047857;">${formatCurrency(po.estimatedCost || po.totalPrice)} บาท</span>
           <br><span style="font-size: 11.5px; color: #64748b;">วันที่ขอ: ${formatDate(po.createdAt)} | เหตุผล: ${escapeHtml(po.reason || '-')}</span>
         </div>
 
         <div style="display: flex; justify-content: flex-end; gap: 8px;">
           ${canApprove && po.status === 'pending' ? `
-            <button class="btn btn-sm btn-primary" onclick="window.updatePOStatus('${escapeHtml(po.id)}', 'approved')" style="padding: 6px 14px; background: #10b981; border: none; color: white; border-radius: 6px; font-weight: 600; cursor: pointer;">
+            <button class="btn btn-sm btn-primary" onclick="window.updatePOStatus('${escapeHtml(po.id)}', 'approved')" style="padding: 6px 14px; background: #10b981; border: none; color: white; border-radius: 6px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
               <i data-lucide="check" class="inline-icon"></i> อนุมัติคำขอจัดซื้อ
             </button>
-            <button class="btn btn-sm" onclick="window.updatePOStatus('${escapeHtml(po.id)}', 'rejected')" style="padding: 6px 14px; background: #fee2e2; border: 1px solid #fca5a5; color: #b91c1c; border-radius: 6px; font-weight: 600; cursor: pointer;">
+            <button class="btn btn-sm" onclick="window.updatePOStatus('${escapeHtml(po.id)}', 'rejected')" style="padding: 6px 14px; background: #fee2e2; border: 1px solid #fca5a5; color: #b91c1c; border-radius: 6px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
               <i data-lucide="x" class="inline-icon"></i> ไม่อนุมัติ
             </button>
           ` : ''}
 
           ${canReceive && (po.status === 'approved' || po.status === 'ordered') ? `
-            <button class="btn btn-sm" onclick="window.openReceivingModal('${escapeHtml(po.id)}')" style="padding: 6px 14px; background: #716de3; color: white; border: none; border-radius: 6px; font-weight: 600; cursor: pointer;">
+            <button class="btn btn-sm" onclick="window.openReceivingModal('${escapeHtml(po.id)}')" style="padding: 6px 14px; background: #716de3; color: white; border: none; border-radius: 6px; font-weight: var(--type-heading-4-weight); cursor: pointer;">
               <i data-lucide="package-plus" class="inline-icon"></i> ตรวจรับพัสดุเข้าคลัง
             </button>
           ` : ''}

@@ -46,7 +46,7 @@
   border: 1px solid transparent;
   background: transparent;
   color: #64748b;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 13px;
   height: 42px;
   padding: 0 18px;
@@ -276,7 +276,7 @@
 
 .admin-header-toggle-label {
   font-size: 13px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #334155;
   white-space: nowrap;
   display: inline-flex;
@@ -308,7 +308,7 @@
   align-items: center;
   gap: 8px;
   font-size: 15.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--text-main);
   margin: 0;
   line-height: 1.3;
@@ -462,7 +462,7 @@
 
 .admin-kpi-label {
   font-size: 13px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #1e293b;
   white-space: nowrap;
   overflow: hidden;
@@ -472,7 +472,7 @@
 
 .admin-kpi-tag {
   font-size: 10px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #64748b;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -488,7 +488,7 @@
 
 .admin-kpi-val {
   font-size: 28px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   color: #0f172a;
   line-height: 1;
   letter-spacing: -0.03em;
@@ -514,7 +514,7 @@
   padding: 4px 10px;
   border-radius: 999px;
   font-size: 12.5px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: -0.01em;
 }
 .security-level-pill i,
@@ -528,7 +528,7 @@
   align-items: center;
   gap: 4px;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   padding: 3px 8px;
   border-radius: 6px;
   white-space: nowrap;
@@ -768,7 +768,7 @@ select.admin-filter-select:focus {
   height: 40px;
   padding: 0 16px;
   border-radius: 9999px !important;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 12.5px;
   cursor: pointer;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
@@ -847,7 +847,7 @@ select.admin-filter-select:focus {
   height: 40px;
   padding: 0 16px;
   border-radius: 9999px !important;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 12px;
   border: 1px solid #dc2626;
   box-shadow: 0 2px 8px rgba(239, 68, 68, 0.25);
@@ -894,7 +894,7 @@ select.admin-filter-select:focus {
 .admin-pagination-info {
   font-size: 12.5px;
   color: #64748b;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
 }
 
 .admin-pagination-controls {
@@ -911,7 +911,7 @@ select.admin-filter-select:focus {
   background: #ffffff;
   color: #334155;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -942,7 +942,7 @@ select.admin-filter-select:focus {
   background: #ffffff;
   color: #334155;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -992,7 +992,7 @@ select.admin-filter-select:focus {
   border: 1px solid #a7f3d0;
   border-radius: 9999px;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   letter-spacing: -0.01em;
   white-space: nowrap;
 }
@@ -1011,7 +1011,7 @@ select.admin-filter-select:focus {
   padding: 4px 10px !important;
   border-radius: 8px !important;
   font-size: 12px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   display: inline-flex !important;
   align-items: center !important;
   gap: 5px !important;
@@ -1037,7 +1037,7 @@ select.admin-filter-select:focus {
   padding: 4px 10px !important;
   border-radius: 8px !important;
   font-size: 12px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   display: inline-flex !important;
   align-items: center !important;
   gap: 5px !important;
@@ -1114,7 +1114,7 @@ select.admin-filter-select:focus {
   gap: 8px;
   padding: 10px 24px;
   font-size: 13.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   border-radius: 10px;
   background: var(--primary-purple, var(--color-ring)) !important;
   color: #ffffff !important;
@@ -1145,7 +1145,7 @@ select.admin-filter-select:focus {
 .admin-template-presets-label {
   font-size: 12.5px;
   color: #64748b;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   display: flex;
   align-items: center;
   gap: 6px;
@@ -1161,7 +1161,7 @@ select.admin-filter-select:focus {
 .preset-pill-btn {
   padding: 6px 14px;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   border-radius: 20px;
   background: #ffffff;
   border: 1px solid #cbd5e1;
@@ -1210,7 +1210,7 @@ select.admin-filter-select:focus {
 }
 
 .admin-toggle-title {
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 13.5px;
   color: #1e293b;
   line-height: 1.35;
@@ -1225,7 +1225,7 @@ select.admin-filter-select:focus {
 
 .admin-toggle-status {
   font-size: 12.5px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #1e293b;
   min-width: 50px;
 }
@@ -1258,7 +1258,7 @@ select.admin-filter-select:focus {
 .admin-danger-title {
   margin: 0 0 4px 0;
   font-size: 14.5px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #1e293b;
 }
 
@@ -1282,7 +1282,7 @@ select.admin-filter-select:focus {
   white-space: nowrap;
   padding: 8px 18px;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   border-radius: 10px;
 }
 
@@ -1308,7 +1308,7 @@ select.admin-filter-select:focus {
 .admin-table-container th {
   background: #f8fafc;
   padding: 10px 8px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 12px;
   color: var(--text-muted);
   border-bottom: 1px solid var(--border-color);
@@ -1369,7 +1369,7 @@ select.admin-filter-select:focus {
     height: 38px !important;
     padding: 0 12px !important;
     font-size: 12.5px !important;
-    font-weight: 600 !important;
+    font-weight: var(--type-heading-4-weight) !important;
     gap: 6px !important;
     display: flex !important;
     align-items: center !important;
@@ -1392,7 +1392,7 @@ select.admin-filter-select:focus {
   .admin-horizontal-menu .admin-menu-item.active {
     background: #ffffff !important;
     color: var(--primary-purple, var(--color-primary)) !important;
-    font-weight: 700 !important;
+    font-weight: var(--type-heading-2-weight) !important;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
   }
 
@@ -1679,7 +1679,7 @@ select.admin-filter-select:focus {
     height: 34px !important;
     padding: 0 3px !important;
     font-size: 11px !important;
-    font-weight: 600 !important;
+    font-weight: var(--type-heading-4-weight) !important;
     gap: 3px !important;
     display: flex !important;
     align-items: center !important;
@@ -1706,7 +1706,7 @@ select.admin-filter-select:focus {
   .admin-horizontal-menu .admin-menu-item.active {
     background: #ffffff !important;
     color: var(--primary-purple, var(--color-primary)) !important;
-    font-weight: 700 !important;
+    font-weight: var(--type-heading-2-weight) !important;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
   }
   .admin-horizontal-menu .admin-menu-item.active i,
@@ -1748,7 +1748,7 @@ select.admin-filter-select:focus {
   .admin-tab-title-group h2,
   .admin-tab h2 {
     font-size: 13px !important;
-    font-weight: 700 !important;
+    font-weight: var(--type-heading-2-weight) !important;
     line-height: 1.35 !important;
     margin: 0 0 2px 0 !important;
   }
@@ -1769,7 +1769,7 @@ select.admin-filter-select:focus {
   }
   .admin-toggle-title {
     font-size: 11px !important;
-    font-weight: 600 !important;
+    font-weight: var(--type-heading-4-weight) !important;
     line-height: 1.3 !important;
     color: #1e293b !important;
   }
@@ -1826,7 +1826,7 @@ select.admin-filter-select:focus {
   #panel-admin .form-label,
   #panel-admin label:not(.toggle-switch-wrapper) {
     font-size: 10.5px !important;
-    font-weight: 600 !important;
+    font-weight: var(--type-heading-4-weight) !important;
     margin-bottom: 3px !important;
     color: #334155 !important;
   }
@@ -1900,7 +1900,7 @@ select.admin-filter-select:focus {
     width: 100% !important;
     height: 38px !important;
     font-size: 11.5px !important;
-    font-weight: 600 !important;
+    font-weight: var(--type-heading-4-weight) !important;
     justify-content: center !important;
     border-radius: 8px !important;
     box-sizing: border-box !important;
@@ -2057,7 +2057,7 @@ select.admin-filter-select:focus {
     flex: 1 1 100% !important;
     height: 36px !important;
     font-size: 11.5px !important;
-    font-weight: 600 !important;
+    font-weight: var(--type-heading-4-weight) !important;
     order: -1 !important;
     border-radius: 8px !important;
   }
@@ -2087,7 +2087,7 @@ select.admin-filter-select:focus {
   .admin-user-mobile-card h4,
   .admin-user-mobile-card .user-card-name {
     font-size: 11.5px !important;
-    font-weight: 600 !important;
+    font-weight: var(--type-heading-4-weight) !important;
   }
   .admin-user-mobile-card .user-card-dept,
   .admin-user-mobile-card .user-card-email,
@@ -2099,7 +2099,7 @@ select.admin-filter-select:focus {
 .admin-table-container th {
   background: #f8fafc;
   padding: 10px 8px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   font-size: 12px;
   color: var(--text-muted);
   border-bottom: 1px solid var(--border-color);
@@ -2213,7 +2213,7 @@ select.admin-filter-select:focus {
 .nyc-metro-tag-pill {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
   font-size: 10px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   background: var(--metro-chip-bg, rgba(0, 0, 0, 0.1));
@@ -2226,7 +2226,7 @@ select.admin-filter-select:focus {
 .nyc-metro-station-name {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
   font-size: 17px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   line-height: 1.25;
   letter-spacing: -0.025em;
   margin: 0;
@@ -2240,7 +2240,7 @@ select.admin-filter-select:focus {
 
 .nyc-metro-station-sub {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: var(--metro-sub, rgba(0, 0, 0, 0.68));
   margin: 0;
   letter-spacing: -0.01em;
@@ -2296,7 +2296,7 @@ select.admin-filter-select:focus {
   align-items: center;
   justify-content: center;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   font-size: 13px;
   color: #000000;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18), inset 0 1px 1px rgba(255, 255, 255, 0.5);
@@ -2316,7 +2316,7 @@ select.admin-filter-select:focus {
 .nyc-metro-line-label {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
   font-size: 10px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   opacity: 0.72;
@@ -2339,7 +2339,7 @@ select.admin-filter-select:focus {
   align-items: center;
   gap: 5px;
   font-size: 10.5px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: inherit;
   cursor: pointer;
   transition: all 0.18s ease;
@@ -2352,7 +2352,7 @@ select.admin-filter-select:focus {
 }
 
 .nyc-metro-metric-val {
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   font-size: 11.5px;
 }
 
@@ -2396,7 +2396,7 @@ select.admin-filter-select:focus {
 .nyc-metro-big-num {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
   font-size: 56px;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   line-height: 0.8;
   letter-spacing: -0.06em;
   color: inherit;
@@ -2531,7 +2531,7 @@ body.dark-mode #labRoomModal .nyc-metro-modal {
   align-items: center;
   justify-content: center;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   font-size: 22px;
   letter-spacing: -0.04em;
   flex-shrink: 0;
@@ -2557,7 +2557,7 @@ body.dark-mode #labRoomModal .nyc-metro-modal {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
   background: #fccc0a;
   color: #000000;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   font-size: 9.5px;
   letter-spacing: 0.06em;
   padding: 1.5px 6px;
@@ -2570,7 +2570,7 @@ body.dark-mode #labRoomModal .nyc-metro-modal {
 
 .mta-system-sub {
   font-size: 10px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   color: #a1a1aa;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2582,7 +2582,7 @@ body.dark-mode #labRoomModal .nyc-metro-modal {
 .nyc-metro-modal-title {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
   font-size: 18px;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: -0.025em;
   color: #ffffff !important;
   margin: 0;
@@ -2628,7 +2628,7 @@ body.dark-mode #labRoomModal .nyc-metro-modal {
   gap: 12px;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
   font-size: 10px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: 0.06em;
   color: #52525b;
   text-transform: uppercase;
@@ -2658,7 +2658,7 @@ body.dark-mode .nyc-metro-subbar {
 
 .nyc-metro-subbar-item.code-indicator {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   color: #000000;
   background: rgba(0, 0, 0, 0.08);
   padding: 2px 8px;
@@ -2725,7 +2725,7 @@ body.dark-mode .nyc-metro-modal-body {
   align-items: center;
   gap: 6px;
   font-size: 11.5px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: 0.04em;
   color: #0f172a;
   text-transform: uppercase;
@@ -2738,7 +2738,7 @@ body.dark-mode .nyc-metro-label {
 
 .nyc-metro-label-num {
   font-size: 9.5px;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   background: #000000;
   color: #ffffff;
   padding: 1px 5px;
@@ -2753,12 +2753,12 @@ body.dark-mode .nyc-metro-label-num {
 
 .nyc-metro-required {
   color: #ef4444;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
 }
 
 .nyc-metro-sublabel-tag {
   font-size: 9.5px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: 0.06em;
   color: #71717a;
   background: #ffffff;
@@ -2801,7 +2801,7 @@ body.dark-mode .nyc-metro-input-icon {
   background: #ffffff !important;
   padding: 9px 12px 9px 36px !important;
   font-size: 13.5px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   color: #0f172a !important;
   outline: none !important;
   box-sizing: border-box !important;
@@ -2853,7 +2853,7 @@ body.dark-mode .nyc-metro-hint {
   color: var(--bullet-fg, #ffffff);
   border: 2px solid transparent;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   font-size: 14px;
   cursor: pointer;
   display: inline-flex;
@@ -2942,7 +2942,7 @@ body.dark-mode .nyc-metro-hex-input-wrap {
 
 .nyc-metro-hex-prefix {
   font-size: 10px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   background: #e2e8f0;
   color: #475569;
   padding: 6px 7px;
@@ -2960,7 +2960,7 @@ body.dark-mode .nyc-metro-hex-prefix {
   background: transparent !important;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
   font-size: 12.5px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   text-transform: uppercase !important;
   padding: 6px 8px !important;
   color: #0f172a !important;
@@ -3003,7 +3003,7 @@ body.dark-mode .nyc-metro-preview-section {
   align-items: center;
   justify-content: space-between;
   font-size: 10.5px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: 0.04em;
   color: #475569;
   text-transform: uppercase;
@@ -3042,7 +3042,7 @@ body.dark-mode .nyc-metro-preview-header {
   bottom: -15px;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
   font-size: 92px;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   line-height: 1;
   color: rgba(255, 255, 255, 0.05);
   pointer-events: none;
@@ -3080,7 +3080,7 @@ body.dark-mode .nyc-metro-preview-header {
   align-items: center;
   justify-content: center;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   font-size: 20px;
   letter-spacing: -0.04em;
   flex-shrink: 0;
@@ -3100,7 +3100,7 @@ body.dark-mode .nyc-metro-preview-header {
 .nyc-subway-sign-station-name {
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   color: #ffffff;
   letter-spacing: -0.015em;
   white-space: nowrap;
@@ -3114,7 +3114,7 @@ body.dark-mode .nyc-metro-preview-header {
   align-items: center;
   gap: 6px;
   font-size: 11px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #a1a1aa;
   letter-spacing: 0.03em;
   text-transform: uppercase;
@@ -3161,7 +3161,7 @@ body.dark-mode .nyc-metro-preview-header {
   border: 1.5px solid #e2e8f0;
   background: #f8fafc;
   font-size: 11px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #334155;
   margin-top: 2px;
   width: fit-content;
@@ -3175,7 +3175,7 @@ body.dark-mode .nyc-metro-tab-preview-chip {
 
 .nyc-metro-tab-chip-label {
   font-size: 9.5px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   color: #64748b;
   letter-spacing: 0.05em;
 }
@@ -3189,7 +3189,7 @@ body.dark-mode .nyc-metro-tab-preview-chip {
 }
 
 .nyc-metro-tab-text {
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
 }
 
 .nyc-metro-tab-count {
@@ -3198,7 +3198,7 @@ body.dark-mode .nyc-metro-tab-preview-chip {
   border-radius: 6px;
   background: #f1f5f9;
   color: #64748b;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
 }
 
 body.dark-mode .nyc-metro-tab-count {
@@ -3231,7 +3231,7 @@ body.dark-mode .nyc-metro-modal-footer {
   border-radius: 4px;
   padding: 4px 8px;
   font-size: 9px;
-  font-weight: 900;
+  font-weight: var(--type-heading-2-weight);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -3261,7 +3261,7 @@ body.dark-mode .nyc-metro-caution-pill {
   border-radius: 8px;
   padding: 9px 15px;
   font-size: 12.5px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   border: 1.5px solid #cbd5e1;
   background: #ffffff;
   color: #475569;
@@ -3291,7 +3291,7 @@ body.dark-mode .nyc-metro-btn-cancel:hover {
   border-radius: 8px;
   padding: 9px 20px;
   font-size: 13px;
-  font-weight: 800;
+  font-weight: var(--type-heading-2-weight);
   border: none;
   background: #000000;
   color: #ffffff;
@@ -3430,7 +3430,7 @@ body.dark-mode .nyc-metro-btn-save:hover {
 
 .grade-level-badge {
   font-size: 16px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #0f172a;
   display: flex;
   align-items: center;
@@ -3439,7 +3439,7 @@ body.dark-mode .nyc-metro-btn-save:hover {
 
 .grade-level-category {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #64748b;
   background: #f1f5f9;
   padding: 2px 8px;
@@ -3458,7 +3458,7 @@ body.dark-mode .nyc-metro-btn-save:hover {
 
 .room-stepper-label {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #475569;
 }
 
@@ -3479,7 +3479,7 @@ body.dark-mode .nyc-metro-btn-save:hover {
   align-items: center;
   justify-content: center;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   cursor: pointer;
   transition: all 0.15s ease;
 }
@@ -3499,7 +3499,7 @@ body.dark-mode .nyc-metro-btn-save:hover {
   min-width: 28px;
   text-align: center;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: var(--type-heading-2-weight);
   color: #0f172a;
 }
 
@@ -3513,7 +3513,7 @@ body.dark-mode .nyc-metro-btn-save:hover {
 
 .grade-room-tag {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #059669;
   background: #ecfdf5;
   border: 1px solid #a7f3d0;
@@ -3562,7 +3562,7 @@ body.dark-mode .nyc-metro-btn-save:hover {
 
 .program-prefix-badge {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   color: #d97706;
   background: #fffbeb;
   border: 1px solid #fde68a;
@@ -3579,7 +3579,7 @@ body.dark-mode .nyc-metro-btn-save:hover {
   padding: 6px 12px;
   border-radius: 20px;
   font-size: 12.5px;
-  font-weight: 500;
+  font-weight: var(--type-caption-weight);
   color: #334155;
 }
 

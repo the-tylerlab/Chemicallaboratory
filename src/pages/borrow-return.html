@@ -24,11 +24,11 @@
               <div style="width: 48px; height: 48px; border-radius: 50%; background: #ffffff; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15); display: flex; align-items: center; justify-content: center; margin: 0 auto 14px auto; color: var(--primary-purple);">
                 <i data-lucide="lock" style="width: 24px; height: 24px;"></i>
               </div>
-              <h3 style="font-size: 16px; font-weight: 700; color: #1e293b; margin-bottom: 6px;">โหมดบุคคลทั่วไป (Guest / Public)</h3>
+              <h3 style="font-size: 16px; font-weight: var(--type-heading-2-weight); color: #1e293b; margin-bottom: 6px;">โหมดบุคคลทั่วไป (Guest / Public)</h3>
               <p style="font-size: 13px; color: #64748b; line-height: 1.6; max-width: 380px; margin: 0 auto 16px auto;">
                 บุคคลทั่วไปสามารถสืบค้นและดูข้อมูลสารเคมี/พัสดุและ SDS ได้อย่างเดียว หากต้องการทำรายการยืม-คืนพัสดุ กรุณาเข้าสู่ระบบด้วย Teacher ID
               </p>
-              <button type="button" class="btn btn-primary" onclick="openLoginModal()" style="display: inline-flex; align-items: center; gap: 8px; padding: 9px 20px; font-size: 13px; font-weight: 600; background: var(--primary-purple); border: none; border-radius: 8px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.25);">
+              <button type="button" class="btn btn-primary" onclick="openLoginModal()" style="display: inline-flex; align-items: center; gap: 8px; padding: 9px 20px; font-size: 13px; font-weight: var(--type-heading-4-weight); background: var(--primary-purple); border: none; border-radius: 8px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.25);">
                 <i data-lucide="log-in" style="width: 16px; height: 16px;"></i>
                 <span>เข้าสู่ระบบด้วย Teacher ID</span>
               </button>
@@ -36,7 +36,7 @@
 
             <form id="borrowForm">
               <div class="form-group">
-                <label class="form-label" style="font-weight: 600; font-size: 14px;">ประเภทรายการ <span style="color: var(--accent-red);">*</span></label>
+                <label class="form-label" style="font-weight: var(--type-heading-4-weight); font-size: 14px;">ประเภทรายการ <span style="color: var(--accent-red);">*</span></label>
                 <div class="transaction-cards-container">
                   <label class="transaction-card">
                     <input type="radio" name="borrowType" id="typeBorrow" value="borrow" checked class="transaction-card-input">
@@ -97,7 +97,7 @@
 
               <!-- Checklist for items to be returned -->
               <div class="form-group" id="returnItemsChecklistGroup" style="display: none; margin-top: 12px; margin-bottom: 16px;">
-                <label class="form-label" style="font-weight: 600;">ตรวจสอบรายการค้างยืมและระบุของชำรุด (ถ้ามี)</label>
+                <label class="form-label" style="font-weight: var(--type-heading-4-weight);">ตรวจสอบรายการค้างยืมและระบุของชำรุด (ถ้ามี)</label>
                 <div id="returnItemsChecklistContainer" style="border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 12px; display: flex; flex-direction: column; gap: 10px; background-color: #f9fafb; max-height: 220px; overflow-y: auto; overflow-x: hidden; width: 100%; max-width: 100%; box-sizing: border-box;">
                   <!-- List of items dynamically generated -->
                 </div>
@@ -148,7 +148,7 @@
               </div>
 
               <div class="form-actions" style="margin-top: 24px;">
-                <button type="submit" class="btn btn-primary" id="btnSubmitBorrow" style="background: #9996f2; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; border-radius: 10px; padding: 10px 22px; box-shadow: 0 4px 14px rgba(143, 140, 240, 0.25);">
+                <button type="submit" class="btn btn-primary" id="btnSubmitBorrow" style="background: #9996f2; display: inline-flex; align-items: center; gap: 8px; font-weight: var(--type-heading-4-weight); border-radius: 10px; padding: 10px 22px; box-shadow: 0 4px 14px rgba(143, 140, 240, 0.25);">
                   <i data-lucide="check-circle" style="width: 18px; height: 18px;"></i>
                   <span>บันทึกรายการ</span>
                 </button>
@@ -168,7 +168,7 @@
               <!-- Export Actions for Borrow/Return History (Unified with Lab Booking Toolbar Style) -->
               <div id="borrowExportActions" style="display: flex; gap: 8px; align-items: center; width: 100%; margin-top: 6px; flex-wrap: wrap;">
                 <div class="borrow-filter-container" style="flex: 1.2; min-width: 170px; position: relative;">
-                  <select id="exportBorrowRoomFilter" class="booking-action-btn booking-filter-select" style="width: 100%; padding-left: 36px; padding-right: 28px; cursor: pointer; text-align: left; appearance: none; -webkit-appearance: none; font-size: 13px; font-weight: 500; color: #334155;">
+                  <select id="exportBorrowRoomFilter" class="booking-action-btn booking-filter-select" style="width: 100%; padding-left: 36px; padding-right: 28px; cursor: pointer; text-align: left; appearance: none; -webkit-appearance: none; font-size: 13px; font-weight: var(--type-caption-weight); color: #334155;">
                     <option value="all">ทุกห้องปฏิบัติการ</option>
                     <option value="Lab 4">ห้องปฏิบัติการวิทยาศาสตร์ อาคารราฟาเอล</option>
                     <option value="Lab 5">ห้องศูนย์ สสวท. (วิทยาศาสตร์) อาคารราฟาเอล</option>

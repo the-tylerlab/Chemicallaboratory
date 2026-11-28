@@ -13,7 +13,7 @@
   background-color: var(--accent-orange-light);
   color: var(--accent-orange);
   border: 1px solid rgba(249, 115, 22, 0.15);
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   padding: 4px 10px;
   border-radius: 6px;
   font-size: 12px;
@@ -24,7 +24,7 @@
   background-color: var(--accent-green-light);
   color: var(--accent-green);
   border: 1px solid rgba(10, 185, 129, 0.15);
-  font-weight: 600;
+  font-weight: var(--type-heading-4-weight);
   padding: 4px 10px;
   border-radius: 6px;
   font-size: 12px;
@@ -57,7 +57,7 @@ select.booking-filter-select {
   border: 1px solid var(--border-color) !important;
   box-shadow: var(--shadow-sm) !important;
   font-size: 13px !important;
-  font-weight: 500 !important;
+  font-weight: var(--type-caption-weight) !important;
   color: #334155 !important;
   padding: 0 32px 0 34px !important;
   box-sizing: border-box !important;
@@ -110,7 +110,7 @@ select.booking-filter-select:focus {
 #panel-lab-booking .booking-table-container thead th {
   background: #f8fafc !important;
   color: #475569 !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   font-size: 12px !important;
   padding: 12px 14px !important;
   border-bottom: 1px solid #e2e8f0 !important;

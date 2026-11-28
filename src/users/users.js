@@ -142,17 +142,17 @@ export function renderUsersTable() {
 
     return `
       <tr>
-        <td style="font-family: monospace; font-size: 13px; font-weight: 600;">${tId}</td>
+        <td style="font-family: monospace; font-size: 13px; font-weight: var(--type-heading-4-weight);">${tId}</td>
         <td>
           <div style="display: flex; align-items: center; gap: 8px;">
-            <div style="width: 28px; height: 28px; border-radius: 50%; background: ${color}; color: white; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700;">
+            <div style="width: 28px; height: 28px; border-radius: 50%; background: ${color}; color: white; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: var(--type-heading-2-weight);">
               ${getUserInitials(u.name)}
             </div>
-            <span style="font-weight: 600; color: #1e293b;">${name}</span>
+            <span style="font-weight: var(--type-heading-4-weight); color: #1e293b;">${name}</span>
           </div>
         </td>
         <td>
-          <span style="display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; background: ${color}15; color: ${color};">
+          <span style="display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: var(--type-heading-4-weight); background: ${color}15; color: ${color};">
             ${r} - ${rName}
           </span>
         </td>

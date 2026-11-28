@@ -173,8 +173,8 @@
   --font-weight-light: 300;
   --font-weight-normal: var(--type-body-weight);
   --font-weight-medium: var(--type-caption-weight);
-  --font-weight-semibold: var(--type-heading-1-weight);
-  --font-weight-bold: 700;
+  --font-weight-semibold: var(--type-heading-4-weight);
+  --font-weight-bold: var(--type-heading-1-weight);
 
   /* Letter Spacings */
   --letter-spacing-tight: var(--type-heading-1-tracking);

@@ -2410,7 +2410,7 @@ window.renderActivityLogs = function() {
               <i data-lucide="search-x" style="width: 28px; height: 28px;"></i>
             </div>
             <div>
-              <div style="font-size: 16px; font-weight: 600; color: #1e293b;">ไม่พบข้อมูลประวัติการใช้งานตามเงื่อนไข</div>
+              <div style="font-size: 16px; font-weight: var(--type-heading-4-weight); color: #1e293b;">ไม่พบข้อมูลประวัติการใช้งานตามเงื่อนไข</div>
               <div style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">ลองเปลี่ยนคำค้นหา หรือรีเซ็ตตัวกรองด้านบน</div>
             </div>
             ${totalCount === 0 ? `
@@ -2439,19 +2439,19 @@ window.renderActivityLogs = function() {
     const actorLower = (log.actor || '').toLowerCase();
     if (actorLower === 'admin') {
       actorBadgeHtml = `
-        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; background: #fdf2f8; color: #be185d; border: 1px solid #fbcfe8;">
+        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: var(--type-heading-4-weight); background: #fdf2f8; color: #be185d; border: 1px solid #fbcfe8;">
           <i data-lucide="shield" style="width: 13px; height: 13px;"></i> Admin
         </span>
       `;
     } else if (actorLower === 'teacher' || actorLower.includes('อาจารย์') || actorLower.includes('จนท')) {
       actorBadgeHtml = `
-        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; background: #f1f0ff; color: #716de3; border: 1px solid #bfdbfe;">
+        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: var(--type-heading-4-weight); background: #f1f0ff; color: #716de3; border: 1px solid #bfdbfe;">
           <i data-lucide="graduation-cap" style="width: 13px; height: 13px;"></i> Teacher
         </span>
       `;
     } else {
       actorBadgeHtml = `
-        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0;">
+        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: var(--type-heading-4-weight); background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0;">
           <i data-lucide="user" style="width: 13px; height: 13px;"></i> ${log.actor || 'Student'}
         </span>
       `;
@@ -2462,31 +2462,31 @@ window.renderActivityLogs = function() {
     let actionBadgeHtml = '';
     if (act.includes('เพิ่ม') || act.includes('นำเข้า') || act.includes('สร้าง')) {
       actionBadgeHtml = `
-        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 600; background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0;">
+        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: var(--type-heading-4-weight); background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0;">
           <i data-lucide="plus-circle" style="width: 14px; height: 14px;"></i> ${log.action}
         </span>
       `;
     } else if (act.includes('ลบ') || act.includes('delete')) {
       actionBadgeHtml = `
-        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 600; background: #fef2f2; color: #dc2626; border: 1px solid #fecaca;">
+        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: var(--type-heading-4-weight); background: #fef2f2; color: #dc2626; border: 1px solid #fecaca;">
           <i data-lucide="trash-2" style="width: 14px; height: 14px;"></i> ${log.action}
         </span>
       `;
     } else if (act.includes('ยืม') || act.includes('คืน') || act.includes('borrow')) {
       actionBadgeHtml = `
-        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 600; background: #e5e4ff; color: #716de3; border: 1px solid #c7d2fe;">
+        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: var(--type-heading-4-weight); background: #e5e4ff; color: #716de3; border: 1px solid #c7d2fe;">
           <i data-lucide="repeat" style="width: 14px; height: 14px;"></i> ${log.action}
         </span>
       `;
     } else if (act.includes('แก้ไข') || act.includes('ย้าย') || act.includes('update')) {
       actionBadgeHtml = `
-        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 600; background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa;">
+        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: var(--type-heading-4-weight); background: #fff7ed; color: #c2410c; border: 1px solid #fed7aa;">
           <i data-lucide="edit-3" style="width: 14px; height: 14px;"></i> ${log.action}
         </span>
       `;
     } else {
       actionBadgeHtml = `
-        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 600; background: #f8fafc; color: #475569; border: 1px solid #e2e8f0;">
+        <span style="display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: var(--type-heading-4-weight); background: #f8fafc; color: #475569; border: 1px solid #e2e8f0;">
           <i data-lucide="info" style="width: 14px; height: 14px;"></i> ${log.action}
         </span>
       `;
@@ -2495,7 +2495,7 @@ window.renderActivityLogs = function() {
     html += `
       <tr style="border-bottom: 1px solid var(--border-color); transition: background 0.15s ease;" onmouseover="this.style.background='#f8fafc'" onmouseout="this.style.background='white'">
         <td style="padding: 14px 18px; vertical-align: middle;">
-          <div style="font-weight: 600; color: #1e293b; font-size: 13px;">${dateFormatted}</div>
+          <div style="font-weight: var(--type-heading-4-weight); color: #1e293b; font-size: 13px;">${dateFormatted}</div>
           <div style="font-size: 11.5px; color: var(--text-muted); display: flex; align-items: center; gap: 4px; margin-top: 2px;">
             <i data-lucide="clock" style="width: 12px; height: 12px;"></i> ${timeFormatted}
           </div>
@@ -3320,7 +3320,7 @@ function getItemDisplayName(item) {
 function formatItemName(name) {
   if (!name) return "-";
   const displayName = getItemDisplayName({ name });
-  return `<span class="name-th" style="display: block; font-weight: 600;">${displayName}</span>`;
+  return `<span class="name-th" style="display: block; font-weight: var(--type-heading-4-weight);">${displayName}</span>`;
 }
 
 function getRoomThaiName(room) {
@@ -3845,7 +3845,7 @@ function openReportIssueModal(defaultRoom = "") {
     `,
     showCloseButton: false,
     showCancelButton: false,
-    confirmButtonText: '<span style="display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 600;"><i data-lucide="send" style="width: 15px; height: 15px;"></i> <span>ส่งแจ้งปัญหา</span></span>',
+    confirmButtonText: '<span style="display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: var(--type-heading-4-weight);"><i data-lucide="send" style="width: 15px; height: 15px;"></i> <span>ส่งแจ้งปัญหา</span></span>',
     didOpen: () => {
       if (window.lucide) lucide.createIcons();
     },
@@ -4023,11 +4023,11 @@ window.showContactAdminModal = function() {
   const fireContact = (typeof emergencyContactsData !== "undefined" && emergencyContactsData.fire) ? emergencyContactsData.fire : "199";
 
   Swal.fire({
-    title: '<div style="display: flex; align-items: center; gap: 8px; justify-content: center; font-size: 18px; font-weight: 700; color: #1e293b;"><i data-lucide="shield-alert" style="color: #8f8cf0; width: 22px; height: 22px;"></i> <span>ติดต่อผู้ดูแลระบบ (L3 / L4)</span></div>',
+    title: '<div style="display: flex; align-items: center; gap: 8px; justify-content: center; font-size: 18px; font-weight: var(--type-heading-2-weight); color: #1e293b;"><i data-lucide="shield-alert" style="color: #8f8cf0; width: 22px; height: 22px;"></i> <span>ติดต่อผู้ดูแลระบบ (L3 / L4)</span></div>',
     html: `
       <div style="text-align: left; font-size: 13.5px; line-height: 1.6; color: #334155; padding: 4px 2px;">
         <div style="background: #f1f0ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; color: #1e40af;">
-          <div style="font-weight: 600; margin-bottom: 4px; display: flex; align-items: center; gap: 6px;">
+          <div style="font-weight: var(--type-heading-4-weight); margin-bottom: 4px; display: flex; align-items: center; gap: 6px;">
             <i data-lucide="info" style="width: 16px; height: 16px; color: #8f8cf0;"></i>
             <span>คำแนะนำการแก้ไขข้อมูล</span>
           </div>
@@ -4040,8 +4040,8 @@ window.showContactAdminModal = function() {
               <i data-lucide="shield-check" style="width: 18px; height: 18px;"></i>
             </div>
             <div style="min-width: 0;">
-              <div style="font-size: 11.5px; color: #64748b; font-weight: 600;">ผู้ดูแลระบบ / แอดมินหลัก (L3)</div>
-              <div style="color: #8f8cf0; font-weight: 700; font-size: 13.5px;">${adminContact}</div>
+              <div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-heading-4-weight);">ผู้ดูแลระบบ / แอดมินหลัก (L3)</div>
+              <div style="color: #8f8cf0; font-weight: var(--type-heading-2-weight); font-size: 13.5px;">${adminContact}</div>
             </div>
           </div>
 
@@ -4050,8 +4050,8 @@ window.showContactAdminModal = function() {
               <i data-lucide="heart-pulse" style="width: 18px; height: 18px;"></i>
             </div>
             <div style="min-width: 0;">
-              <div style="font-size: 11.5px; color: #64748b; font-weight: 600;">ห้องพยาบาล / หน่วยปฐมพยาบาล</div>
-              <div style="color: #059669; font-weight: 700; font-size: 13.5px;">${nurseContact}</div>
+              <div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-heading-4-weight);">ห้องพยาบาล / หน่วยปฐมพยาบาล</div>
+              <div style="color: #059669; font-weight: var(--type-heading-2-weight); font-size: 13.5px;">${nurseContact}</div>
             </div>
           </div>
 
@@ -4060,8 +4060,8 @@ window.showContactAdminModal = function() {
               <i data-lucide="flame" style="width: 18px; height: 18px;"></i>
             </div>
             <div style="min-width: 0;">
-              <div style="font-size: 11.5px; color: #64748b; font-weight: 600;">แจ้งเหตุฉุกเฉิน / ดับเพลิง</div>
-              <div style="color: #dc2626; font-weight: 700; font-size: 13.5px;">${fireContact}</div>
+              <div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-heading-4-weight);">แจ้งเหตุฉุกเฉิน / ดับเพลิง</div>
+              <div style="color: #dc2626; font-weight: var(--type-heading-2-weight); font-size: 13.5px;">${fireContact}</div>
             </div>
           </div>
         </div>
@@ -4175,7 +4175,7 @@ function renderFeedbacksList() {
           <div style="color: #10b981;">
             <i data-lucide="check-circle" style="width: 36px; height: 36px;"></i>
           </div>
-          <div style="font-size: 14px; font-weight: 600; color: #334155;">ไม่มีรายการแจ้งปัญหาค้างดำเนินการ ทุกจุดพร้อมใช้งาน</div>
+          <div style="font-size: 14px; font-weight: var(--type-heading-4-weight); color: #334155;">ไม่มีรายการแจ้งปัญหาค้างดำเนินการ ทุกจุดพร้อมใช้งาน</div>
         </div>
       `;
     } else {
@@ -4191,7 +4191,7 @@ function renderFeedbacksList() {
           <div style="color: #94a3b8;">
             <i data-lucide="inbox" style="width: 36px; height: 36px;"></i>
           </div>
-          <div style="font-size: 14px; font-weight: 600; color: #64748b;">ยังไม่มีรายการที่ได้รับการแก้ไขในระบบ</div>
+          <div style="font-size: 14px; font-weight: var(--type-heading-4-weight); color: #64748b;">ยังไม่มีรายการที่ได้รับการแก้ไขในระบบ</div>
         </div>
       `;
     } else {
@@ -4216,26 +4216,26 @@ async function editFeedback(id) {
     html: `
       <div style="text-align: left; display: flex; flex-direction: column; gap: 14px; font-family: var(--font-sans);">
         <div>
-          <label style="font-size: 13px; font-weight: 600; color: #334155; display: block; margin-bottom: 6px;">ชื่อรายการ / หัวข้อปัญหา</label>
+          <label style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #334155; display: block; margin-bottom: 6px;">ชื่อรายการ / หัวข้อปัญหา</label>
           <input id="swal-fb-title" class="swal2-input" style="width: 100%; margin: 0; font-size: 14.5px; box-sizing: border-box; height: 44px;" value="${currentTitle}" placeholder="ชื่อรายการปัญหา">
         </div>
         <div>
-          <label style="font-size: 13px; font-weight: 600; color: #334155; display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px;">
+          <label style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #334155; display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px;">
             <span>รหัสปัญหา</span>
             <span style="font-size: 11.5px; color: #64748b; font-weight: normal;">(ระบบรันเลขอัตโนมัติ หรือแก้ไขเองได้)</span>
           </label>
-          <input id="swal-fb-code" class="swal2-input" style="width: 100%; margin: 0; font-size: 14.5px; box-sizing: border-box; height: 44px; background-color: #f8fafc; font-weight: 600;" value="${currentCode}" placeholder="เช่น ISSUE-001">
+          <input id="swal-fb-code" class="swal2-input" style="width: 100%; margin: 0; font-size: 14.5px; box-sizing: border-box; height: 44px; background-color: #f8fafc; font-weight: var(--type-heading-4-weight);" value="${currentCode}" placeholder="เช่น ISSUE-001">
         </div>
         <div>
-          <label style="font-size: 13px; font-weight: 600; color: #334155; display: block; margin-bottom: 6px;">สถานที่จัดเก็บ / ผู้แจ้ง</label>
+          <label style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #334155; display: block; margin-bottom: 6px;">สถานที่จัดเก็บ / ผู้แจ้ง</label>
           <input id="swal-fb-location" class="swal2-input" style="width: 100%; margin: 0; font-size: 14.5px; box-sizing: border-box; height: 44px;" value="${currentLocation}" placeholder="เช่น จัดเก็บ: Lab 1 > หน้าตู้ A (ผู้แจ้ง: สมชาย)">
         </div>
         <div>
-          <label style="font-size: 13px; font-weight: 600; color: #334155; display: block; margin-bottom: 6px;">รายละเอียดปัญหา / บันทึกอาการ</label>
+          <label style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #334155; display: block; margin-bottom: 6px;">รายละเอียดปัญหา / บันทึกอาการ</label>
           <input id="swal-fb-detail" class="swal2-input" style="width: 100%; margin: 0; font-size: 14.5px; box-sizing: border-box; height: 44px;" value="${currentDetail}" placeholder="เช่น น้ำหยดตลอดเวลา หรือ เปลี่ยนชิ้นใหม่แล้ว">
         </div>
         <div>
-          <label style="font-size: 13px; font-weight: 600; color: #334155; display: block; margin-bottom: 6px;">สถานะการดำเนินการ</label>
+          <label style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #334155; display: block; margin-bottom: 6px;">สถานะการดำเนินการ</label>
           <select id="swal-fb-status" class="swal2-select" style="width: 100%; margin: 0; font-size: 14.5px; display: block; box-sizing: border-box; height: 44px;">
             <option value="repair" ${fb.status === 'repair' ? 'selected' : ''}>รอช่างซ่อม</option>
             <option value="pending" ${fb.status === 'pending' ? 'selected' : ''}>รอดำเนินการ</option>
@@ -4318,11 +4318,11 @@ async function changeFeedbackStatus(id) {
         
         <!-- Issue Info Badge Header -->
         <div style="background-color: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 16px; padding: 12px 14px; margin-bottom: 18px; display: flex; align-items: center; gap: 10px;">
-          <span style="background-color: #e5e4ff; color: #716de3; border: 1px solid #d8d6fb; padding: 4px 8px; border-radius: 8px; font-size: 12px; font-weight: 700; font-family: monospace; flex-shrink: 0;">${issueCode}</span>
-          <span style="font-size: 14px; font-weight: 600; color: #1e293b; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">${issueTitle}</span>
+          <span style="background-color: #e5e4ff; color: #716de3; border: 1px solid #d8d6fb; padding: 4px 8px; border-radius: 8px; font-size: 12px; font-weight: var(--type-heading-2-weight); font-family: monospace; flex-shrink: 0;">${issueCode}</span>
+          <span style="font-size: 14px; font-weight: var(--type-heading-4-weight); color: #1e293b; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;">${issueTitle}</span>
         </div>
 
-        <div style="font-size: 12.5px; font-weight: 700; color: #64748b; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px;">เลือกสถานะที่ต้องการ:</div>
+        <div style="font-size: 12.5px; font-weight: var(--type-heading-2-weight); color: #64748b; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px;">เลือกสถานะที่ต้องการ:</div>
 
         <!-- Custom Status Option Cards -->
         <div class="status-options-grid" style="display: flex; flex-direction: column; gap: 10px;">
@@ -4334,8 +4334,8 @@ async function changeFeedbackStatus(id) {
                 <i data-lucide="wrench" style="width: 20px; height: 20px;"></i>
               </div>
               <div>
-                <div style="font-size: 14.5px; font-weight: 700; color: #1e293b;">รอช่างซ่อม</div>
-                <div style="font-size: 12px; color: #64748b; font-weight: 500;">แจ้งช่างเข้าตรวจเช็ก/ซ่อมแซม</div>
+                <div style="font-size: 14.5px; font-weight: var(--type-heading-2-weight); color: #1e293b;">รอช่างซ่อม</div>
+                <div style="font-size: 12px; color: #64748b; font-weight: var(--type-caption-weight);">แจ้งช่างเข้าตรวจเช็ก/ซ่อมแซม</div>
               </div>
             </div>
             <input type="radio" name="swal-status-choice" value="repair" ${currentStatus === 'repair' ? 'checked' : ''} style="width: 18px; height: 18px; accent-color: #f59e0b; cursor: pointer;">
@@ -4348,8 +4348,8 @@ async function changeFeedbackStatus(id) {
                 <i data-lucide="clock" style="width: 20px; height: 20px;"></i>
               </div>
               <div>
-                <div style="font-size: 14.5px; font-weight: 700; color: #1e293b;">รอดำเนินการ</div>
-                <div style="font-size: 12px; color: #64748b; font-weight: 500;">อยู่ระหว่างประสานงาน / รอตรวจเช็ก</div>
+                <div style="font-size: 14.5px; font-weight: var(--type-heading-2-weight); color: #1e293b;">รอดำเนินการ</div>
+                <div style="font-size: 12px; color: #64748b; font-weight: var(--type-caption-weight);">อยู่ระหว่างประสานงาน / รอตรวจเช็ก</div>
               </div>
             </div>
             <input type="radio" name="swal-status-choice" value="pending" ${currentStatus === 'pending' ? 'checked' : ''} style="width: 18px; height: 18px; accent-color: #8f8cf0; cursor: pointer;">
@@ -4362,8 +4362,8 @@ async function changeFeedbackStatus(id) {
                 <i data-lucide="check-circle-2" style="width: 20px; height: 20px;"></i>
               </div>
               <div>
-                <div style="font-size: 14.5px; font-weight: 700; color: #065f46;">แก้ไขแล้ว</div>
-                <div style="font-size: 12px; color: #047857; font-weight: 500;">ดำเนินการแก้ไขเรียบร้อย พร้อมใช้งาน</div>
+                <div style="font-size: 14.5px; font-weight: var(--type-heading-2-weight); color: #065f46;">แก้ไขแล้ว</div>
+                <div style="font-size: 12px; color: #047857; font-weight: var(--type-caption-weight);">ดำเนินการแก้ไขเรียบร้อย พร้อมใช้งาน</div>
               </div>
             </div>
             <input type="radio" name="swal-status-choice" value="resolved" ${currentStatus === 'resolved' ? 'checked' : ''} style="width: 18px; height: 18px; accent-color: #10b981; cursor: pointer;">
@@ -4429,30 +4429,30 @@ async function openCreateFeedbackModal() {
 
   const defaultCode = "ISSUE-" + Math.floor(1000 + Math.random() * 9000);
   const { value: formValues } = await Swal.fire({
-    title: '<div style="font-size: 18px; font-weight: 700; color: #1e293b;">แจ้งปัญหา / แจ้งซ่อมบำรุง</div>',
+    title: '<div style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #1e293b;">แจ้งปัญหา / แจ้งซ่อมบำรุง</div>',
     html: `
       <div style="display: flex; flex-direction: column; gap: 12px; text-align: left; font-size: 13px;">
         <div>
-          <label style="font-weight: 600; color: #475569; display: block; margin-bottom: 4px;">รหัสรายการ</label>
+          <label style="font-weight: var(--type-heading-4-weight); color: #475569; display: block; margin-bottom: 4px;">รหัสรายการ</label>
           <input id="swal-fb-code" class="swal2-input" style="margin: 0; width: 100%; box-sizing: border-box; font-size: 13px; height: 38px; background: #f8fafc;" value="${defaultCode}" readonly>
         </div>
         <div>
-          <label style="font-weight: 600; color: #475569; display: block; margin-bottom: 4px;">หัวข้อปัญหา / รายการอุปกรณ์ <span style="color: #ef4444;">*</span></label>
+          <label style="font-weight: var(--type-heading-4-weight); color: #475569; display: block; margin-bottom: 4px;">หัวข้อปัญหา / รายการอุปกรณ์ <span style="color: #ef4444;">*</span></label>
           <input id="swal-fb-title" class="swal2-input" placeholder="เช่น เครื่องดูดควันชำรุด, สารเคมีหกเลอะ" style="margin: 0; width: 100%; box-sizing: border-box; font-size: 13px; height: 38px;">
         </div>
         <div>
-          <label style="font-weight: 600; color: #475569; display: block; margin-bottom: 4px;">ห้องปฏิบัติการ / จุดจัดเก็บ <span style="color: #ef4444;">*</span></label>
+          <label style="font-weight: var(--type-heading-4-weight); color: #475569; display: block; margin-bottom: 4px;">ห้องปฏิบัติการ / จุดจัดเก็บ <span style="color: #ef4444;">*</span></label>
           <input id="swal-fb-location" class="swal2-input" placeholder="เช่น Lab 401 > ตู้ดูดควัน B" style="margin: 0; width: 100%; box-sizing: border-box; font-size: 13px; height: 38px;">
         </div>
         <div>
-          <label style="font-weight: 600; color: #475569; display: block; margin-bottom: 4px;">สถานะการดำเนินการ</label>
+          <label style="font-weight: var(--type-heading-4-weight); color: #475569; display: block; margin-bottom: 4px;">สถานะการดำเนินการ</label>
           <select id="swal-fb-status" class="swal2-select" style="margin: 0; width: 100%; box-sizing: border-box; font-size: 13px; height: 38px;">
             <option value="pending">รอดำเนินการ (Pending)</option>
             <option value="repair">รอช่างซ่อมบำรุง (Maintenance)</option>
           </select>
         </div>
         <div>
-          <label style="font-weight: 600; color: #475569; display: block; margin-bottom: 4px;">รายละเอียดเพิ่มเติม</label>
+          <label style="font-weight: var(--type-heading-4-weight); color: #475569; display: block; margin-bottom: 4px;">รายละเอียดเพิ่มเติม</label>
           <textarea id="swal-fb-detail" class="swal2-textarea" placeholder="ระบุรายละเอียดอาการผิดปกติ หรือข้อสังเกตเพื่อความปลอดภัย..." style="margin: 0; width: 100%; box-sizing: border-box; font-size: 13px; height: 75px; resize: vertical;"></textarea>
         </div>
       </div>
@@ -4699,7 +4699,7 @@ function renderDashboardUrgentAlerts() {
     container.innerHTML = `
       <div style="display: flex; align-items: center; gap: 12px; padding: 16px; background-color: rgba(16, 185, 129, 0.06); border: 1px solid rgba(16, 185, 129, 0.15); border-radius: var(--border-radius-md); color: #10b981; font-size: 13px; height: 100%; flex: 1; justify-content: center;">
         <i data-lucide="check-circle" style="width: 20px; height: 20px; flex-shrink: 0;"></i>
-        <div style="font-weight: 500;">คลังพัสดุเรียบร้อยดี! ไม่มีรายการหมดอายุหรือใกล้หมดสต็อกในขณะนี้</div>
+        <div style="font-weight: var(--type-caption-weight);">คลังพัสดุเรียบร้อยดี! ไม่มีรายการหมดอายุหรือใกล้หมดสต็อกในขณะนี้</div>
       </div>
     `;
     return;
@@ -4730,8 +4730,8 @@ function renderDashboardUrgentAlerts() {
       <div style="display: flex; gap: 10px; padding: 10px 14px; background-color: ${bg}; border: 1px solid ${border}; border-radius: var(--border-radius-md); transition: var(--transition-fast); align-items: center; ${isUrgentAlertsExpanded ? '' : 'flex: 1; min-height: 52px;'}">
         <div style="display: flex; flex-direction: column; gap: 3px; flex: 1; justify-content: center;">
           <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-            <span style="font-size: 11px; font-weight: 700; color: ${textColor}; background: ${isExpired ? 'rgba(239, 68, 68, 0.1)' : 'rgba(249, 115, 22, 0.1)'}; padding: 2px 6px; border-radius: 4px;">${alertLabel}</span>
-            <span style="font-size: 13px; font-weight: 600; color: #0f172a;">${getItemDisplayName(item)}</span>
+            <span style="font-size: 11px; font-weight: var(--type-heading-2-weight); color: ${textColor}; background: ${isExpired ? 'rgba(239, 68, 68, 0.1)' : 'rgba(249, 115, 22, 0.1)'}; padding: 2px 6px; border-radius: 4px;">${alertLabel}</span>
+            <span style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #0f172a;">${getItemDisplayName(item)}</span>
           </div>
           <div style="font-size: 11px; color: var(--text-muted); padding-left: 4px; line-height: 1.3;">
             ${descText}
@@ -4751,12 +4751,12 @@ function renderDashboardUrgentAlerts() {
     if (!isUrgentAlertsExpanded) {
       html += `
         <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border-color, #e2e8f0); flex-wrap: wrap;">
-          <button type="button" onclick="navigateToUrgentItems(event)" style="background: none; border: none; font-size: 12px; color: var(--primary, #4f46e5); font-weight: 600; cursor: pointer; padding: 4px 8px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;" title="ไปที่หน้ารายการพัสดุและสารเคมีทั้งหมดที่อยู่ในสถานะเตือนด่วน">
+          <button type="button" onclick="navigateToUrgentItems(event)" style="background: none; border: none; font-size: 12px; color: var(--primary, #4f46e5); font-weight: var(--type-heading-4-weight); cursor: pointer; padding: 4px 8px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;" title="ไปที่หน้ารายการพัสดุและสารเคมีทั้งหมดที่อยู่ในสถานะเตือนด่วน">
             <span>ดูรายการแจ้งเตือนด่วนอีก ${urgentItems.length - 3} รายการ...</span>
             <i data-lucide="arrow-right" style="width: 13px; height: 13px;"></i>
           </button>
           <span style="color: var(--text-muted, #94a3b8); font-size: 11px;">•</span>
-          <button type="button" onclick="toggleUrgentAlertsExpand(event)" style="background: rgba(99, 102, 241, 0.08); border: 1px solid rgba(99, 102, 241, 0.2); font-size: 11px; color: var(--primary, #4f46e5); font-weight: 500; cursor: pointer; padding: 3px 8px; border-radius: 12px; display: inline-flex; align-items: center; gap: 4px;" title="แสดงรายการเตือนด่วนทั้งหมดในกล่องนี้">
+          <button type="button" onclick="toggleUrgentAlertsExpand(event)" style="background: rgba(99, 102, 241, 0.08); border: 1px solid rgba(99, 102, 241, 0.2); font-size: 11px; color: var(--primary, #4f46e5); font-weight: var(--type-caption-weight); cursor: pointer; padding: 3px 8px; border-radius: 12px; display: inline-flex; align-items: center; gap: 4px;" title="แสดงรายการเตือนด่วนทั้งหมดในกล่องนี้">
             <i data-lucide="chevrons-down" style="width: 12px; height: 12px;"></i>
             <span>คลี่ดูที่นี่</span>
           </button>
@@ -4765,12 +4765,12 @@ function renderDashboardUrgentAlerts() {
     } else {
       html += `
         <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border-color, #e2e8f0); flex-wrap: wrap;">
-          <button type="button" onclick="toggleUrgentAlertsExpand(event)" style="background: rgba(148, 163, 184, 0.12); border: 1px solid rgba(148, 163, 184, 0.25); font-size: 11px; color: var(--text-color, #334155); font-weight: 500; cursor: pointer; padding: 3px 8px; border-radius: 12px; display: inline-flex; align-items: center; gap: 4px;">
+          <button type="button" onclick="toggleUrgentAlertsExpand(event)" style="background: rgba(148, 163, 184, 0.12); border: 1px solid rgba(148, 163, 184, 0.25); font-size: 11px; color: var(--text-color, #334155); font-weight: var(--type-caption-weight); cursor: pointer; padding: 3px 8px; border-radius: 12px; display: inline-flex; align-items: center; gap: 4px;">
             <i data-lucide="chevrons-up" style="width: 12px; height: 12px;"></i>
             <span>ย่อรายการ (แสดง 3 รายการ)</span>
           </button>
           <span style="color: var(--text-muted, #94a3b8); font-size: 11px;">•</span>
-          <button type="button" onclick="navigateToUrgentItems(event)" style="background: none; border: none; font-size: 12px; color: var(--primary, #4f46e5); font-weight: 600; cursor: pointer; padding: 4px 8px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;">
+          <button type="button" onclick="navigateToUrgentItems(event)" style="background: none; border: none; font-size: 12px; color: var(--primary, #4f46e5); font-weight: var(--type-heading-4-weight); cursor: pointer; padding: 4px 8px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px;">
             <span>เปิดดูในหน้ารายการทั้งหมด (${urgentItems.length} รายการ)</span>
             <i data-lucide="arrow-right" style="width: 13px; height: 13px;"></i>
           </button>
@@ -5128,10 +5128,10 @@ function renderItemsTable() {
             <span class="product-name">${formatItemName(item.name)}</span>
           </div>
         </td>
-        <td data-label="จำนวนคงเหลือ" class="col-qty text-right" style="font-weight: 600; font-size: 14px;">${item.qty} ${item.unit}</td>
+        <td data-label="จำนวนคงเหลือ" class="col-qty text-right" style="font-weight: var(--type-heading-4-weight); font-size: 14px;">${item.qty} ${item.unit}</td>
         <td data-label="CAS No." class="col-cas" style="color: var(--text-muted); font-size: 12px; font-family: monospace;">${item.casNo || '-'}</td>
         <td data-label="วันหมดอายุ" class="col-expiry">
-          <span style="${status === 'expired' ? 'color: var(--accent-red); font-weight: 600;' : ''}">
+          <span style="${status === 'expired' ? 'color: var(--accent-red); font-weight: var(--type-heading-4-weight);' : ''}">
             ${formatThaiDate(item.expiry)}
           </span>
         </td>
@@ -5166,7 +5166,7 @@ function renderItemsTable() {
               </button>
               ` : ''}
               ${(((item.category && item.category.includes('ครุภัณฑ์')) || item.isAsset) && (isL3Plus || canManageItemInRoom(item.room))) ? `
-              <button class="dropdown-action-btn" onclick="event.stopPropagation(); toggleRowDropdown(${originalIndex}, this); openAssetAuditModal('${item.code}')" style="color: var(--primary-purple); font-weight: 600;">
+              <button class="dropdown-action-btn" onclick="event.stopPropagation(); toggleRowDropdown(${originalIndex}, this); openAssetAuditModal('${item.code}')" style="color: var(--primary-purple); font-weight: var(--type-heading-4-weight);">
                 <i data-lucide="clipboard-check"></i>
                 <span>ตรวจนับครุภัณฑ์ประจำปี</span>
               </button>
@@ -5677,7 +5677,7 @@ function applyRoleRestrictionsToItemForm(overrideRoom = null) {
       const roomVal = assigned[0];
       roomWrap.innerHTML = `
         <input type="text" id="itemRoom" value="${roomVal}" readonly 
-          style="background-color: #f1f5f9; cursor: not-allowed; color: #334155; border: 1px solid #cbd5e1; font-weight: 600;" 
+          style="background-color: #f1f5f9; cursor: not-allowed; color: #334155; border: 1px solid #cbd5e1; font-weight: var(--type-heading-4-weight);" 
           title="ห้องนี้ถูกกำหนดตามสิทธิ์ L2 ที่ได้รับมอบหมาย (${roomVal})">
       `;
 
@@ -5697,7 +5697,7 @@ function applyRoleRestrictionsToItemForm(overrideRoom = null) {
       const optionsHtml = assigned.map(r => `<option value="${r}" ${r === currentSelected ? 'selected' : ''}>${r}</option>`).join("");
       
       roomWrap.innerHTML = `
-        <select id="itemRoom" class="form-control" style="font-weight: 500; color: #1e293b; background-color: #ffffff; cursor: pointer; border: 1px solid #cbd5e1;">
+        <select id="itemRoom" class="form-control" style="font-weight: var(--type-caption-weight); color: #1e293b; background-color: #ffffff; cursor: pointer; border: 1px solid #cbd5e1;">
           ${optionsHtml}
         </select>
       `;
@@ -6069,7 +6069,7 @@ function setupFormHandlers() {
               html: `
                 <div style="font-size: 13.5px; text-align: left; color: #334155; line-height: 1.6;">
                   <p style="margin-bottom: 8px;">พบ <b>"${conflictName}"</b> ซึ่งเป็นสารประเภท <b>"${typeLabels[conflictType]}"</b> จัดเก็บอยู่ใน <b>"${room} &gt; ${cabinet}"</b> เรียบร้อยแล้ว</p>
-                  <p style="margin-bottom: 8px; color: #dc2626; font-weight: 500;">สารประเภท "${typeLabels[chemicalType]}" และ "${typeLabels[conflictType]}" ไม่ควรจัดเก็บร่วมกันในตู้เดียวกันตามมาตรฐานความปลอดภัย</p>
+                  <p style="margin-bottom: 8px; color: #dc2626; font-weight: var(--type-caption-weight);">สารประเภท "${typeLabels[chemicalType]}" และ "${typeLabels[conflictType]}" ไม่ควรจัดเก็บร่วมกันในตู้เดียวกันตามมาตรฐานความปลอดภัย</p>
                   <p style="margin: 0; color: #64748b; font-size: 12.5px;">คุณต้องการบันทึกการจัดเก็บร่วมกันต่อไปใช่หรือไม่?</p>
                 </div>
               `,
@@ -7240,14 +7240,14 @@ async function processImportRowsMatrix(rows) {
     title: 'นำเข้าข้อมูลสำเร็จ!',
     summaryHtml: `
       <div style="font-size:13.5px; color:#334155; text-align:left; line-height:1.65; padding: 4px 0;">
-        <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px; font-weight:700; color:#0f172a;">
+        <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px; font-weight:var(--type-heading-2-weight); color:#0f172a;">
           <span style="display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:50%; background:#ecfdf5; color:#059669; font-size:12px;">✓</span>
           <span>บันทึกพัสดุและสารเคมีลงระบบแล้ว <b>${importList.length} รายการ</b></span>
         </div>
         <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:10px 14px; margin-bottom:8px;">
-          <div style="color:#059669; font-weight:600;">• เพิ่มรายการใหม่: <b>${addedCount}</b> รายการ</div>
-          <div style="color:#6366f1; font-weight:600;">• อัปเดตสต็อกเดิม: <b>${updatedCount}</b> รายการ</div>
-          ${errorCount > 0 ? `<div style="color:#e11d48; font-weight:600;">• ข้ามแถวที่ไม่สมบูรณ์: <b>${errorCount}</b> แถว</div>` : ''}
+          <div style="color:#059669; font-weight:var(--type-heading-4-weight);">• เพิ่มรายการใหม่: <b>${addedCount}</b> รายการ</div>
+          <div style="color:#6366f1; font-weight:var(--type-heading-4-weight);">• อัปเดตสต็อกเดิม: <b>${updatedCount}</b> รายการ</div>
+          ${errorCount > 0 ? `<div style="color:#e11d48; font-weight:var(--type-heading-4-weight);">• ข้ามแถวที่ไม่สมบูรณ์: <b>${errorCount}</b> แถว</div>` : ''}
         </div>
         <div style="font-size:12px; color:#64748b;">ซิงค์ขึ้น Supabase Cloud และ Google Sheets แบบเรียลไทม์เรียบร้อยแล้ว</div>
       </div>
@@ -7553,7 +7553,7 @@ function renderSelectedBorrowItems() {
     html += `
       <div class="selected-item-row" style="display: flex; align-items: center; justify-content: space-between; background: #ffffff; border: 1px solid var(--border-color); border-radius: var(--border-radius-sm); padding: 8px 12px; gap: 12px;">
         <div style="display: flex; flex-direction: column; gap: 6px; flex: 1;">
-          <span style="font-weight: 600; font-size: 13.5px; color: var(--text-main); line-height: 1.5;">${item.name}</span>
+          <span style="font-weight: var(--type-heading-4-weight); font-size: 13.5px; color: var(--text-main); line-height: 1.5;">${item.name}</span>
           <span style="font-size: 11px; color: var(--text-muted);">
             รหัส: ${item.code} | คงเหลือในคลัง: ${item.maxQty} ${item.unit}
           </span>
@@ -7889,7 +7889,7 @@ function setupBorrowForm() {
     if (borrowedTx.length === 0) {
       containerGroup.style.display = "block";
       container.innerHTML = `
-        <div style="font-size: 13px; color: var(--text-muted); text-align: center; padding: 12px; font-weight: 500;">
+        <div style="font-size: 13px; color: var(--text-muted); text-align: center; padding: 12px; font-weight: var(--type-caption-weight);">
           ไม่มีรายการพัสดุค้างยืมสำหรับชื่อนี้
         </div>
       `;
@@ -7903,7 +7903,7 @@ function setupBorrowForm() {
       html += `
         <div class="return-item-row" style="display: flex; align-items: center; justify-content: space-between; padding: 8px 12px; background: #ffffff; border: 1px solid #e5e7eb; border-radius: 8px; font-size: 13px; width: 100%; max-width: 100%; overflow: hidden; box-sizing: border-box;">
           <div style="flex: 1; min-width: 0; padding-right: 8px;">
-            <div style="font-weight: 600; color: #111827; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${item.name}">
+            <div style="font-weight: var(--type-heading-4-weight); color: #111827; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${item.name}">
               ${item.name}
             </div>
             <div style="font-size: 11px; color: #6b7280; margin-top: 2px;">
@@ -7911,7 +7911,7 @@ function setupBorrowForm() {
             </div>
           </div>
           <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
-            <label style="font-size: 11px; color: var(--accent-red); font-weight: 600; display: flex; align-items: center; gap: 4px; cursor: pointer; user-select: none; margin-bottom: 0;">
+            <label style="font-size: 11px; color: var(--accent-red); font-weight: var(--type-heading-4-weight); display: flex; align-items: center; gap: 4px; cursor: pointer; user-select: none; margin-bottom: 0;">
               <input type="checkbox" class="damage-checkbox" data-tx-id="${tx.id}" style="width: 14px; height: 14px; cursor: pointer;">
               <span>ชำรุด</span>
             </label>
@@ -8325,8 +8325,8 @@ function renderTransactionsTable() {
 
     const isReturned = (tx.status === "returned" || tx.type === "return" || tx.type === "RETURN");
     const statusBadge = isReturned
-      ? `<span class="badge-status approved" style="color:#10b981; font-size:11px; font-weight:600; background:rgba(16,185,129,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#10b981;"></span> คืนแล้ว</span>`
-      : `<span class="badge-status pending" style="color:#f59e0b; font-size:11px; font-weight:600; background:rgba(245,158,11,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#f59e0b;"></span> กำลังยืม</span>`;
+      ? `<span class="badge-status approved" style="color:#10b981; font-size:11px; font-weight:var(--type-heading-4-weight); background:rgba(16,185,129,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#10b981;"></span> คืนแล้ว</span>`
+      : `<span class="badge-status pending" style="color:#f59e0b; font-size:11px; font-weight:var(--type-heading-4-weight); background:rgba(245,158,11,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#f59e0b;"></span> กำลังยืม</span>`;
 
     const roomText = tx.room && tx.room !== "None" ? (typeof getRoomThaiName === "function" ? getRoomThaiName(tx.room) : tx.room) : "";
 
@@ -8345,8 +8345,8 @@ function renderTransactionsTable() {
     html += `
       <tr class="table-clickable-row" onclick="showTransactionDetail('${tx.id}')" style="cursor: pointer;" title="คลิกเพื่อดูรายละเอียดเพิ่มเติม">
         <td data-label="วันทำรายการ" style="vertical-align: top; padding: 14px 16px; width: 200px; white-space: nowrap;">
-          <div style="font-weight: 700; color: #0f172a; font-size: 13px; line-height: 1.3;">${prettyDate}</div>
-          ${timeText ? `<div style="font-size: 11.5px; color: #64748b; font-weight: 500; margin-top: 2px;">${timeText}</div>` : ''}
+          <div style="font-weight: var(--type-heading-2-weight); color: #0f172a; font-size: 13px; line-height: 1.3;">${prettyDate}</div>
+          ${timeText ? `<div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-caption-weight); margin-top: 2px;">${timeText}</div>` : ''}
           <div style="margin-top: 7px;">
             ${statusBadge}
           </div>
@@ -8354,18 +8354,18 @@ function renderTransactionsTable() {
         </td>
         <td data-label="รายการพัสดุและผู้ยืม" style="vertical-align: top; padding: 14px 16px;">
           <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
-            <div style="font-weight: 700; color: #0f172a; font-size: 14px; line-height: 1.4; word-break: break-word;">${escapeHTML(nameThai)}</div>
+            <div style="font-weight: var(--type-heading-2-weight); color: #0f172a; font-size: 14px; line-height: 1.4; word-break: break-word;">${escapeHTML(nameThai)}</div>
             ${roomText ? `
-              <span style="background: rgba(99,102,241,0.08); color: #716de3; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 600; display: inline-block; border: 1px solid rgba(99,102,241,0.18); word-break: break-word; white-space: nowrap;">${roomText}</span>
+              <span style="background: rgba(99,102,241,0.08); color: #716de3; padding: 2px 8px; border-radius: 6px; font-size: 11.5px; font-weight: var(--type-heading-4-weight); display: inline-block; border: 1px solid rgba(99,102,241,0.18); word-break: break-word; white-space: nowrap;">${roomText}</span>
             ` : ''}
           </div>
           <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 5px; font-size: 12px; color: #64748b;">
-            <span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f5f9; padding: 2px 7px; border-radius: 5px; font-size: 11px; font-weight: 600; color: #475569; border: 1px solid #e2e8f0;">${tx.itemCode || '-'}</span>
+            <span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f5f9; padding: 2px 7px; border-radius: 5px; font-size: 11px; font-weight: var(--type-heading-4-weight); color: #475569; border: 1px solid #e2e8f0;">${tx.itemCode || '-'}</span>
             ${(tx.qty || tx.quantity) ? `<span>• จำนวน: <strong style="color: #1e293b;">${tx.qty || tx.quantity}</strong> ${tx.unit || 'ชิ้น'}</span>` : ''}
           </div>
           ${tx.borrower ? `
           <div style="margin-top: 6px; font-size: 12px; color: #475569; line-height: 1.4; word-break: break-word;">
-            ผู้ทำรายการ: <strong style="color: #0f172a; font-weight: 600;">${escapeHTML(tx.borrower)}</strong>
+            ผู้ทำรายการ: <strong style="color: #0f172a; font-weight: var(--type-heading-4-weight);">${escapeHTML(tx.borrower)}</strong>
           </div>` : ''}
         </td>
       </tr>
@@ -9504,9 +9504,9 @@ function setupBookingForm() {
       
       if (bsStatus) {
         if (bookingData.status === "pending") {
-          bsStatus.innerHTML = `<span style="color: #f59e0b; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="clock" style="width: 14px; height: 14px;"></i> รออนุมัติ (Pending)</span>`;
+          bsStatus.innerHTML = `<span style="color: #f59e0b; font-weight: var(--type-heading-4-weight); display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="clock" style="width: 14px; height: 14px;"></i> รออนุมัติ (Pending)</span>`;
         } else {
-          bsStatus.innerHTML = `<span style="color: #10b981; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="check-circle-2" style="width: 14px; height: 14px;"></i> อนุมัติแล้ว (Approved)</span>`;
+          bsStatus.innerHTML = `<span style="color: #10b981; font-weight: var(--type-heading-4-weight); display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="check-circle-2" style="width: 14px; height: 14px;"></i> อนุมัติแล้ว (Approved)</span>`;
         }
       }
 
@@ -9826,10 +9826,10 @@ function renderBookingsTable() {
     const isApproved = b.status === "approved";
     const isPending = b.status === "pending";
     const statusBadge = isApproved 
-      ? `<span class="badge-status approved" style="color:#10b981; font-size:11px; font-weight:600; background:rgba(16,185,129,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#10b981;"></span> อนุมัติแล้ว</span>` 
+      ? `<span class="badge-status approved" style="color:#10b981; font-size:11px; font-weight:var(--type-heading-4-weight); background:rgba(16,185,129,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#10b981;"></span> อนุมัติแล้ว</span>` 
       : (isPending 
-          ? `<span class="badge-status pending" style="color:#f59e0b; font-size:11px; font-weight:600; background:rgba(245,158,11,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#f59e0b;"></span> รออนุมัติ</span>` 
-          : `<span class="badge-status rejected" style="color:#ef4444; font-size:11px; font-weight:600; background:rgba(239,68,68,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#ef4444;"></span> ปฏิเสธ</span>`);
+          ? `<span class="badge-status pending" style="color:#f59e0b; font-size:11px; font-weight:var(--type-heading-4-weight); background:rgba(245,158,11,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#f59e0b;"></span> รออนุมัติ</span>` 
+          : `<span class="badge-status rejected" style="color:#ef4444; font-size:11px; font-weight:var(--type-heading-4-weight); background:rgba(239,68,68,0.1); padding:2px 8px; border-radius:12px; display:inline-flex; align-items:center; gap:4px;"><span style="width:6px; height:6px; border-radius:50%; background:#ef4444;"></span> ปฏิเสธ</span>`);
 
     let prepCount = 0;
     if (Array.isArray(b.prepItems)) {
@@ -9842,8 +9842,8 @@ function renderBookingsTable() {
     tableHtml += `
       <tr class="table-clickable-row" onclick="showBookingDetail('${b.id}')" style="cursor: pointer;" title="คลิกเพื่อดูรายละเอียดเพิ่มเติม">
         <td data-label="วันเวลาที่ใช้งาน" style="vertical-align: top; padding: 12px 14px; width: 195px; white-space: nowrap;">
-          <div style="font-weight: 700; color: #0f172a; font-size: 13px; line-height: 1.3;">${formattedDate}</div>
-          <div style="font-size: 11.5px; color: #475569; font-weight: 600; margin-top: 3px; display: flex; align-items: center; gap: 4px;">
+          <div style="font-weight: var(--type-heading-2-weight); color: #0f172a; font-size: 13px; line-height: 1.3;">${formattedDate}</div>
+          <div style="font-size: 11.5px; color: #475569; font-weight: var(--type-heading-4-weight); margin-top: 3px; display: flex; align-items: center; gap: 4px;">
             <i data-lucide="clock" style="width: 12px; height: 12px; color: #64748b; flex-shrink: 0;"></i>
             <span>${escapeHTML(timeInfo.time)}</span>
           </div>
@@ -9855,21 +9855,21 @@ function renderBookingsTable() {
         <td data-label="ห้องปฏิบัติการและรายละเอียดกิจกรรม" style="vertical-align: top; padding: 12px 16px;">
           <!-- 1. Room badge prominently featured at top -->
           <div style="margin-bottom: 5px;">
-            <span style="display: inline-flex; align-items: center; gap: 6px; background: rgba(99,102,241,0.08); color: #716de3; border: 1px solid rgba(99,102,241,0.24); padding: 3px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 700; word-break: break-word;">
+            <span style="display: inline-flex; align-items: center; gap: 6px; background: rgba(99,102,241,0.08); color: #716de3; border: 1px solid rgba(99,102,241,0.24); padding: 3px 10px; border-radius: 6px; font-size: 12.5px; font-weight: var(--type-heading-2-weight); word-break: break-word;">
               <i data-lucide="flask-conical" style="width: 13px; height: 13px; color: #716de3; flex-shrink: 0;"></i>
               <span>${escapeHTML(roomName || "ไม่ระบุห้องปฏิบัติการ")}</span>
             </span>
           </div>
 
           <!-- 2. Purpose / Activity (Clean 13px) -->
-          <div style="font-weight: 600; color: #1e293b; font-size: 13px; line-height: 1.4; word-break: break-word;">
+          <div style="font-weight: var(--type-heading-4-weight); color: #1e293b; font-size: 13px; line-height: 1.4; word-break: break-word;">
             ${escapeHTML(purpose)}
           </div>
 
           <!-- 3. Combined compact metadata (Reduced font, removed redundant prefixes) -->
           <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 4px; font-size: 11.5px; color: #64748b;">
-            ${booker ? `<span style="color: #334155; font-weight: 600;">${escapeHTML(booker)}</span>` : ''}
-            ${grade !== '-' ? `<span>• <span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f5f9; padding: 1px 6px; border-radius: 4px; font-weight: 600; color: #475569;">${escapeHTML(grade)}</span></span>` : ''}
+            ${booker ? `<span style="color: #334155; font-weight: var(--type-heading-4-weight);">${escapeHTML(booker)}</span>` : ''}
+            ${grade !== '-' ? `<span>• <span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f5f9; padding: 1px 6px; border-radius: 4px; font-weight: var(--type-heading-4-weight); color: #475569;">${escapeHTML(grade)}</span></span>` : ''}
             ${studentCountText ? `<span>• ${escapeHTML(studentCountText)}</span>` : ''}
             ${prepCount > 0 ? `<span>• เตรียม ${prepCount} รายการ</span>` : ''}
           </div>
@@ -9883,29 +9883,29 @@ function renderBookingsTable() {
         <!-- Room at top -->
         ${roomName ? `
           <div style="margin-bottom: 5px;">
-            <span style="display: inline-flex; align-items: center; gap: 6px; background: rgba(99,102,241,0.08); color: #716de3; border: 1px solid rgba(99,102,241,0.24); padding: 3px 10px; border-radius: 6px; font-size: 12px; font-weight: 700; word-break: break-word;">
+            <span style="display: inline-flex; align-items: center; gap: 6px; background: rgba(99,102,241,0.08); color: #716de3; border: 1px solid rgba(99,102,241,0.24); padding: 3px 10px; border-radius: 6px; font-size: 12px; font-weight: var(--type-heading-2-weight); word-break: break-word;">
               <i data-lucide="flask-conical" style="width: 13px; height: 13px; color: #716de3; flex-shrink: 0;"></i>
               <span>${escapeHTML(roomName)}</span>
             </span>
           </div>
         ` : ''}
 
-        <div class="booking-card-purpose" style="font-weight: 600; color: #1e293b; font-size: 13px; line-height: 1.4;">${escapeHTML(purpose)}</div>
+        <div class="booking-card-purpose" style="font-weight: var(--type-heading-4-weight); color: #1e293b; font-size: 13px; line-height: 1.4;">${escapeHTML(purpose)}</div>
 
         <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 5px; font-size: 11.5px; color: #64748b;">
-          <span style="display: inline-flex; align-items: center; gap: 4px; font-weight: 600; color: #0f172a;">
+          <span style="display: inline-flex; align-items: center; gap: 4px; font-weight: var(--type-heading-4-weight); color: #0f172a;">
             <i data-lucide="calendar" style="width: 12px; height: 12px; color: var(--primary-purple);"></i>
             ${formattedDate}
           </span>
-          <span style="display: inline-flex; align-items: center; gap: 4px; color: #475569; font-weight: 500;">
+          <span style="display: inline-flex; align-items: center; gap: 4px; color: #475569; font-weight: var(--type-caption-weight);">
             <i data-lucide="clock" style="width: 12px; height: 12px; color: #64748b;"></i>
             ${escapeHTML(timeInfo.time)}
           </span>
         </div>
 
         <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 5px; font-size: 11.5px; color: #64748b;">
-          ${booker ? `<span style="color: #334155; font-weight: 600;">${escapeHTML(booker)}</span>` : ''}
-          ${grade !== '-' ? `<span>• <span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f5f9; padding: 1px 6px; border-radius: 4px; font-weight: 600; color: #475569;">${escapeHTML(grade)}</span></span>` : ''}
+          ${booker ? `<span style="color: #334155; font-weight: var(--type-heading-4-weight);">${escapeHTML(booker)}</span>` : ''}
+          ${grade !== '-' ? `<span>• <span style="font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #f1f5f9; padding: 1px 6px; border-radius: 4px; font-weight: var(--type-heading-4-weight); color: #475569;">${escapeHTML(grade)}</span></span>` : ''}
           ${studentCountText ? `<span>• ${escapeHTML(studentCountText)}</span>` : ''}
           ${prepCount > 0 ? `<span>• เตรียม ${prepCount} รายการ</span>` : ''}
         </div>
@@ -10657,13 +10657,13 @@ window.renderPoDrafts = function() {
     html += `
       <div class="draft-item">
         <div style="display: flex; flex-direction: column; gap: 2px;">
-          <span style="font-weight: 600; color: var(--text-main); text-align: left;">${escapeHTML(item.name)}</span>
+          <span style="font-weight: var(--type-heading-4-weight); color: var(--text-main); text-align: left;">${escapeHTML(item.name)}</span>
           <span style="font-size: 11px; color: var(--text-muted); font-family: monospace; text-align: left;">
             <span style="font-family: monospace; background: #f8fafc; padding: 1px 4px; border-radius: 4px; border: 1px solid #e2e8f0;">${escapeHTML(item.code)}</span> • ${item.quantity} x ${item.unitPrice.toLocaleString('th-TH', { minimumFractionDigits: 2 })} บ.
           </span>
         </div>
         <div style="display: flex; align-items: center; gap: 12px;">
-          <span style="font-weight: 700; color: #ea580c;">${item.totalPrice.toLocaleString('th-TH', { minimumFractionDigits: 2 })} บ.</span>
+          <span style="font-weight: var(--type-heading-2-weight); color: #ea580c;">${item.totalPrice.toLocaleString('th-TH', { minimumFractionDigits: 2 })} บ.</span>
           <button type="button" class="action-icon-btn delete" onclick="deleteDraftItem(${index})" style="padding: 4px; width: 28px; height: 28px; border: none; background: transparent; cursor: pointer;" title="ลบรายการนี้">
             <i data-lucide="trash-2" style="width: 14px; height: 14px; color: var(--accent-red);"></i>
           </button>
@@ -10822,7 +10822,7 @@ function renderOrdersTable() {
         <td colspan="${isBackoffice ? 9 : 8}" style="text-align: center; padding: 48px 24px;">
           <div class="empty-state" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;">
             <div class="empty-state-icon" style="width: 48px; height: 48px; border-radius: 50%; background: var(--bg-hover, rgba(255,255,255,0.05)); display: flex; align-items: center; justify-content: center; color: var(--text-muted);"><i data-lucide="${searchQuery ? 'search-x' : 'shopping-cart'}" style="width: 24px; height: 24px;"></i></div>
-            <div class="empty-state-text" style="font-size: 14px; font-weight: 500; color: var(--text-secondary);">${searchQuery ? 'ไม่พบรายการที่ตรงกับคำค้นหา' : 'ยังไม่มีรายการสั่งซื้อ'}</div>
+            <div class="empty-state-text" style="font-size: 14px; font-weight: var(--type-caption-weight); color: var(--text-secondary);">${searchQuery ? 'ไม่พบรายการที่ตรงกับคำค้นหา' : 'ยังไม่มีรายการสั่งซื้อ'}</div>
             ${searchQuery ? '<div style="font-size: 12px; color: var(--text-muted);">ลองค้นหาด้วยคำอื่น หรือกดปุ่มล้างการค้นหา</div>' : ''}
           </div>
         </td>
@@ -11441,7 +11441,7 @@ window.openUserProfileModal = function() {
     const perms = getPermissionsForRole(roleLevel);
     permList.innerHTML = perms.map(p => `
       <div style="display: flex; align-items: center; gap: 9px; font-size: 12px; color: #334155; padding: 6px 10px; border-radius: 8px; background: #f8fafc; border: 1px solid #f1f5f9;">
-        <span style="display: inline-flex; align-items: center; justify-content: center; width: 17px; height: 17px; border-radius: 50%; background: #dcfce7; color: #15803d; font-size: 10px; font-weight: 700; flex-shrink: 0;"><i data-lucide="check" style="width: 11px; height: 11px;"></i></span>
+        <span style="display: inline-flex; align-items: center; justify-content: center; width: 17px; height: 17px; border-radius: 50%; background: #dcfce7; color: #15803d; font-size: 10px; font-weight: var(--type-heading-2-weight); flex-shrink: 0;"><i data-lucide="check" style="width: 11px; height: 11px;"></i></span>
         <span style="line-height: 1.35;">${escapeHtml(p)}</span>
       </div>
     `).join('');
@@ -11895,43 +11895,43 @@ window.showTransactionDetail = function(txId) {
   body.innerHTML = `
     <div style="display: flex; flex-direction: column; gap: 12px;">
       <div style="display: grid; grid-template-columns: 1fr 2fr; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px;">
-        <span style="font-weight: 600; color: var(--text-muted);">รายการพัสดุ:</span>
-        <span style="font-weight: 600; color: #0f172a;">${tx.itemName}</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--text-muted);">รายการพัสดุ:</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: #0f172a;">${tx.itemName}</span>
       </div>
       <div style="display: grid; grid-template-columns: 1fr 2fr; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px;">
-        <span style="font-weight: 600; color: var(--text-muted);">รหัสพัสดุ:</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--text-muted);">รหัสพัสดุ:</span>
         <span style="font-family: monospace; font-size: 13px;">${tx.itemCode}</span>
       </div>
       ${(isL3L4 && tx.id) ? `
       <div style="display: grid; grid-template-columns: 1fr 2fr; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px;">
-        <span style="font-weight: 600; color: var(--text-muted);">รหัสทำรายการ (Tx ID):</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--text-muted);">รหัสทำรายการ (Tx ID):</span>
         <span style="font-family: monospace; font-size: 13px; color: #64748b;">${tx.id}</span>
       </div>
       ` : ''}
       <div style="display: grid; grid-template-columns: 1fr 2fr; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px;">
-        <span style="font-weight: 600; color: var(--text-muted);">จำนวน:</span>
-        <span style="font-weight: 600;">${tx.qty} หน่วย</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--text-muted);">จำนวน:</span>
+        <span style="font-weight: var(--type-heading-4-weight);">${tx.qty} หน่วย</span>
       </div>
       ${tx.damagedQty && tx.damagedQty > 0 ? `
       <div style="display: grid; grid-template-columns: 1fr 2fr; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px;">
-        <span style="font-weight: 600; color: var(--accent-red);">ชำรุดเสียหาย:</span>
-        <span style="font-weight: 600; color: var(--accent-red);">${tx.damagedQty} หน่วย</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--accent-red);">ชำรุดเสียหาย:</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--accent-red);">${tx.damagedQty} หน่วย</span>
       </div>
       ` : ""}
       <div style="display: grid; grid-template-columns: 1fr 2fr; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px;">
-        <span style="font-weight: 600; color: var(--text-muted);">ผู้ทำรายการ:</span>
-        <span style="font-weight: 500;">${tx.borrower}</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--text-muted);">ผู้ทำรายการ:</span>
+        <span style="font-weight: var(--type-caption-weight);">${tx.borrower}</span>
       </div>
       <div style="display: grid; grid-template-columns: 1fr 2fr; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px;">
-        <span style="font-weight: 600; color: var(--text-muted);">วันที่ทำรายการ:</span>
-        <span style="font-weight: 600; color: #1e293b;">${formatPrettyThaiDate(tx.date || tx.createdAt)}</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--text-muted);">วันที่ทำรายการ:</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: #1e293b;">${formatPrettyThaiDate(tx.date || tx.createdAt)}</span>
       </div>
       <div style="display: grid; grid-template-columns: 1fr 2fr; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px;">
-        <span style="font-weight: 600; color: var(--text-muted);">ประเภท:</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--text-muted);">ประเภท:</span>
         <span><span class="${statusBadge}" style="display: inline-block;">${statusText}</span></span>
       </div>
       <div style="display: flex; flex-direction: column; gap: 4px;">
-        <span style="font-weight: 600; color: var(--text-muted);">หมายเหตุ / วัตถุประสงค์:</span>
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--text-muted);">หมายเหตุ / วัตถุประสงค์:</span>
         <div style="background-color: #f8fafc; border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 10px 12px; font-size: 13px; color: var(--text-main); font-style: italic; min-height: 50px;">
           ${tx.notes || "-"}
         </div>
@@ -11961,7 +11961,7 @@ window.showTransactionDetail = function(txId) {
 
     if (canReturn) {
       actionBtn = `
-        <button class="btn btn-primary" style="background-color: var(--accent-green); border-color: var(--accent-green); display: inline-flex; align-items: center; gap: 6px; padding: 8px 18px; border-radius: 10px; font-weight: 600;" onclick="closeDetailModal(); setTimeout(() => returnBorrowedItem('${tx.id}'), 200);">
+        <button class="btn btn-primary" style="background-color: var(--accent-green); border-color: var(--accent-green); display: inline-flex; align-items: center; gap: 6px; padding: 8px 18px; border-radius: 10px; font-weight: var(--type-heading-4-weight);" onclick="closeDetailModal(); setTimeout(() => returnBorrowedItem('${tx.id}'), 200);">
           <i data-lucide="check" style="width: 16px; height: 16px;"></i>
           <span>คืนพัสดุ</span>
         </button>
@@ -12056,7 +12056,7 @@ window.printBookingSlip = function(bkId) {
         @page { size: A4 portrait; margin: 15mm; }
         body { font-family: 'Sarabun', 'Segoe UI', Tahoma, sans-serif; font-size: 14px; color: #0f172a; line-height: 1.6; margin: 0; padding: 20px; }
         .slip-header { text-align: center; border-bottom: 2px solid #0f172a; padding-bottom: 12px; margin-bottom: 16px; }
-        .slip-title { font-size: 18px; font-weight: 700; margin: 0; }
+        .slip-title { font-size: 18px; font-weight: var(--type-heading-2-weight); margin: 0; }
         .slip-sub { font-size: 13px; color: #475569; margin-top: 4px; }
         .slip-meta { display: flex; justify-content: space-between; margin-bottom: 16px; font-size: 12px; }
         .slip-box { border: 1px solid #cbd5e1; border-radius: 8px; padding: 12px; margin-bottom: 14px; background: #fafafa; }
@@ -12064,7 +12064,7 @@ window.printBookingSlip = function(bkId) {
         .slip-field { display: flex; gap: 8px; }
         .slip-field strong { color: #334155; min-width: 100px; }
         table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; }
-        th { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px; font-weight: 700; }
+        th { background: #f1f5f9; border: 1px solid #cbd5e1; padding: 6px; font-weight: var(--type-heading-2-weight); }
         .slip-signatures { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; text-align: center; font-size: 12px; }
         .sig-line { border-bottom: 1px dashed #64748b; margin: 30px 10px 8px 10px; }
         @media print {
@@ -12097,7 +12097,7 @@ window.printBookingSlip = function(bkId) {
         </div>
       </div>
 
-      <div style="font-weight: 700; margin-top: 14px; margin-bottom: 4px;">รายการวัสดุ สารเคมี และอุปกรณ์ที่จัดเตรียม:</div>
+      <div style="font-weight: var(--type-heading-2-weight); margin-top: 14px; margin-bottom: 4px;">รายการวัสดุ สารเคมี และอุปกรณ์ที่จัดเตรียม:</div>
       <table>
         <thead>
           <tr>
@@ -12158,7 +12158,7 @@ window.showBookingDetail = function(bkId) {
   // Modern Modal Header
   title.innerHTML = `
     <i data-lucide="flask-conical" style="width: 20px; height: 20px; color: #8f8cf0;"></i>
-    <span style="font-weight: 700; font-size: 15px; color: #0f172a;">รายละเอียดการจองห้องปฏิบัติการ</span>
+    <span style="font-weight: var(--type-heading-2-weight); font-size: 15px; color: #0f172a;">รายละเอียดการจองห้องปฏิบัติการ</span>
   `;
 
   // Status configuration
@@ -12398,7 +12398,7 @@ function renderDashboardOverdueAlerts() {
     container.innerHTML = `
       <div style="display: flex; align-items: center; gap: 12px; padding: 16px; background-color: rgba(16, 185, 129, 0.06); border: 1px solid rgba(16, 185, 129, 0.15); border-radius: var(--border-radius-md); color: #10b981; font-size: 13px;">
         <i data-lucide="check-circle" style="width: 20px; height: 20px; flex-shrink: 0;"></i>
-        <div style="font-weight: 500;">ไม่มีรายการค้างคืนที่เกินกำหนดส่ง!</div>
+        <div style="font-weight: var(--type-caption-weight);">ไม่มีรายการค้างคืนที่เกินกำหนดส่ง!</div>
       </div>
     `;
     return;
@@ -12414,7 +12414,7 @@ function renderDashboardOverdueAlerts() {
     html += `
       <div style="display: flex; flex-direction: column; gap: 6px; padding: 12px 16px; background-color: rgba(239, 68, 68, 0.04); border: 1px solid rgba(239, 68, 68, 0.15); border-radius: var(--border-radius-md);">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
-          <span style="font-size: 13px; font-weight: 600; color: #0f172a;">${tx.itemName}</span>
+          <span style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #0f172a;">${tx.itemName}</span>
           <span class="badge badge-red" style="font-size: 10px; padding: 1px 6px; display: inline-flex; align-items: center; gap: 3px;"><i data-lucide="alert-triangle" style="width: 11px; height: 11px;"></i> เกินกำหนด ${getOverdueDays(tx.expectedReturnDate)} วัน</span>
         </div>
         <div style="display: flex; justify-content: space-between; font-size: 11px; color: var(--text-muted); flex-wrap: wrap; gap: 4px;">
@@ -12445,7 +12445,7 @@ function renderDashboardDamagedStats() {
     container.innerHTML = `
       <div style="display: flex; align-items: center; gap: 12px; padding: 16px; background-color: rgba(16, 185, 129, 0.06); border: 1px solid rgba(16, 185, 129, 0.15); border-radius: var(--border-radius-md); color: #10b981; font-size: 13px;">
         <i data-lucide="shield-check" style="width: 20px; height: 20px; flex-shrink: 0;"></i>
-        <div style="font-weight: 500;">ไม่มีรายการพัสดุที่ชำรุดหรืออยู่ระหว่างส่งซ่อม!</div>
+        <div style="font-weight: var(--type-caption-weight);">ไม่มีรายการพัสดุที่ชำรุดหรืออยู่ระหว่างส่งซ่อม!</div>
       </div>
     `;
     return;
@@ -12462,12 +12462,12 @@ function renderDashboardDamagedStats() {
   let html = `
     <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px;">
       <div style="background-color: rgba(239, 68, 68, 0.03); border: 1px solid rgba(239, 68, 68, 0.1); border-radius: var(--border-radius-md); padding: 12px; text-align: center;">
-        <div style="font-size: 11px; color: var(--text-muted); font-weight: 500;">ชำรุดทั้งหมด</div>
-        <div style="font-size: 20px; font-weight: 700; color: var(--accent-red); margin-top: 4px;">${totalDamaged}</div>
+        <div style="font-size: 11px; color: var(--text-muted); font-weight: var(--type-caption-weight);">ชำรุดทั้งหมด</div>
+        <div style="font-size: 20px; font-weight: var(--type-heading-2-weight); color: var(--accent-red); margin-top: 4px;">${totalDamaged}</div>
       </div>
       <div style="background-color: rgba(245, 158, 11, 0.03); border: 1px solid rgba(245, 158, 11, 0.1); border-radius: var(--border-radius-md); padding: 12px; text-align: center;">
-        <div style="font-size: 11px; color: var(--text-muted); font-weight: 500;">อยู่ระหว่างส่งซ่อม</div>
-        <div style="font-size: 20px; font-weight: 700; color: var(--accent-orange); margin-top: 4px;">${totalRepair}</div>
+        <div style="font-size: 11px; color: var(--text-muted); font-weight: var(--type-caption-weight);">อยู่ระหว่างส่งซ่อม</div>
+        <div style="font-size: 20px; font-weight: var(--type-heading-2-weight); color: var(--accent-orange); margin-top: 4px;">${totalRepair}</div>
       </div>
     </div>
     <div style="display: flex; flex-direction: column; gap: 8px; max-height: 180px; overflow-y: auto;">
@@ -12480,7 +12480,7 @@ function renderDashboardDamagedStats() {
     const canManageRepair = (roleLevel === "L3" || roleLevel === "L2" || (typeof userRole !== "undefined" && userRole === "admin"));
     html += `
       <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f1f5f9; padding-bottom: 6px; font-size: 12px;">
-        <span style="font-weight: 500; color: #334155;">${getItemDisplayName(item)} (${item.code})</span>
+        <span style="font-weight: var(--type-caption-weight); color: #334155;">${getItemDisplayName(item)} (${item.code})</span>
         <div style="display: flex; align-items: center; gap: 8px;">
           <div style="display: flex; gap: 6px;">
             ${dQty > 0 ? `<span class="badge badge-red" style="font-size: 10px; padding: 1px 6px;">ชำรุด: ${dQty} ${item.unit}</span>` : ""}
@@ -12569,7 +12569,7 @@ function renderPendingRequests() {
     if (bk.prepItems && bk.prepItems.length > 0) {
       prepItemsHtml = `
         <div style="font-size: 11px; margin-top: 4px; padding: 6px 8px; background: #ffffff; border-radius: 4px; border: 1px solid #e2e8f0;">
-          <span style="font-weight: 600; color: #64748b; display: block; margin-bottom: 2px;">พัสดุ/อุปกรณ์ที่ต้องเตรียม:</span>
+          <span style="font-weight: var(--type-heading-4-weight); color: #64748b; display: block; margin-bottom: 2px;">พัสดุ/อุปกรณ์ที่ต้องเตรียม:</span>
           <ul style="margin: 0; padding-left: 14px; color: #475569;">
             ${bk.prepItems.map(item => {
               const foundItem = items.find(i => i.code === item.code);
@@ -12585,7 +12585,7 @@ function renderPendingRequests() {
       <div class="pending-request-item" style="display: flex; flex-direction: column; gap: 6px; padding: 10px; background-color: rgba(59, 130, 246, 0.03); border: 1px solid rgba(59, 130, 246, 0.12); border-radius: var(--border-radius-md); font-size: 12px; transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; cursor: pointer;" onclick="togglePendingRequestDetails(this)">
           <div>
-            <div style="font-weight: 600; color: #1e293b; display: flex; align-items: center; gap: 5px;">
+            <div style="font-weight: var(--type-heading-4-weight); color: #1e293b; display: flex; align-items: center; gap: 5px;">
               <i data-lucide="calendar" style="width: 14px; height: 14px; color: #8f8cf0;"></i>
               <span>จองห้อง: ${getRoomThaiName(bk.room)}</span>
             </div>
@@ -12623,7 +12623,7 @@ function renderPendingRequests() {
       <div class="pending-request-item" style="display: flex; flex-direction: column; gap: 6px; padding: 10px; background-color: rgba(139, 92, 246, 0.03); border: 1px solid rgba(139, 92, 246, 0.12); border-radius: var(--border-radius-md); font-size: 12px; transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; cursor: pointer;" onclick="togglePendingRequestDetails(this)">
           <div>
-            <div style="font-weight: 600; color: #1e293b; display: flex; align-items: center; gap: 5px;">
+            <div style="font-weight: var(--type-heading-4-weight); color: #1e293b; display: flex; align-items: center; gap: 5px;">
               <i data-lucide="flask-conical" style="width: 14px; height: 14px; color: #9996f2;"></i>
               <span>ยืมอุปกรณ์: ${escapeHTML(tx.itemName)}</span>
             </div>
@@ -12913,14 +12913,14 @@ window.toggleDetailQrFormat = function(code) {
     img.src = window.generateItemDataMatrixUrl(code, 4);
     img.alt = `Data Matrix Code ${code}`;
     if (labelQr) { labelQr.style.color = '#94a3b8'; labelQr.style.fontWeight = '500'; }
-    if (labelDm) { labelDm.style.color = '#059669'; labelDm.style.fontWeight = '800'; }
+    if (labelDm) { labelDm.style.color = '#059669'; labelDm.style.fontWeight = '600'; }
     if (typeof showToast === 'function') showToast('สลับเป็น Data Matrix Code เรียบร้อย (เหมาะกับหลอดทดลอง)', 'info');
   } else {
     img.dataset.format = 'qrcode';
     const localQr = typeof generateItemQrDataUrl === 'function' ? generateItemQrDataUrl(code, 180) : null;
     img.src = localQr || `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(code)}`;
     img.alt = `QR Code ${code}`;
-    if (labelQr) { labelQr.style.color = '#716de3'; labelQr.style.fontWeight = '800'; }
+    if (labelQr) { labelQr.style.color = '#716de3'; labelQr.style.fontWeight = '600'; }
     if (labelDm) { labelDm.style.color = '#94a3b8'; labelDm.style.fontWeight = '500'; }
     if (typeof showToast === 'function') showToast('สลับเป็น QR Code เรียบร้อย', 'info');
   }
@@ -12966,7 +12966,7 @@ window.switchQuickViewFormat = function(code, format) {
       tag.style.color = '#059669';
     }
     if (info) {
-      info.innerHTML = '<span style="color: #059669; font-weight: 700;">✓ มาตรฐานหลอดทดลอง/งานวิจัย (Data Matrix ECC 200):</span> ขนาดกะทัดรัด ประหยัดพื้นที่ เหมาะสำหรับหลอดทดลอง (Vials) และขวดสารเคมีขนาดเล็ก ทนต่อคราบสารเคมีหกใส่และรอยขูดขีดได้ดีเยี่ยม สแกนได้ด้วยตัวสแกนในระบบแล็บหรือ Google Lens';
+      info.innerHTML = '<span style="color: #059669; font-weight: var(--type-heading-2-weight);">✓ มาตรฐานหลอดทดลอง/งานวิจัย (Data Matrix ECC 200):</span> ขนาดกะทัดรัด ประหยัดพื้นที่ เหมาะสำหรับหลอดทดลอง (Vials) และขวดสารเคมีขนาดเล็ก ทนต่อคราบสารเคมีหกใส่และรอยขูดขีดได้ดีเยี่ยม สแกนได้ด้วยตัวสแกนในระบบแล็บหรือ Google Lens';
     }
     if (btnQr && btnDm) {
       btnQr.style.background = 'transparent';
@@ -12984,7 +12984,7 @@ window.switchQuickViewFormat = function(code, format) {
       tag.style.color = '#716de3';
     }
     if (info) {
-      info.innerHTML = '<span style="color: #716de3; font-weight: 700;">✓ สแกนง่ายด้วยมือถือทั่วไป:</span> เหมาะสำหรับติดเครื่องมือวิทยาศาสตร์ ตู้เก็บ หรือขวดขนาดกลาง-ใหญ่ สแกนได้ทันทีด้วยกล้องมือถือทุกรุ่น (iPhone / Android)';
+      info.innerHTML = '<span style="color: #716de3; font-weight: var(--type-heading-2-weight);">✓ สแกนง่ายด้วยมือถือทั่วไป:</span> เหมาะสำหรับติดเครื่องมือวิทยาศาสตร์ ตู้เก็บ หรือขวดขนาดกลาง-ใหญ่ สแกนได้ทันทีด้วยกล้องมือถือทุกรุ่น (iPhone / Android)';
     }
     if (btnQr && btnDm) {
       btnQr.style.background = '#ffffff';
@@ -13023,7 +13023,7 @@ window.previewOrPrintQr = function(code) {
           <span style="background: #e5e4ff; color: #716de3; padding: 6px; border-radius: 8px; display: inline-flex;">
             <i data-lucide="qr-code" style="width: 17px; height: 17px;"></i>
           </span>
-          <span style="font-weight: 700; font-size: 15px; color: #0f172a;">2D Code ประจำพัสดุ</span>
+          <span style="font-weight: var(--type-heading-2-weight); font-size: 15px; color: #0f172a;">2D Code ประจำพัสดุ</span>
         </div>
         <button type="button" class="modal-close-btn" onclick="document.getElementById('qrQuickViewModal').remove()" style="background: none; border: none; cursor: pointer; color: #64748b; padding: 4px;">
           <i data-lucide="x" style="width: 18px; height: 18px;"></i>
@@ -13032,27 +13032,27 @@ window.previewOrPrintQr = function(code) {
 
       <!-- Format Switcher Segment -->
       <div style="display: flex; gap: 4px; background: #f1f5f9; padding: 3px; border-radius: 999px; margin-bottom: 14px; justify-content: center;">
-        <button type="button" id="btnViewQr" onclick="switchQuickViewFormat('${escapeHtml(item.code)}', 'qrcode')" style="padding: 5px 12px; border: none; border-radius: 999px; font-size: 11.5px; font-weight: 700; cursor: pointer; background: #ffffff; color: #716de3; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: all 0.15s ease;">
+        <button type="button" id="btnViewQr" onclick="switchQuickViewFormat('${escapeHtml(item.code)}', 'qrcode')" style="padding: 5px 12px; border: none; border-radius: 999px; font-size: 11.5px; font-weight: var(--type-heading-2-weight); cursor: pointer; background: #ffffff; color: #716de3; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: all 0.15s ease;">
           📱 QR Code (ทั่วไป)
         </button>
-        <button type="button" id="btnViewDm" onclick="switchQuickViewFormat('${escapeHtml(item.code)}', 'datamatrix')" style="padding: 5px 12px; border: none; border-radius: 999px; font-size: 11.5px; font-weight: 700; cursor: pointer; background: transparent; color: #64748b; transition: all 0.15s ease;">
+        <button type="button" id="btnViewDm" onclick="switchQuickViewFormat('${escapeHtml(item.code)}', 'datamatrix')" style="padding: 5px 12px; border: none; border-radius: 999px; font-size: 11.5px; font-weight: var(--type-heading-2-weight); cursor: pointer; background: transparent; color: #64748b; transition: all 0.15s ease;">
           🧪 Data Matrix (หลอดทดลอง)
         </button>
       </div>
 
       <div style="background: #ffffff; border: 2px solid #e2e8f0; border-radius: 12px; padding: 14px; display: inline-flex; flex-direction: column; justify-content: center; align-items: center; margin-bottom: 12px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); position: relative;">
-        <span id="qrQuickViewTag" style="position: absolute; top: 6px; right: 8px; font-size: 9.5px; font-weight: 700; color: #716de3; letter-spacing: 0.5px;">QR CODE</span>
+        <span id="qrQuickViewTag" style="position: absolute; top: 6px; right: 8px; font-size: 9.5px; font-weight: var(--type-heading-2-weight); color: #716de3; letter-spacing: 0.5px;">QR CODE</span>
         <img id="qrQuickViewImg" src="${qrUrlLarge}" alt="Code ${escapeHtml(item.code)}" onerror="handleDetailQrError(this, '${escapeHtml(item.code)}')" style="width: 180px; height: 180px; display: block; border-radius: 6px; image-rendering: pixelated; margin-top: 10px; object-fit: contain;">
       </div>
 
       <div id="qrQuickViewInfo" style="font-size: 11px; line-height: 1.45; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 8px 10px; margin-bottom: 12px; text-align: left;">
-        <span style="color: #716de3; font-weight: 700;">✓ สแกนง่ายด้วยมือถือทั่วไป:</span> เหมาะสำหรับติดเครื่องมือวิทยาศาสตร์ ตู้เก็บ หรือขวดขนาดกลาง-ใหญ่ สแกนได้ทันทีด้วยกล้องมือถือทุกรุ่น (iPhone / Android)
+        <span style="color: #716de3; font-weight: var(--type-heading-2-weight);">✓ สแกนง่ายด้วยมือถือทั่วไป:</span> เหมาะสำหรับติดเครื่องมือวิทยาศาสตร์ ตู้เก็บ หรือขวดขนาดกลาง-ใหญ่ สแกนได้ทันทีด้วยกล้องมือถือทุกรุ่น (iPhone / Android)
       </div>
 
-      <div style="font-family: monospace; font-size: 13px; font-weight: 700; color: #716de3; background: #e5e4ff; padding: 3px 10px; border-radius: 6px; display: inline-block; margin-bottom: 6px;">
+      <div style="font-family: monospace; font-size: 13px; font-weight: var(--type-heading-2-weight); color: #716de3; background: #e5e4ff; padding: 3px 10px; border-radius: 6px; display: inline-block; margin-bottom: 6px;">
         ${escapeHtml(item.code)}
       </div>
-      <div style="font-size: 13.5px; font-weight: 600; color: #0f172a; margin-bottom: 2px; line-height: 1.35;">
+      <div style="font-size: 13.5px; font-weight: var(--type-heading-4-weight); color: #0f172a; margin-bottom: 2px; line-height: 1.35;">
         ${escapeHtml(typeof getItemDisplayName === 'function' ? getItemDisplayName(item) : item.name)}
       </div>
       <div style="font-size: 11px; color: #64748b; margin-bottom: 14px;">
@@ -13061,7 +13061,7 @@ window.previewOrPrintQr = function(code) {
 
       <div style="display: flex; gap: 8px;">
         ${isL2Plus ? `
-        <button type="button" class="btn btn-primary" onclick="document.getElementById('qrQuickViewModal').remove(); openQRCodeModal('${escapeHtml(item.code)}');" style="flex: 1; justify-content: center; padding: 8px 12px; border-radius: 8px; font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;">
+        <button type="button" class="btn btn-primary" onclick="document.getElementById('qrQuickViewModal').remove(); openQRCodeModal('${escapeHtml(item.code)}');" style="flex: 1; justify-content: center; padding: 8px 12px; border-radius: 8px; font-size: 12px; font-weight: var(--type-heading-4-weight); display: inline-flex; align-items: center; gap: 6px;">
           <i data-lucide="printer" style="width: 14px; height: 14px;"></i> พิมพ์ป้าย Sticker
         </button>
         ` : ''}
@@ -13117,7 +13117,7 @@ window.showItemDetail = function(event, itemCode) {
           const info = ghsInfo[g];
           if (info) {
             return `
-              <span class="badge badge-red" style="font-size: 11px; padding: 4px 8px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.2); color: var(--accent-red); font-weight: 500;">
+              <span class="badge badge-red" style="font-size: 11px; padding: 4px 8px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.2); color: var(--accent-red); font-weight: var(--type-caption-weight);">
                 <img src="${info.url}" alt="${info.text}" style="width: 18px; height: 18px; filter: drop-shadow(0 1px 1px rgba(0,0,0,0.08));">
                 <span>${info.text}</span>
               </span>
@@ -13154,7 +13154,7 @@ window.showItemDetail = function(event, itemCode) {
 
         compatibilityAlert = `
           <div style="background-color: rgba(239, 68, 68, 0.05); border: 1.5px solid var(--accent-red); border-radius: var(--border-radius-md); padding: 12px; display: flex; flex-direction: column; gap: 6px; margin-top: 12px;">
-            <span style="font-weight: 700; color: var(--accent-red); display: flex; align-items: center; gap: 6px; font-size: 13px;">
+            <span style="font-weight: var(--type-heading-2-weight); color: var(--accent-red); display: flex; align-items: center; gap: 6px; font-size: 13px;">
               <i data-lucide="alert-triangle" style="width: 16px; height: 16px;"></i> ตรวจพบสารที่ไม่เข้ากันจัดเก็บร่วมกัน (Incompatible Storage Alert!)
             </span>
             <div style="font-size: 12px; color: #7f1d1d; line-height: 1.5;">
@@ -13170,13 +13170,13 @@ window.showItemDetail = function(event, itemCode) {
 
     ghsSection = `
       <div class="item-detail-safety" style="background-color: rgba(239, 68, 68, 0.02); border: 1px solid rgba(239, 68, 68, 0.1); border-radius: var(--border-radius-md); padding: 16px; display: flex; flex-direction: column; gap: 12px;">
-        <span style="font-weight: 600; color: var(--accent-red); display: flex; align-items: center; gap: 6px; font-size: 14px; border-bottom: 1px solid rgba(239, 68, 68, 0.1); padding-bottom: 8px;">
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--accent-red); display: flex; align-items: center; gap: 6px; font-size: 14px; border-bottom: 1px solid rgba(239, 68, 68, 0.1); padding-bottom: 8px;">
           <i data-lucide="shield-alert" style="width: 16px; height: 16px;"></i> ข้อมูลความปลอดภัยและการจัดเก็บ (Safety & Hazard Information)
         </span>
         
         <div style="font-size: 13px;">
-          <span style="font-weight: 600; color: #475569;">ประเภทสารเคมี:</span>
-          <span style="background: rgba(239, 68, 68, 0.06); border: 1px solid rgba(239, 68, 68, 0.15); padding: 2px 8px; border-radius: 4px; font-weight: 600; color: var(--accent-red); margin-left: 4px;">
+          <span style="font-weight: var(--type-heading-4-weight); color: #475569;">ประเภทสารเคมี:</span>
+          <span style="background: rgba(239, 68, 68, 0.06); border: 1px solid rgba(239, 68, 68, 0.15); padding: 2px 8px; border-radius: 4px; font-weight: var(--type-heading-4-weight); color: var(--accent-red); margin-left: 4px;">
             ${item.chemicalType ? getTypeLabel(item.chemicalType) : "ไม่ระบุกลุ่ม"}
           </span>
         </div>
@@ -13184,7 +13184,7 @@ window.showItemDetail = function(event, itemCode) {
         <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: 2px;">
           <!-- NFPA Diamond -->
           <div style="display: flex; flex-direction: column; align-items: center; gap: 3px;">
-            <span style="font-size: 10px; font-weight: 600; color: var(--text-muted);">NFPA 704</span>
+            <span style="font-size: 10px; font-weight: var(--type-heading-4-weight); color: var(--text-muted);">NFPA 704</span>
             <div style="width: 72px; height: 72px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
               <div class="nfpa-container" style="width: 70px; height: 70px;">
                 <svg class="nfpa-bg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
@@ -13203,7 +13203,7 @@ window.showItemDetail = function(event, itemCode) {
           
           <!-- GHS Badges -->
           <div style="flex: 1; display: flex; flex-direction: column; gap: 5px; min-width: 170px;">
-            <span style="font-size: 10px; font-weight: 600; color: var(--text-muted);">สัญลักษณ์แสดงความเป็นอันตราย (GHS)</span>
+            <span style="font-size: 10px; font-weight: var(--type-heading-4-weight); color: var(--text-muted);">สัญลักษณ์แสดงความเป็นอันตราย (GHS)</span>
             <div style="display: flex; gap: 5px; flex-wrap: wrap;">
               ${ghsBadges}
             </div>
@@ -13248,7 +13248,7 @@ window.showItemDetail = function(event, itemCode) {
           <tbody>
             ${item.dilutions.map((d, dIdx) => `
               <tr style="border-bottom: 1px solid #f1f5f9;">
-                <td style="padding: 6px 4px; font-weight: 600; color: #1e293b;">${d.concentration}</td>
+                <td style="padding: 6px 4px; font-weight: var(--type-heading-4-weight); color: #1e293b;">${d.concentration}</td>
                 <td style="padding: 6px 4px; color: #334155;">${d.volume}</td>
                 <td style="padding: 6px 4px; color: #334155;">${d.qty} ขวด</td>
                 <td style="padding: 6px 4px; color: var(--text-muted);">${d.location || "-"}</td>
@@ -13270,7 +13270,7 @@ window.showItemDetail = function(event, itemCode) {
 
     dilutionsSection = `
       <div style="border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 12px; display: flex; flex-direction: column; gap: 6px; background-color: #fafafa;">
-        <span style="font-weight: 600; color: var(--primary-purple); display: flex; align-items: center; gap: 6px; font-size: 13px;">
+        <span style="font-weight: var(--type-heading-4-weight); color: var(--primary-purple); display: flex; align-items: center; gap: 6px; font-size: 13px;">
           <i data-lucide="flask-conical" style="width: 14px; height: 14px;"></i> รายการสารละลายเจือจาง (Dilutions)
         </span>
         ${dilutionsListHtml}
@@ -13283,21 +13283,21 @@ window.showItemDetail = function(event, itemCode) {
           <div id="addDilutionForm" style="display: none; border-top: 1px solid var(--border-color); padding-top: 10px; margin-top: 10px; flex-direction: column; gap: 8px;">
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
               <div>
-                <label style="font-size: 11px; font-weight: 600; margin-bottom: 4px; display: block;">ความเข้มข้น *</label>
+                <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); margin-bottom: 4px; display: block;">ความเข้มข้น *</label>
                 <input type="text" id="dilutionConcentration" placeholder="เช่น 0.1M HCl" style="width: 100%; padding: 6px; font-size: 12px; border: 1px solid var(--border-color); border-radius: 4px;">
               </div>
               <div>
-                <label style="font-size: 11px; font-weight: 600; margin-bottom: 4px; display: block;">ปริมาตร *</label>
+                <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); margin-bottom: 4px; display: block;">ปริมาตร *</label>
                 <input type="text" id="dilutionVolume" placeholder="เช่น 250ml" style="width: 100%; padding: 6px; font-size: 12px; border: 1px solid var(--border-color); border-radius: 4px;">
               </div>
             </div>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
               <div>
-                <label style="font-size: 11px; font-weight: 600; margin-bottom: 4px; display: block;">จำนวน (ขวด) *</label>
+                <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); margin-bottom: 4px; display: block;">จำนวน (ขวด) *</label>
                 <input type="number" id="dilutionQty" data-rolling-counter value="1" min="1" style="width: 100%; padding: 6px; font-size: 12px; border: 1px solid var(--border-color); border-radius: 4px;">
               </div>
               <div>
-                <label style="font-size: 11px; font-weight: 600; margin-bottom: 4px; display: block;">สถานที่จัดเก็บ</label>
+                <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); margin-bottom: 4px; display: block;">สถานที่จัดเก็บ</label>
                 <input type="text" id="dilutionLocation" placeholder="เช่น ตู้ A ชั้น 2" style="width: 100%; padding: 6px; font-size: 12px; border: 1px solid var(--border-color); border-radius: 4px;">
               </div>
             </div>
@@ -13314,12 +13314,12 @@ window.showItemDetail = function(event, itemCode) {
   const damagedSection = (damagedQty > 0 || repairQty > 0) ? `
     <div style="display: flex; gap: 8px; border: 1px solid #fee2e2; border-radius: 8px; padding: 6px 10px; background: #fffafa;">
       <div style="flex: 1;">
-        <span style="font-size: 10px; color: #dc2626; font-weight: 500;">ชำรุด</span>
-        <div style="font-size: 13px; font-weight: 700; color: #dc2626; margin-top: 1px;">${damagedQty} ${item.unit}</div>
+        <span style="font-size: 10px; color: #dc2626; font-weight: var(--type-caption-weight);">ชำรุด</span>
+        <div style="font-size: 13px; font-weight: var(--type-heading-2-weight); color: #dc2626; margin-top: 1px;">${damagedQty} ${item.unit}</div>
       </div>
       <div style="flex: 1; border-left: 1px solid #fee2e2; padding-left: 8px;">
-        <span style="font-size: 10px; color: #d97706; font-weight: 500;">อยู่ระหว่างส่งซ่อม</span>
-        <div style="font-size: 13px; font-weight: 700; color: #d97706; margin-top: 1px;">${repairQty} ${item.unit}</div>
+        <span style="font-size: 10px; color: #d97706; font-weight: var(--type-caption-weight);">อยู่ระหว่างส่งซ่อม</span>
+        <div style="font-size: 13px; font-weight: var(--type-heading-2-weight); color: #d97706; margin-top: 1px;">${repairQty} ${item.unit}</div>
       </div>
     </div>
   ` : "";
@@ -13345,39 +13345,39 @@ window.showItemDetail = function(event, itemCode) {
       <div class="item-detail-qr" onclick="previewOrPrintQr('${escapeHtml(item.code)}')" title="คลิกเพื่อดู 2D Code ขนาดใหญ่ หรือพิมพ์ป้าย" style="border: 1px solid #e2e8f0; border-radius: 8px; padding: 5px; background: #ffffff; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 74px; min-width: 74px; max-width: 74px; box-sizing: border-box; flex-shrink: 0; cursor: pointer;">
         <img id="detailItemCodeImg" data-format="qrcode" src="${qrUrl}" alt="Code ${escapeHtml(item.code)}" title="คลิกเพื่อขยายขนาดใหญ่ หรือกดปุ่ม ⇄ เพื่อสลับ QR / Data Matrix" loading="eager" decoding="async" onerror="handleDetailQrError(this, '${escapeHtml(item.code)}')" style="width: 62px; height: 62px; aspect-ratio: 1 / 1; object-fit: contain; border-radius: 4px; display: block; image-rendering: -webkit-optimize-contrast; image-rendering: pixelated; background: #ffffff;">
         <div style="display: flex; flex-direction: column; align-items: stretch; gap: 2.5px; width: 100%;">
-          <span style="font-family: monospace; font-size: 9px; font-weight: 700; color: #716de3; background: #e5e4ff; padding: 1.5px 3px; border-radius: 3px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.2;">${item.code}</span>
-          <button type="button" onclick="event.stopPropagation(); toggleDetailQrFormat('${escapeHtml(item.code)}')" title="สลับการแสดงผลระหว่าง QR Code และ Data Matrix (สำหรับขวด/หลอดทดลอง)" style="border: 1px solid #cbd5e1; background: #f8fafc; color: #475569; font-size: 8px; font-weight: 700; padding: 2px 2px; border-radius: 3px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 3px; width: 100%; line-height: 1.1; transition: all 0.15s ease;">
-            <span id="detailQrFormatLabel" style="color: #716de3; font-weight: 800;">QR</span>
+          <span style="font-family: monospace; font-size: 9px; font-weight: var(--type-heading-2-weight); color: #716de3; background: #e5e4ff; padding: 1.5px 3px; border-radius: 3px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.2;">${item.code}</span>
+          <button type="button" onclick="event.stopPropagation(); toggleDetailQrFormat('${escapeHtml(item.code)}')" title="สลับการแสดงผลระหว่าง QR Code และ Data Matrix (สำหรับขวด/หลอดทดลอง)" style="border: 1px solid #cbd5e1; background: #f8fafc; color: #475569; font-size: 8px; font-weight: var(--type-heading-2-weight); padding: 2px 2px; border-radius: 3px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 3px; width: 100%; line-height: 1.1; transition: all 0.15s ease;">
+            <span id="detailQrFormatLabel" style="color: #716de3; font-weight: var(--type-heading-2-weight);">QR</span>
             <span style="color: #94a3b8; font-size: 7px;">⇄</span>
-            <span id="detailDmFormatLabel" style="color: #94a3b8; font-weight: 500;">DM</span>
+            <span id="detailDmFormatLabel" style="color: #94a3b8; font-weight: var(--type-caption-weight);">DM</span>
           </button>
         </div>
       </div>
       <div class="item-detail-overview-content" style="display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0;">
         <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; min-height: 20px;">
           <div class="item-detail-status-group" style="display: inline-flex; align-items: center; gap: 4px; flex-wrap: nowrap; height: 19px; line-height: 19px;">
-            <span class="category-badge" style="background: #f1f5f9; color: #475569; padding: 0 6px; border-radius: 999px; font-size: 9.5px; font-weight: 600; height: 19px; line-height: 19px; display: inline-flex; align-items: center; margin: 0; box-sizing: border-box;">${item.category}</span>
+            <span class="category-badge" style="background: #f1f5f9; color: #475569; padding: 0 6px; border-radius: 999px; font-size: 9.5px; font-weight: var(--type-heading-4-weight); height: 19px; line-height: 19px; display: inline-flex; align-items: center; margin: 0; box-sizing: border-box;">${item.category}</span>
             ${compactStatusBadgeMarkup}
           </div>
           ${item.casNo || item.casNumber ? `<span style="font-family: monospace; font-size: 9.5px; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 0 5px; border-radius: 3px; height: 19px; line-height: 19px; display: inline-flex; align-items: center; box-sizing: border-box;">CAS: ${item.casNo || item.casNumber}</span>` : ''}
         </div>
-        <h3 style="font-size: 14.5px; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.3;">${getItemDisplayName(item)}</h3>
-        ${item.formula ? `<div style="font-family: monospace; font-size: 11.5px; color: #8f8cf0; font-weight: 600;">สูตรเคมี: ${escapeHtml(item.formula)}</div>` : ''}
+        <h3 style="font-size: 14.5px; font-weight: var(--type-heading-2-weight); color: #0f172a; margin: 0; line-height: 1.3;">${getItemDisplayName(item)}</h3>
+        ${item.formula ? `<div style="font-family: monospace; font-size: 11.5px; color: #8f8cf0; font-weight: var(--type-heading-4-weight);">สูตรเคมี: ${escapeHtml(item.formula)}</div>` : ''}
         
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 3px; padding-top: 5px; border-top: 1px dashed #e2e8f0;">
           <div style="background: #f8fafc; padding: 4px 6px; border-radius: 6px; border: 1px solid #f1f5f9;">
-            <div style="font-size: 9.5px; color: #64748b; font-weight: 500;">คงเหลือ</div>
-            <div style="font-size: 12.5px; font-weight: 700; color: #716de3; margin-top: 1px;">${item.qty} <span style="font-size: 10px; font-weight: 500; color: #64748b;">${item.unit}</span></div>
+            <div style="font-size: 9.5px; color: #64748b; font-weight: var(--type-caption-weight);">คงเหลือ</div>
+            <div style="font-size: 12.5px; font-weight: var(--type-heading-2-weight); color: #716de3; margin-top: 1px;">${item.qty} <span style="font-size: 10px; font-weight: var(--type-caption-weight); color: #64748b;">${item.unit}</span></div>
           </div>
           <div style="background: #f8fafc; padding: 4px 6px; border-radius: 6px; border: 1px solid #f1f5f9;">
-            <div style="font-size: 9.5px; color: #64748b; font-weight: 500;">ที่เก็บ</div>
-            <div style="font-size: 11px; font-weight: 600; color: #0f172a; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${item.room || '-'} > ${item.cabinet || '-'} > ${item.shelf || '-'}">
+            <div style="font-size: 9.5px; color: #64748b; font-weight: var(--type-caption-weight);">ที่เก็บ</div>
+            <div style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #0f172a; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${item.room || '-'} > ${item.cabinet || '-'} > ${item.shelf || '-'}">
               ${item.room || '-'} › ${item.cabinet || '-'}
             </div>
           </div>
           <div style="background: #f8fafc; padding: 4px 6px; border-radius: 6px; border: 1px solid #f1f5f9;">
-            <div style="font-size: 9.5px; color: #64748b; font-weight: 500;">หมดอายุ</div>
-            <div style="font-size: 11px; font-weight: 600; color: #0f172a; margin-top: 1px;">
+            <div style="font-size: 9.5px; color: #64748b; font-weight: var(--type-caption-weight);">หมดอายุ</div>
+            <div style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #0f172a; margin-top: 1px;">
               ${item.expiry ? formatThaiDate(item.expiry) : '-'}
             </div>
           </div>
@@ -13660,7 +13660,7 @@ window.triggerPhysicalLabelPrint = function(itemCode) {
     chemicalSafetyHtml = `
       <div class="safety-container" style="display: flex; align-items: center; justify-content: space-between; border-top: 1px dashed #ccc; padding-top: 8px; margin-top: 8px; width: 100%; gap: 10px;">
         <div style="display: flex; flex-direction: column; gap: 4px; flex: 1;">
-          <span style="font-size: 10px; font-weight: bold; color: #555;">กลุ่มสาร: ${safetyGroupLabel}</span>
+          <span style="font-size: 10px; font-weight: var(--type-heading-2-weight); color: #555;">กลุ่มสาร: ${safetyGroupLabel}</span>
           <div style="display: flex; gap: 4px; flex-wrap: wrap;">
             ${ghsIconsHtml}
           </div>
@@ -13715,7 +13715,7 @@ window.triggerPhysicalLabelPrint = function(itemCode) {
           }
           .title {
             font-size: 14px;
-            font-weight: bold;
+            font-weight: var(--type-heading-2-weight);
             margin: 0 0 4px 0;
             line-height: 1.3;
             overflow: hidden;
@@ -13725,7 +13725,7 @@ window.triggerPhysicalLabelPrint = function(itemCode) {
           .code {
             font-family: monospace;
             font-size: 12px;
-            font-weight: bold;
+            font-weight: var(--type-heading-2-weight);
             color: #333;
           }
           .loc {
@@ -13755,8 +13755,8 @@ window.triggerPhysicalLabelPrint = function(itemCode) {
           }
           .nfpa-val {
             position: absolute;
-            font-family: 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif;
-            font-weight: 800;
+            font-family: var(--font-sans);
+            font-weight: var(--type-heading-2-weight);
             text-align: center;
             line-height: 1;
             -webkit-print-color-adjust: exact !important;
@@ -14215,7 +14215,7 @@ function printComprehensiveInventoryReport() {
         <title>รายงานสรุปสถานะคลังพัสดุและเคมีภัณฑ์ - ${new Date().toLocaleDateString('th-TH')}</title>
         <style>
           body {
-            font-family: 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: var(--font-sans);
             color: #1e293b;
             padding: 40px;
             background-color: #ffffff;
@@ -14267,7 +14267,7 @@ function printComprehensiveInventoryReport() {
           }
           .stats-value {
             font-size: 24px;
-            font-weight: 700;
+            font-weight: var(--type-heading-2-weight);
             color: #1e293b;
             margin-top: 5px;
           }
@@ -14276,7 +14276,7 @@ function printComprehensiveInventoryReport() {
           }
           .section-title {
             font-size: 16px;
-            font-weight: 600;
+            font-weight: var(--type-heading-4-weight);
             color: #3f1b85;
             border-bottom: 2px solid #e2e8f0;
             padding-bottom: 8px;
@@ -14296,14 +14296,14 @@ function printComprehensiveInventoryReport() {
           }
           th {
             background-color: #f1f5f9;
-            font-weight: 600;
+            font-weight: var(--type-heading-4-weight);
           }
           .badge {
             display: inline-block;
             padding: 2px 6px;
             border-radius: 4px;
             font-size: 11px;
-            font-weight: 500;
+            font-weight: var(--type-caption-weight);
           }
           .badge-red { background-color: #fee2e2; color: #ef4444; }
           .badge-orange { background-color: #ffedd5; color: #f97316; }
@@ -14392,7 +14392,7 @@ function printComprehensiveInventoryReport() {
                   <td>\${item.name}</td>
                   <td>\${item.qty}</td>
                   <td>\${item.unit}</td>
-                  <td style="color: #ef4444; font-weight: 500;">\${item.expiry ? formatThaiDate(item.expiry) : "-"}</td>
+                  <td style="color: #ef4444; font-weight: var(--type-caption-weight);">\${item.expiry ? formatThaiDate(item.expiry) : "-"}</td>
                   <td>\${item.room || "-"} > \${item.cabinet || "-"}</td>
                 </tr>
               \`).join("")}
@@ -14419,7 +14419,7 @@ function printComprehensiveInventoryReport() {
                 <tr>
                   <td>\${item.code}</td>
                   <td>\${item.name}</td>
-                  <td style="color: #f97316; font-weight: 600;">\${item.qty}</td>
+                  <td style="color: #f97316; font-weight: var(--type-heading-4-weight);">\${item.qty}</td>
                   <td>\${item.minAlert}</td>
                   <td>\${item.unit}</td>
                   <td>\${item.room || "-"} > \${item.cabinet || "-"}</td>
@@ -14788,7 +14788,7 @@ function setupGhsSuggestions() {
       if (incompatibleAllPatterns.some(p => nameLower.includes(p))) {
         group = "X";
         groupLabel = "กลุ่ม X - สารที่ไม่เข้ากันกับสารอื่น";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม X):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม X):</div>` +
                   `สารกลุ่มนี้มีความไวต่อปฏิกิริยาเป็นพิเศษ และสามารถทำปฏิกิริยารุนแรงกับสารเคมีอื่นๆ แทบทุกชนิด<br>` +
                   `• <b>วิธีจัดเก็บ:</b> <b>ต้องจัดเก็บแยกเดี่ยวแยกขาดจากสารเคมีอื่นๆ ทั้งหมด (รวมถึงสารในกลุ่ม X ตัวอื่นๆ ด้วย)</b> โดยแนะนำให้เก็บในภาชนะป้องกันสองชั้น (Double Containment) หรือตู้เฉพาะตัวเดี่ยวๆ`;
         bgColor = "rgba(75, 85, 99, 0.08)";
@@ -14797,7 +14797,7 @@ function setupGhsSuggestions() {
       } else if (explosivePatterns.some(p => nameLower.includes(p))) {
         group = "K";
         groupLabel = "กลุ่ม K - สารระเบิดได้ที่มีความคงตัว";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม K):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม K):</div>` +
                   `สารระเบิดได้ที่มีความคงตัวในการจัดเก็บปกติ แต่ยังคงไวต่อความร้อน แรงกระแทก ประกายไฟ หรือการเสียดสี<br>` +
                   `• <b>วิธีจัดเก็บ:</b> <b>ต้องจัดเก็บในตู้เก็บสารระเบิดเฉพาะที่มั่นคงแข็งแรง มีการควบคุมอุณหภูมิและความปลอดภัยสูง</b> แยกห่างจากกลุ่มสารเคมีอื่นๆ ทั้งหมดเด็ดขาด`;
         bgColor = "rgba(245, 158, 11, 0.08)";
@@ -14806,7 +14806,7 @@ function setupGhsSuggestions() {
       } else if (waterReactivePatterns.some(p => nameLower.includes(p))) {
         group = "B";
         groupLabel = "กลุ่ม B - สารที่ทำปฏิกิริยากับน้ำ/ลุกติดไฟเอง";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม B):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม B):</div>` +
                   `สารกลุ่มนี้ไวต่ออากาศและความชื้นอย่างมาก สามารถลุกไหม้ได้เองในอากาศ หรือทำปฏิกิริยากับน้ำแล้วให้แก๊สไวไฟสูง<br>` +
                   `• <b>วิธีจัดเก็บ:</b> <b>ต้องจัดเก็บแยกเดี่ยวในตู้นิรภัยเฉพาะสารทำปฏิกิริยากับน้ำ/ลุกติดไฟเอง</b> ห้ามจัดเก็บร่วมกับสารกลุ่มอื่นๆ หรือจัดเก็บใกล้แหล่งน้ำหรือความชื้นเด็ดขาด`;
         bgColor = "rgba(239, 68, 68, 0.08)";
@@ -14815,7 +14815,7 @@ function setupGhsSuggestions() {
       } else if (strongOxidizingAcidPatterns.some(p => nameLower.includes(p))) {
         group = "I";
         groupLabel = "กลุ่ม I - สารออกซิไดเซอร์ที่เป็นกรดแก่";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม I):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม I):</div>` +
                   `กรดแก่ที่มีฤทธิ์ออกซิไดซ์สูงมาก ก่อให้เกิดปฏิกิริยารุนแรงและลุกไหม้ได้เมื่อสัมผัสกับสารอินทรีย์หรือตัวทำละลาย<br>` +
                   `• <b>วิธีจัดเก็บ:</b> <b>ต้องจัดเก็บแยกจากกลุ่มอื่นๆ ทั้งหมดอย่างเด็ดขาด</b> (โดยเฉพาะห้ามเก็บรวมกับกรดอินทรีย์กลุ่ม D หรือตัวทำละลายกลุ่ม L) แนะนำให้ใช้ถาดรองสารเคมีเฉพาะกลุ่มเพื่อแยกทางกายภาพ`;
         bgColor = "rgba(220, 38, 38, 0.08)";
@@ -14824,7 +14824,7 @@ function setupGhsSuggestions() {
       } else if (inorganicAcidPatterns.some(p => nameLower.includes(p))) {
         group = "F";
         groupLabel = "กลุ่ม F - กรดอนินทรีย์";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม F):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม F):</div>` +
                   `กรดอนินทรีย์กัดกร่อนสูง ทำปฏิกิริยารุนแรงคายความร้อนมากกับเบส และทำปฏิกิริยากับสารออกซิไดซ์<br>` +
                   `• <b>วิธีจัดเก็บ:</b> จัดเก็บในตู้เก็บสารกัดกร่อนเฉพาะสำหรับกรด (Acid Cabinet) แยกห่างจากเบส (กลุ่ม A, C) สารไวไฟ (กลุ่ม L) และสารออกซิไดเซอร์ (กลุ่ม E, I)`;
         bgColor = "rgba(249, 115, 22, 0.08)";
@@ -14833,7 +14833,7 @@ function setupGhsSuggestions() {
       } else if (organicAcidPatterns.some(p => nameLower.includes(p))) {
         group = "D";
         groupLabel = "กลุ่ม D - กรดอินทรีย์";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม D):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม D):</div>` +
                   `กรดอินทรีย์เป็นสารติดไฟได้และสามารถทำปฏิกิริยารุนแรงกับกรดออกซิไดซ์ที่เป็นกรดแก่<br>` +
                   `• <b>วิธีจัดเก็บ:</b> จัดเก็บในตู้เก็บกรดโดยแยกทางกายภาพจากกรดอนินทรีย์แก่ (กลุ่ม I) หรือจัดเก็บในตู้นิรภัยสำหรับสารไวไฟร่วมกับกลุ่ม L แยกห่างจากเบส (กลุ่ม A, C) และสารออกซิไดเซอร์ (กลุ่ม E)`;
         bgColor = "rgba(168, 85, 247, 0.08)";
@@ -14842,7 +14842,7 @@ function setupGhsSuggestions() {
       } else if (organicBasePatterns.some(p => nameLower.includes(p))) {
         group = "A";
         groupLabel = "กลุ่ม A - เบสอินทรีย์";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม A):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม A):</div>` +
                   `สารกลุ่มนี้ทำปฏิกิริยารุนแรงกับกรด และสามารถเข้าทำปฏิกิริยากับตัวทำละลายฮาโลเจนจนเกิดการระเบิดได้<br>` +
                   `• <b>วิธีจัดเก็บ:</b> จัดเก็บร่วมกับตัวทำละลายอินทรีย์และเบสอินทรีย์อื่นๆ ได้ (เช่น กลุ่ม L) แต่ห้ามจัดเก็บร่วมกับกรด (กลุ่ม D, F, I) และสารออกซิไดเซอร์ (กลุ่ม E) เด็ดขาด`;
         bgColor = "rgba(236, 72, 153, 0.08)";
@@ -14851,7 +14851,7 @@ function setupGhsSuggestions() {
       } else if (inorganicBasePatterns.some(p => nameLower.includes(p))) {
         group = "C";
         groupLabel = "กลุ่ม C - เบสอนินทรีย์";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม C):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม C):</div>` +
                   `สารเคมีกลุ่มเบสอนินทรีย์ ทำปฏิกิริยาคายความร้อนสูงและรุนแรงหากทำปฏิกิริยากับกรด<br>` +
                   `• <b>วิธีจัดเก็บ:</b> จัดเก็บในตู้อโลหะทนสารเคมีเฉพาะสำหรับเบส/ด่าง แยกเก็บห่างจากกรด (กลุ่ม D, F, I) และสารออกซิไดเซอร์เด็ดขาด`;
         bgColor = "rgba(59, 130, 246, 0.08)";
@@ -14860,7 +14860,7 @@ function setupGhsSuggestions() {
       } else if (oxidizerPatterns.some(p => nameLower.includes(p))) {
         group = "E";
         groupLabel = "กลุ่ม E - สารออกซิไดเซอร์อนินทรีย์";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม E):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม E):</div>` +
                   `สารออกซิไดเซอร์ช่วยเร่งการเผาไหม้อย่างรุนแรง และอาจระเบิดได้หากสัมผัสกับสารอินทรีย์ สารไวไฟ หรือกรด<br>` +
                   `• <b>วิธีจัดเก็บ:</b> จัดเก็บแยกห่างจากสารไวไฟ ตัวทำละลายอินทรีย์ (กลุ่ม L) กรดอินทรีย์ (กลุ่ม D) และสารลดเด็ดขาด เก็บในตู้ทนไฟเฉพาะสารออกซิไดซ์`;
         bgColor = "rgba(234, 179, 8, 0.08)";
@@ -14869,7 +14869,7 @@ function setupGhsSuggestions() {
       } else if (flammablePatterns.some(p => nameLower.includes(p))) {
         group = "L";
         groupLabel = "กลุ่ม L - สารไวไฟและตัวทำละลายอินทรีย์";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม L):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="alert-triangle" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม L):</div>` +
                   `สารไวไฟและตัวทำละลายอินทรีย์เสี่ยงต่อการติดไฟรวดเร็วและสะสมไอระเหยที่เป็นอันตราย<br>` +
                   `• <b>วิธีจัดเก็บ:</b> จัดเก็บในตู้นิรภัยสำหรับเก็บสารไวไฟ (Flammable Safety Cabinet) แยกห่างจากแหล่งความร้อน ประกายไฟ สารออกซิไดเซอร์ (กลุ่ม E, I) และกรดกัดกร่อน (กลุ่ม F)`;
         bgColor = "rgba(249, 115, 22, 0.08)";
@@ -14878,7 +14878,7 @@ function setupGhsSuggestions() {
       } else {
         group = "G";
         groupLabel = "กลุ่ม G - สารเคมีทั่วไปที่ไม่ว่องไว";
-        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:700;margin-bottom:4px;"><i data-lucide="info" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม G):</div>` +
+        recText = `<div style="display:flex;align-items:center;gap:6px;font-weight:var(--type-heading-2-weight);margin-bottom:4px;"><i data-lucide="info" style="width:15px;height:15px;color:${borderColor};"></i>คำแนะนำการจัดเก็บ (กลุ่ม G):</div>` +
                   `สารเคมีทั่วไปที่มีความปลอดภัยค่อนข้างสูง ไม่ไวต่อปฏิกิริยา ไม่ลุกติดไฟเอง<br>` +
                   `• <b>วิธีจัดเก็บ:</b> สามารถจัดเก็บในชั้นวางสารเคมีทั่วไปได้ แต่ให้ปิดฝาให้สนิท หลีกเลี่ยงความร้อนและแสงแดดจัด`;
         bgColor = "rgba(16, 185, 129, 0.08)";
@@ -15056,11 +15056,11 @@ function setupWasteClassificationWizard() {
       if (c) {
         const resultHTML = `
           <div style="background: rgba(16, 185, 129, 0.08); border-left: 4px solid var(--accent-green); padding: 16px; border-radius: var(--border-radius-sm); margin-bottom: 16px;">
-            <div style="font-size: 14px; font-weight: 600; color: var(--accent-green); margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
+            <div style="font-size: 14px; font-weight: var(--type-heading-4-weight); color: var(--accent-green); margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
               <i data-lucide="check-circle" style="width: 18px; height: 18px;"></i>
               <span>ผลการจำแนกประเภทของเสียสำเร็จ!</span>
             </div>
-            <div style="font-size: 14.5px; font-weight: 700; color: var(--text-main); margin-bottom: 8px;">
+            <div style="font-size: 14.5px; font-weight: var(--type-heading-2-weight); color: var(--text-main); margin-bottom: 8px;">
               ประเภท: ${c.name}
             </div>
             <p style="font-size: 13px; color: var(--text-main); line-height: 1.5; margin-bottom: 8px;">
@@ -15073,7 +15073,7 @@ function setupWasteClassificationWizard() {
               <b>คำแนะนำส่งกำจัด:</b> ${c.guide}
             </p>
           </div>
-          <button type="button" class="btn btn-secondary" id="btnRestartWasteWizard" style="display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; padding: 8px 12px; border-radius: var(--border-radius-sm); border: 1px solid var(--border-color); background: #ffffff; color: var(--text-main); font-weight: 600; cursor: pointer;">
+          <button type="button" class="btn btn-secondary" id="btnRestartWasteWizard" style="display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; padding: 8px 12px; border-radius: var(--border-radius-sm); border: 1px solid var(--border-color); background: #ffffff; color: var(--text-main); font-weight: var(--type-heading-4-weight); cursor: pointer;">
             <i data-lucide="rotate-ccw" style="width: 14px; height: 14px;"></i>
             <span>เริ่มจำแนกของเสียใหม่</span>
           </button>
@@ -15099,7 +15099,7 @@ function setupWasteClassificationWizard() {
         </div>
         <div style="display: flex; flex-direction: column; gap: 10px;">
           ${choices.map((choice) => `
-            <button type="button" class="waste-choice-btn" data-next="${choice.next}" style="text-align: left; background: #ffffff; border: 1px solid var(--border-color); padding: 12px 16px; border-radius: var(--border-radius-sm); font-size: 13px; font-weight: 500; color: var(--text-main); cursor: pointer; transition: background-color var(--transition-fast), border-color var(--transition-fast); font-family: var(--font-sans);">
+            <button type="button" class="waste-choice-btn" data-next="${choice.next}" style="text-align: left; background: #ffffff; border: 1px solid var(--border-color); padding: 12px 16px; border-radius: var(--border-radius-sm); font-size: 13px; font-weight: var(--type-caption-weight); color: var(--text-main); cursor: pointer; transition: background-color var(--transition-fast), border-color var(--transition-fast); font-family: var(--font-sans);">
               ${choice.label}
             </button>
           `).join("")}
@@ -15214,7 +15214,7 @@ function setupHistoryExports() {
           <td>${tx.qty}</td>
           <td>${tx.borrower}</td>
           <td>${getRoomThaiName(tx.room)}</td>
-          <td>${tx.status === "borrowed" ? "<span style='color:#f97316; font-weight: 500;'>กำลังยืม</span>" : tx.status === "pending" ? "<span style='color:#f59e0b; font-weight: 500;'>รออนุมัติ</span>" : tx.status === "rejected" ? "<span style='color:#ef4444; font-weight: 500;'>ปฏิเสธการยืม</span>" : "<span style='color:#10b981; font-weight: 500;'>คืนแล้ว</span>"}</td>
+          <td>${tx.status === "borrowed" ? "<span style='color:#f97316; font-weight: var(--type-caption-weight);'>กำลังยืม</span>" : tx.status === "pending" ? "<span style='color:#f59e0b; font-weight: var(--type-caption-weight);'>รออนุมัติ</span>" : tx.status === "rejected" ? "<span style='color:#ef4444; font-weight: var(--type-caption-weight);'>ปฏิเสธการยืม</span>" : "<span style='color:#10b981; font-weight: var(--type-caption-weight);'>คืนแล้ว</span>"}</td>
         </tr>
       `).join("");
 
@@ -15227,12 +15227,12 @@ function setupHistoryExports() {
           <title>รายงานประวัติการยืม-คืนพัสดุและสารเคมี${filterText}</title>
           <style>
             @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap');
-            body { font-family: 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif; padding: 24px; color: #1e293b; line-height: 1.5; }
+            body { font-family: var(--font-sans); padding: 24px; color: #1e293b; line-height: 1.5; }
             h1 { text-align: center; font-size: 20px; margin-bottom: 8px; color: #0f172a; }
             p.meta { text-align: center; font-size: 12px; color: #64748b; margin-bottom: 24px; }
             table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 11px; }
             th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
-            th { background-color: #f1f5f9; font-weight: 600; color: #334155; }
+            th { background-color: #f1f5f9; font-weight: var(--type-heading-4-weight); color: #334155; }
             tr:nth-child(even) { background-color: #f8fafc; }
             .footer { margin-top: 40px; font-size: 10px; text-align: right; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 12px; }
             @media print {
@@ -15346,7 +15346,7 @@ function setupHistoryExports() {
         <td>${b.purpose || b.activity || "-"}</td>
         <td>${b.bookerName || b.teacherName || "-"}</td>
         <td>${getRoomThaiName(b.room)}</td>
-        <td>${b.status === "approved" ? "<span style='color:#10b981; font-weight: 600;'>อนุมัติแล้ว</span>" : b.status === "pending" ? "<span style='color:#f59e0b; font-weight: 600;'>รออนุมัติ</span>" : "<span style='color:#ef4444; font-weight: 600;'>ปฏิเสธ</span>"}</td>
+        <td>${b.status === "approved" ? "<span style='color:#10b981; font-weight: var(--type-heading-4-weight);'>อนุมัติแล้ว</span>" : b.status === "pending" ? "<span style='color:#f59e0b; font-weight: var(--type-heading-4-weight);'>รออนุมัติ</span>" : "<span style='color:#ef4444; font-weight: var(--type-heading-4-weight);'>ปฏิเสธ</span>"}</td>
       </tr>
     `).join("");
 
@@ -15359,12 +15359,12 @@ function setupHistoryExports() {
         <title>รายงานประวัติการใช้ห้องปฏิบัติการ${filterText}</title>
         <style>
           @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap');
-          body { font-family: 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif; padding: 24px; color: #1e293b; line-height: 1.5; }
+          body { font-family: var(--font-sans); padding: 24px; color: #1e293b; line-height: 1.5; }
           h1 { text-align: center; font-size: 20px; margin-bottom: 8px; color: #0f172a; }
           p.meta { text-align: center; font-size: 12px; color: #64748b; margin-bottom: 24px; }
           table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 11px; }
           th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
-          th { background-color: #f1f5f9; font-weight: 600; color: #334155; }
+          th { background-color: #f1f5f9; font-weight: var(--type-heading-4-weight); color: #334155; }
           tr:nth-child(even) { background-color: #f8fafc; }
           .footer { margin-top: 40px; font-size: 10px; text-align: right; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 12px; }
           @media print {
@@ -15521,7 +15521,7 @@ function setupHistoryExports() {
             <td>${order.name}</td>
             <td style="text-align: right;">${order.unitPrice.toLocaleString('th-TH', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
             <td style="text-align: center;">${order.quantity}</td>
-            <td style="text-align: right; font-weight: bold;">${order.totalPrice.toLocaleString('th-TH', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
+            <td style="text-align: right; font-weight: var(--type-heading-2-weight);">${order.totalPrice.toLocaleString('th-TH', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>
             <td>${discountStr}</td>
           </tr>
         `;
@@ -15536,7 +15536,7 @@ function setupHistoryExports() {
           <title>รายงานรายการสั่งซื้อสะสม</title>
           <style>
             @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap');
-            body { font-family: 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif; padding: 24px; color: #1e293b; line-height: 1.5; }
+            body { font-family: var(--font-sans); padding: 24px; color: #1e293b; line-height: 1.5; }
             h1 { text-align: center; font-size: 20px; margin-bottom: 8px; color: #0f172a; }
             p.meta { text-align: center; font-size: 12px; color: #64748b; margin-bottom: 24px; }
             table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 11px; page-break-inside: auto; }
@@ -15544,10 +15544,10 @@ function setupHistoryExports() {
             thead { display: table-header-group; }
             tfoot { display: table-footer-group; }
             th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
-            th { background-color: #f1f5f9; font-weight: 600; color: #334155; }
+            th { background-color: #f1f5f9; font-weight: var(--type-heading-4-weight); color: #334155; }
             tr:nth-child(even) { background-color: #f8fafc; }
-            .total-row { background-color: #f8fafc; font-weight: bold; }
-            .grand-total-row { background-color: #f1f5f9; font-weight: bold; font-size: 12px; }
+            .total-row { background-color: #f8fafc; font-weight: var(--type-heading-2-weight); }
+            .grand-total-row { background-color: #f1f5f9; font-weight: var(--type-heading-2-weight); font-size: 12px; }
             .footer { margin-top: 40px; font-size: 10px; text-align: right; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 12px; page-break-inside: avoid; }
             @media print {
               body { padding: 0; }
@@ -15761,7 +15761,7 @@ function populateBookingPrepList() {
   let html = "";
   items.forEach(item => {
     html += `
-      <label style="display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; font-weight: 500; cursor: pointer; padding: 4px 0; border-bottom: 1px solid #f8fafc;">
+      <label style="display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; font-weight: var(--type-caption-weight); cursor: pointer; padding: 4px 0; border-bottom: 1px solid #f8fafc;">
         <div style="display: flex; align-items: center; gap: 8px;">
           <input type="checkbox" name="bookingPrepItem" value="${item.code}" style="accent-color: #9996f2; width: 15px; height: 15px;">
           <span>${getItemDisplayName(item)} (${item.code})</span>
@@ -16604,7 +16604,7 @@ function getWasteClassResponse(classKey) {
   if (!c) return `<i data-lucide="x-circle" style="width: 15px; height: 15px; color: #ef4444; vertical-align: middle; margin-right: 4px;"></i>ไม่พบข้อมูลการจำแนกประเภทของเสียรหัส ${classKey} ครับ`;
   
   return `<i data-lucide="check-circle-2" style="width: 16px; height: 16px; color: #10b981; vertical-align: middle; margin-right: 4px;"></i><b>ผลการจำแนกประเภทของเสียสำเร็จ!</b>\n\n` +
-         `<i data-lucide="tag" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 4px;"></i><b>ประเภท:</b> <span style="color: var(--accent-red); font-weight: 600;">${c.name}</span>\n` +
+         `<i data-lucide="tag" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 4px;"></i><b>ประเภท:</b> <span style="color: var(--accent-red); font-weight: var(--type-heading-4-weight);">${c.name}</span>\n` +
          `<i data-lucide="file-text" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 4px;"></i><b>คำจำกัดความ:</b> ${c.desc}\n` +
          `<i data-lucide="flask-conical" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 4px;"></i><b>ตัวอย่างสาร:</b> ${c.examples}\n` +
          `<i data-lucide="alert-triangle" style="width: 14px; height: 14px; color: #f59e0b; vertical-align: middle; margin-right: 4px;"></i><b>คำแนะนำส่งกำจัด:</b> ${c.guide}\n\n` +
@@ -16898,10 +16898,10 @@ function generateBotResponse(query) {
         html += `<table style="width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 12.5px; background: #ffffff; border: 1px solid rgba(226, 232, 240, 0.8); border-radius: 6px; overflow: hidden;">`;
         html += `<thead>`;
         html += `<tr style="background-color: var(--bg-hover); border-bottom: 2px solid rgba(226, 232, 240, 0.8); text-align: left;">`;
-        html += `<th style="padding: 8px; font-weight: 600;">ธาตุ</th>`;
-        html += `<th style="padding: 8px; font-weight: 600; text-align: right;">มวลอะตอม</th>`;
-        html += `<th style="padding: 8px; font-weight: 600; text-align: center;">จำนวน</th>`;
-        html += `<th style="padding: 8px; font-weight: 600; text-align: right;">มวลรวม (g/mol)</th>`;
+        html += `<th style="padding: 8px; font-weight: var(--type-heading-4-weight);">ธาตุ</th>`;
+        html += `<th style="padding: 8px; font-weight: var(--type-heading-4-weight); text-align: right;">มวลอะตอม</th>`;
+        html += `<th style="padding: 8px; font-weight: var(--type-heading-4-weight); text-align: center;">จำนวน</th>`;
+        html += `<th style="padding: 8px; font-weight: var(--type-heading-4-weight); text-align: right;">มวลรวม (g/mol)</th>`;
         html += `</tr>`;
         html += `</thead>`;
         html += `<tbody>`;
@@ -16909,16 +16909,16 @@ function generateBotResponse(query) {
         breakdown.forEach((item, index) => {
           const bg = index % 2 === 0 ? '#ffffff' : 'rgba(248, 250, 252, 0.5)';
           html += `<tr style="background: ${bg}; border-bottom: 1px solid rgba(226, 232, 240, 0.5);">`;
-          html += `<td style="padding: 8px; font-weight: 600; color: var(--primary-color);">${item.elem}</td>`;
+          html += `<td style="padding: 8px; font-weight: var(--type-heading-4-weight); color: var(--primary-color);">${item.elem}</td>`;
           html += `<td style="padding: 8px; text-align: right; color: var(--text-muted);">${item.weight.toFixed(4)}</td>`;
           html += `<td style="padding: 8px; text-align: center;">${item.count}</td>`;
-          html += `<td style="padding: 8px; text-align: right; font-weight: 500;">${item.total.toFixed(4)}</td>`;
+          html += `<td style="padding: 8px; text-align: right; font-weight: var(--type-caption-weight);">${item.total.toFixed(4)}</td>`;
           html += `</tr>`;
         });
         
         html += `</tbody>`;
         html += `</table>\n`;
-        html += `<div style="border-top: 2.5px double var(--primary-color); margin-top: 8px; padding-top: 8px; text-align: right; font-weight: 700; font-size: 14.5px;">`;
+        html += `<div style="border-top: 2.5px double var(--primary-color); margin-top: 8px; padding-top: 8px; text-align: right; font-weight: var(--type-heading-2-weight); font-size: 14.5px;">`;
         html += `มวลโมเลกุลรวม: <span style="color: var(--primary-color); font-family: 'Sora', monospace;">${totalMass.toFixed(4)} g/mol</span>`;
         html += `</div>`;
         
@@ -17871,7 +17871,7 @@ function balanceEquation(equationText) {
   const finalEquation = `${reactantParts.join(' + ')} -> ${productParts.join(' + ')}`;
 
   return `<i data-lucide="flask-conical" class="inline-icon"></i> <b>ผลการดุลสมการเคมีสำเร็จ!</b>\n\n` +
-         `<div style="font-size: 15px; font-weight: 600; padding: 12px; background-color: var(--bg-hover); border-radius: var(--border-radius-md); border-left: 4px solid var(--primary-color); margin: 8px 0; font-family: 'Sora', monospace; letter-spacing: 0.5px;">` +
+         `<div style="font-size: 15px; font-weight: var(--type-heading-4-weight); padding: 12px; background-color: var(--bg-hover); border-radius: var(--border-radius-md); border-left: 4px solid var(--primary-color); margin: 8px 0; font-family: 'Sora', monospace; letter-spacing: 0.5px;">` +
          `${finalEquation}` +
          `</div>\n` +
          `<i data-lucide="clipboard-list" class="inline-icon"></i> <b>อัตราส่วนสัมประสิทธิ์จำเพาะ:</b>\n` +
@@ -18116,7 +18116,7 @@ function setupLabPlanner() {
     let listHtml = savedPlans.map((p, idx) => `
       <div style="display: flex; justify-content: space-between; align-items: center; padding: 12px; border-bottom: 1px solid var(--border-color); font-size: 13px;">
         <div>
-          <div style="font-weight: 600; color: var(--text-main);">${p.title}</div>
+          <div style="font-weight: var(--type-heading-4-weight); color: var(--text-main);">${p.title}</div>
           <div style="font-size: 11px; color: var(--text-muted);">บันทึกเมื่อ: ${p.date}</div>
         </div>
         <div style="display: flex; gap: 8px;">
@@ -18129,7 +18129,7 @@ function setupLabPlanner() {
     modal.innerHTML = `
       <div class="modal-box" style="width: 450px; max-width: 90%; padding: 24px; border-radius: var(--border-radius-md); background: white; box-shadow: var(--shadow-lg);">
         <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 12px; margin-bottom: 16px;">
-          <h3 style="margin: 0; font-size: 16px; font-weight: bold; color: var(--text-main);">แผนการทดลองที่บันทึกไว้</h3>
+          <h3 style="margin: 0; font-size: 16px; font-weight: var(--type-heading-2-weight); color: var(--text-main);">แผนการทดลองที่บันทึกไว้</h3>
           <button type="button" class="btn-close-plan-modal" style="background: none; border: none; font-size: 20px; cursor: pointer; color: var(--text-muted);">&times;</button>
         </div>
         <div style="max-height: 300px; overflow-y: auto; margin-bottom: 16px;">
@@ -19715,7 +19715,7 @@ function renderBookingCalendar() {
           <div class="calendar-event-item" 
                onclick="event.stopPropagation(); showBookingDetail('${b.id}');" 
                title="${escapeHTML(title)}"
-               style="font-size: 10px; font-weight: 600; padding: 2px 5px; border-radius: 4px; background-color: ${roomColor}18; color: ${roomColor}; border: 1px solid ${roomColor}40; margin-bottom: 2px; width: 100%; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: flex; align-items: center; gap: 4px; cursor: pointer; transition: transform 0.15s ease;"
+               style="font-size: 10px; font-weight: var(--type-heading-4-weight); padding: 2px 5px; border-radius: 4px; background-color: ${roomColor}18; color: ${roomColor}; border: 1px solid ${roomColor}40; margin-bottom: 2px; width: 100%; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: flex; align-items: center; gap: 4px; cursor: pointer; transition: transform 0.15s ease;"
                onmouseover="this.style.transform='scale(1.03)';"
                onmouseout="this.style.transform='scale(1)';">
             <span style="display: inline-block; width: 6px; height: 6px; border-radius: 50%; background-color: ${roomColor}; flex-shrink: 0;"></span>
@@ -19731,7 +19731,7 @@ function renderBookingCalendar() {
 
       if (remainingCount > 0) {
         bookingsHtml += `
-          <div class="calendar-more-badge" style="font-size: 9px; font-weight: 700; color: var(--primary-purple); text-align: center; margin-top: 1px; cursor: pointer; line-height: 1;" onclick="event.stopPropagation(); openDashboardDateEventsModal('${cellDateStr}', event);">
+          <div class="calendar-more-badge" style="font-size: 9px; font-weight: var(--type-heading-2-weight); color: var(--primary-purple); text-align: center; margin-top: 1px; cursor: pointer; line-height: 1;" onclick="event.stopPropagation(); openDashboardDateEventsModal('${cellDateStr}', event);">
           +${remainingCount} รายการ
           </div>
         `;
@@ -19741,7 +19741,7 @@ function renderBookingCalendar() {
     cell.innerHTML = `
       <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 2px;">
         <span class="day-number">${d}</span>
-        ${dayBookings.length > 0 ? `<span style="font-size: 9.5px; font-weight: 700; color: var(--accent-blue); background: rgba(37, 99, 235, 0.1); padding: 1px 4px; border-radius: 10px;">${dayBookings.length}</span>` : ''}
+        ${dayBookings.length > 0 ? `<span style="font-size: 9.5px; font-weight: var(--type-heading-2-weight); color: var(--accent-blue); background: rgba(37, 99, 235, 0.1); padding: 1px 4px; border-radius: 10px;">${dayBookings.length}</span>` : ''}
       </div>
       <div class="calendar-events-container" style="display: flex; flex-direction: column; width: 100%; flex: 1; justify-content: flex-start; overflow: hidden;">${bookingsHtml}</div>
     `;
@@ -20116,7 +20116,7 @@ function renderCabinetMap() {
 
     const editToolbarHtml = isLayoutEditMode ? `
       <div class="card-edit-toolbar">
-        <div style="display: flex; align-items: center; gap: 6px; color: var(--primary-color); font-weight: 600;">
+        <div style="display: flex; align-items: center; gap: 6px; color: var(--primary-color); font-weight: var(--type-heading-4-weight);">
           <i data-lucide="grip-vertical" style="width: 14px; height: 14px;"></i>
           <span>ลากสลับที่</span>
         </div>
@@ -20311,8 +20311,8 @@ window.openCabinetDetails = function(room, cabinetName) {
   if (title) {
     title.innerHTML = `
       <div style="display: flex; flex-direction: column; gap: 2px;">
-        <span style="font-size: 16px; font-weight: 700; line-height: 1.25;">${cabinetName}</span>
-        <span style="font-size: 12px; opacity: 0.85; font-weight: 500;">${getRoomThaiName(room)}</span>
+        <span style="font-size: 16px; font-weight: var(--type-heading-2-weight); line-height: 1.25;">${cabinetName}</span>
+        <span style="font-size: 12px; opacity: 0.85; font-weight: var(--type-caption-weight);">${getRoomThaiName(room)}</span>
       </div>
     `;
   }
@@ -20386,16 +20386,16 @@ window.openCabinetDetails = function(room, cabinetName) {
       const status = getItemStatus(item);
       let statusBadge = "";
       if (status === "expired") {
-        statusBadge = `<span class="shelf-count-tag" style="background-color: #fef2f2; color: #dc2626; border: 1px solid #fecdd3; font-weight: 700;">หมดอายุ</span>`;
+        statusBadge = `<span class="shelf-count-tag" style="background-color: #fef2f2; color: #dc2626; border: 1px solid #fecdd3; font-weight: var(--type-heading-2-weight);">หมดอายุ</span>`;
       } else if (status === "near-expiry") {
-        statusBadge = `<span class="shelf-count-tag" style="background-color: #fffbeb; color: #d97706; border: 1px solid #fde68a; font-weight: 700;">ใกล้หมดอายุ</span>`;
+        statusBadge = `<span class="shelf-count-tag" style="background-color: #fffbeb; color: #d97706; border: 1px solid #fde68a; font-weight: var(--type-heading-2-weight);">ใกล้หมดอายุ</span>`;
       } else if (status === "low-stock") {
-        statusBadge = `<span class="shelf-count-tag" style="background-color: #fef2f2; color: #ef4444; border: 1px solid #fca5a5; font-weight: 700;">สต็อกต่ำ</span>`;
+        statusBadge = `<span class="shelf-count-tag" style="background-color: #fef2f2; color: #ef4444; border: 1px solid #fca5a5; font-weight: var(--type-heading-2-weight);">สต็อกต่ำ</span>`;
       } else {
-        statusBadge = `<span class="shelf-count-tag" style="background-color: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; font-weight: 700;">ปกติ</span>`;
+        statusBadge = `<span class="shelf-count-tag" style="background-color: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; font-weight: var(--type-heading-2-weight);">ปกติ</span>`;
       }
 
-      const chemTypeLabel = item.category === "สารเคมี" && item.chemicalType ? ` <span style="font-size: 10.5px; font-weight: 700; background-color: #f1f5f9; padding: 2px 6px; border-radius: 4px; color: #475569;">กลุ่ม ${item.chemicalType}</span>` : "";
+      const chemTypeLabel = item.category === "สารเคมี" && item.chemicalType ? ` <span style="font-size: 10.5px; font-weight: var(--type-heading-2-weight); background-color: #f1f5f9; padding: 2px 6px; border-radius: 4px; color: #475569;">กลุ่ม ${item.chemicalType}</span>` : "";
 
       itemsHtml += `
         <div class="cabinet-detail-card">
@@ -20439,7 +20439,7 @@ window.openCabinetDetails = function(room, cabinetName) {
     contentHtml = `
       <div style="text-align: center; padding: 36px 16px; color: #786c5c;">
         <i data-lucide="inbox" style="width: 40px; height: 40px; stroke-width: 1.5; color: #d5c8b5; margin-bottom: 8px;"></i>
-        <div style="font-size: 14px; font-weight: 600; color: #2d2314;">ไม่มีรายการสิ่งของในตู้นี้</div>
+        <div style="font-size: 14px; font-weight: var(--type-heading-4-weight); color: #2d2314;">ไม่มีรายการสิ่งของในตู้นี้</div>
         <div style="font-size: 12px; color: #8c7e6c; margin-top: 2px;">ยังไม่มีสารเคมีหรืออุปกรณ์ถูกจัดเก็บไว้ในตู้นี้</div>
       </div>
     `;
@@ -21346,14 +21346,14 @@ function renderAdminUsers(filteredList = null) {
           : `<input type="checkbox" class="user-select-checkbox" data-user-id="${escapeHTML(user.id)}" data-teacher-id="${escapeHTML(user.teacherId || '')}" data-user-name="${escapeHTML(user.name || '')}" data-role="${escapeHTML(user.role || 'L1')}" onchange="onUserSelectionChange('${escapeHTML(user.id)}', this.checked)" style="width: 14px; height: 14px; accent-color: #0f172a; cursor: pointer; border-radius: 4px;">`
         }
       </td>
-      <td style="padding: 9px 8px; font-family: monospace; font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 12.5px; width: 75px;">
+      <td style="padding: 9px 8px; font-family: monospace; font-weight: var(--type-heading-2-weight); color: #0f172a; white-space: nowrap; font-size: 12.5px; width: 75px;">
         ${escapeHTML(user.teacherId || user.id || '-')}
       </td>
       <td style="padding: 9px 8px;">
         <div style="display: flex; align-items: center; gap: 8px; min-width: 145px;">
-          <div style="width:28px;height:28px;border-radius:50%;background:${getRoleColor(user.role)};color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;box-shadow: 0 1px 3px rgba(0,0,0,0.1);flex-shrink:0;">${getUserInitials(user.name)}</div>
+          <div style="width:28px;height:28px;border-radius:50%;background:${getRoleColor(user.role)};color:white;display:flex;align-items:center;justify-content:center;font-weight:var(--type-heading-2-weight);font-size:11px;box-shadow: 0 1px 3px rgba(0,0,0,0.1);flex-shrink:0;">${getUserInitials(user.name)}</div>
           <div>
-            <div style="font-weight: 600; color: #0f172a; font-size: 12px; line-height: 1.3;">${escapeHTML(user.name || '')}</div>
+            <div style="font-weight: var(--type-heading-4-weight); color: #0f172a; font-size: 12px; line-height: 1.3;">${escapeHTML(user.name || '')}</div>
             <div style="font-size: 10.5px; color: #64748b;">${escapeHTML(user.email || '-')}</div>
           </div>
         </div>
@@ -21361,7 +21361,7 @@ function renderAdminUsers(filteredList = null) {
       <td style="padding: 9px 8px; color: #475569; font-size: 11.5px; max-width: 140px; line-height: 1.3;">${escapeHTML(user.department || 'กลุ่มสาระวิทยาศาสตร์')}</td>
       <td style="padding: 9px 8px; white-space: nowrap;">
         <span class="badge-role ${badgeInfo.className}" style="font-size: 11px; padding: 2px 7px; border-radius: 5px;">${badgeInfo.level} ${badgeInfo.name}</span>
-        ${isUserAdmin ? `<span style="font-size: 10px; background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; padding: 1.5px 6px; border-radius: 4px; font-weight: 700; display: inline-flex; align-items: center; gap: 3px; margin-left: 4px;" title="บัญชีผู้ดูแลระบบได้รับการคุ้มครองความปลอดภัย ห้ามลบข้อมูล"><i data-lucide="shield-alert" style="width: 10px; height: 10px;"></i> ห้ามลบ</span>` : ''}
+        ${isUserAdmin ? `<span style="font-size: 10px; background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; padding: 1.5px 6px; border-radius: 4px; font-weight: var(--type-heading-2-weight); display: inline-flex; align-items: center; gap: 3px; margin-left: 4px;" title="บัญชีผู้ดูแลระบบได้รับการคุ้มครองความปลอดภัย ห้ามลบข้อมูล"><i data-lucide="shield-alert" style="width: 10px; height: 10px;"></i> ห้ามลบ</span>` : ''}
       </td>
       <td style="padding: 9px 8px; font-size: 11.5px; max-width: 120px;">${roomsHtml}</td>
       <td style="padding: 10px 8px; white-space: nowrap; width: 150px; min-width: 150px; text-align: center;">
@@ -21396,14 +21396,14 @@ function renderAdminUsers(filteredList = null) {
               ? `<input type="checkbox" disabled title="ไม่อนุญาตให้ลบบัญชีแอดมิน" style="width: 16px; height: 16px; opacity: 0.35; cursor: not-allowed; border-radius: 4px; flex-shrink: 0;">`
               : `<input type="checkbox" class="user-select-checkbox" data-user-id="${escapeHTML(user.id)}" data-teacher-id="${escapeHTML(user.teacherId || '')}" data-user-name="${escapeHTML(user.name || '')}" data-role="${escapeHTML(user.role || 'L1')}" onchange="onUserSelectionChange('${escapeHTML(user.id)}', this.checked)" style="width: 16px; height: 16px; accent-color: #0f172a; cursor: pointer; border-radius: 4px; flex-shrink: 0;">`
             }
-            <div style="width:36px;height:36px;border-radius:50%;background:${getRoleColor(user.role)};color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;box-shadow: 0 2px 5px rgba(0,0,0,0.1);flex-shrink:0;">${getUserInitials(user.name)}</div>
+            <div style="width:36px;height:36px;border-radius:50%;background:${getRoleColor(user.role)};color:white;display:flex;align-items:center;justify-content:center;font-weight:var(--type-heading-2-weight);font-size:12px;box-shadow: 0 2px 5px rgba(0,0,0,0.1);flex-shrink:0;">${getUserInitials(user.name)}</div>
             <div style="min-width: 0; flex: 1;">
-              <div style="font-weight: 600; color: #0f172a; font-size: 13.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${escapeHTML(user.name || '')}</div>
-              <div style="font-size: 11.5px; color: #64748b; margin-top: 1px;">ID: <span style="font-family: monospace; font-weight: 700; color: #0f172a;">${escapeHTML(user.teacherId || user.id || '-')}</span> &bull; ${escapeHTML(user.email || '-')}</div>
+              <div style="font-weight: var(--type-heading-4-weight); color: #0f172a; font-size: 13.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${escapeHTML(user.name || '')}</div>
+              <div style="font-size: 11.5px; color: #64748b; margin-top: 1px;">ID: <span style="font-family: monospace; font-weight: var(--type-heading-2-weight); color: #0f172a;">${escapeHTML(user.teacherId || user.id || '-')}</span> &bull; ${escapeHTML(user.email || '-')}</div>
             </div>
           </div>
           <div style="display: flex; gap: 4px; flex-shrink: 0;">
-            <button class="btn btn-sm" onclick="openEditUserModal('${user.id}')" style="background: #ffffff; border: 1px solid #e2e8f0; color: #334155; cursor: pointer; padding: 5px 8px; border-radius: 6px; font-weight: 500; font-size: 11.5px; display: inline-flex; align-items: center; gap: 3px;" title="แก้ไข">
+            <button class="btn btn-sm" onclick="openEditUserModal('${user.id}')" style="background: #ffffff; border: 1px solid #e2e8f0; color: #334155; cursor: pointer; padding: 5px 8px; border-radius: 6px; font-weight: var(--type-caption-weight); font-size: 11.5px; display: inline-flex; align-items: center; gap: 3px;" title="แก้ไข">
               <i data-lucide="edit-2" style="width: 12px; height: 12px; color: #64748b;"></i>
               <span>แก้ไข</span>
             </button>
@@ -21416,7 +21416,7 @@ function renderAdminUsers(filteredList = null) {
         <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-top: 10px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
           <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">
             <span class="badge-role ${badgeInfo.className}" style="font-size: 11px; padding: 2px 7px; border-radius: 5px;">${badgeInfo.level} ${badgeInfo.name}</span>
-            ${isUserAdmin ? `<span style="font-size: 10px; background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; padding: 1.5px 6px; border-radius: 4px; font-weight: 700; display: inline-flex; align-items: center; gap: 3px;"><i data-lucide="shield-alert" style="width: 10px; height: 10px;"></i> ห้ามลบ</span>` : ''}
+            ${isUserAdmin ? `<span style="font-size: 10px; background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; padding: 1.5px 6px; border-radius: 4px; font-weight: var(--type-heading-2-weight); display: inline-flex; align-items: center; gap: 3px;"><i data-lucide="shield-alert" style="width: 10px; height: 10px;"></i> ห้ามลบ</span>` : ''}
             ${roomsHtml}
           </div>
           <div style="display: flex; align-items: center; gap: 6px;">
@@ -21727,7 +21727,7 @@ window.renderAdminLabRoomsList = function() {
     container.innerHTML = `
       <div style="grid-column: 1 / -1; text-align: center; padding: 48px 24px; background: #f8fafc; border-radius: 16px; border: 1.5px dashed var(--border-color); color: var(--text-muted);">
         <i data-lucide="flask-conical" style="width: 40px; height: 40px; color: #94a3b8; margin-bottom: 10px;"></i>
-        <h4 style="margin: 0 0 6px 0; font-size: 16px; color: #1e293b; font-weight: 700;">ยังไม่มีห้องปฏิบัติการในระบบ</h4>
+        <h4 style="margin: 0 0 6px 0; font-size: 16px; color: #1e293b; font-weight: var(--type-heading-2-weight);">ยังไม่มีห้องปฏิบัติการในระบบ</h4>
         <p style="margin: 0 0 16px 0; font-size: 13px;">กดปุ่ม "เพิ่มห้องปฏิบัติการ" หรือ "คืนค่าเริ่มต้น" ด้านบนเพื่อเริ่มใช้งาน</p>
         <button type="button" class="btn btn-primary btn-sm" onclick="resetLabRoomsToDefault()" style="border-radius: 10px;">
           <i data-lucide="rotate-ccw" style="width: 14px; height: 14px;"></i> คืนค่าห้องปฏิบัติการเริ่มต้น
@@ -22399,7 +22399,7 @@ window.renderAdminClassesList = function() {
             </div>
 
             <div>
-              <div style="font-size: 11px; font-weight: 600; color: #64748b; margin-bottom: 5px;">ห้องที่จะสร้าง (${count} ห้อง):</div>
+              <div style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #64748b; margin-bottom: 5px;">ห้องที่จะสร้าง (${count} ห้อง):</div>
               <div class="grade-rooms-preview">
                 ${roomTags.join('')}
               </div>
@@ -22440,7 +22440,7 @@ window.renderAdminClassesList = function() {
           <div class="program-card ${isEnabled ? '' : 'disabled'}" id="cardProg-${escapeHTML(prog.id)}">
             <div class="grade-level-card-header">
               <div>
-                <div style="font-size: 15px; font-weight: 700; color: #0f172a; display: flex; align-items: center; gap: 6px;">
+                <div style="font-size: 15px; font-weight: var(--type-heading-2-weight); color: #0f172a; display: flex; align-items: center; gap: 6px;">
                   <i data-lucide="sparkles" style="width: 16px; height: 16px; color: #f59e0b;"></i>
                   <span>${escapeHTML(prog.name)}</span>
                 </div>
@@ -22449,7 +22449,7 @@ window.renderAdminClassesList = function() {
                 </div>
               </div>
               <div style="display: flex; align-items: center; gap: 6px;">
-                <label style="display: flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 600; cursor: pointer; color: ${isEnabled ? '#10b981' : '#94a3b8'};">
+                <label style="display: flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: var(--type-heading-4-weight); cursor: pointer; color: ${isEnabled ? '#10b981' : '#94a3b8'};">
                   <input type="checkbox" ${isEnabled ? 'checked' : ''} onchange="toggleProgramEnabled('${escapeHTML(prog.id)}')" style="accent-color: #10b981; cursor: pointer;">
                   <span>${isEnabled ? 'เปิดใช้งาน' : 'ปิดอยู่'}</span>
                 </label>
@@ -22457,7 +22457,7 @@ window.renderAdminClassesList = function() {
             </div>
 
             <div>
-              <div style="font-size: 11px; font-weight: 600; color: #64748b; margin-bottom: 5px;">ระดับชั้นที่เปิดสอน (${(prog.levels || []).length} ชั้น):</div>
+              <div style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #64748b; margin-bottom: 5px;">ระดับชั้นที่เปิดสอน (${(prog.levels || []).length} ชั้น):</div>
               <div class="grade-rooms-preview">
                 ${levelPills.length > 0 ? levelPills.join('') : '<span style="font-size: 11px; color: #94a3b8;">ยังไม่ได้เลือกระดับชั้น</span>'}
               </div>
@@ -22848,7 +22848,7 @@ function renderAuditLogs() {
     div.innerHTML = `
       <div style="color: var(--text-muted); font-size: 12px; width: 120px; flex-shrink: 0;">${dateStr}</div>
       <div>
-        <div style="font-weight: 500;">${log.action}</div>
+        <div style="font-weight: var(--type-caption-weight);">${log.action}</div>
         <div style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">${log.details} <br><small>โดย: ${log.user || 'System'}</small></div>
       </div>
     `;
@@ -23510,7 +23510,7 @@ function renderBatchUserRows() {
 
     html += `
       <tr class="${rowClass}">
-        <td style="text-align: center; color: #64748b; font-weight: 600; font-size: 11.5px;">${idx + 1}</td>
+        <td style="text-align: center; color: #64748b; font-weight: var(--type-heading-4-weight); font-size: 11.5px;">${idx + 1}</td>
         <td>
           <input type="text" class="batch-input-cell ${isTeacherIdEmpty ? 'input-error' : ''}" 
                  value="${escapeHtml(u.teacherId || '')}" 
@@ -23909,7 +23909,7 @@ async function submitBatchAddUsers() {
     title: 'นำเข้าข้อมูลผู้ใช้สำเร็จ!',
     summaryHtml: `
       <div style="font-size:13.5px; color:#334155; text-align:left; line-height:1.65; padding: 4px 0;">
-        <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px; font-weight:700; color:#0f172a;">
+        <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px; font-weight:var(--type-heading-2-weight); color:#0f172a;">
           <span style="display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:50%; background:#ecfdf5; color:#059669; font-size:12px;">✓</span>
           <span>บันทึกข้อมูลครูและเจ้าหน้าที่เรียบร้อยแล้วทั้งหมด <b>${savedCount || totalUsers} ท่าน</b></span>
         </div>
@@ -24185,7 +24185,7 @@ window.quickResetUserPassword = async function(userId) {
           <span style="font-size: 11.5px; color: #166534; line-height: 1.4;">รหัสผ่านเดิมถูกเข้ารหัสความปลอดภัยทางเดียว (Bcrypt) เพื่อรักษาความเป็นส่วนตัว แอดมินสามารถกำหนดรหัสผ่านชั่วคราวใหม่ หรือรีเซ็ตเป็นค่าตั้งต้นได้</span>
         </div>
         <div style="margin-bottom: 12px;">
-          <label style="display: block; font-weight: 600; margin-bottom: 5px; color: #1e293b; font-size: 12.5px;">กำหนดรหัสผ่านใหม่:</label>
+          <label style="display: block; font-weight: var(--type-heading-4-weight); margin-bottom: 5px; color: #1e293b; font-size: 12.5px;">กำหนดรหัสผ่านใหม่:</label>
           <div style="display: flex; gap: 6px;">
             <input id="swal-new-password" class="swal2-input" placeholder="พิมพ์รหัสผ่านใหม่ หรือกดสุ่ม..." style="margin: 0; width: 100%; font-size: 13px; padding: 7px 10px; height: 36px; box-sizing: border-box; font-family: monospace;">
             <button type="button" class="swal2-confirm swal2-styled" onclick="const r = Math.random().toString(36).slice(-6) + Math.floor(Math.random()*90 + 10); document.getElementById('swal-new-password').value = r;" style="margin: 0; padding: 0 10px; height: 36px; background: #8f8cf0; font-size: 11.5px; border-radius: 6px; white-space: nowrap; flex-shrink: 0;">
@@ -24235,7 +24235,7 @@ window.quickResetUserPassword = async function(userId) {
       html: `
         <div style="font-size: 13px; color: #334155; line-height: 1.6; text-align: center;">
           รหัสผ่านชั่วคราวใหม่ของ <b>${escapeHtml(user.name)}</b>:
-          <div style="margin: 10px auto; padding: 8px 14px; background: #f8fafc; border: 1.5px dashed #cbd5e1; border-radius: 8px; font-family: monospace; font-size: 17px; font-weight: 700; color: #716de3; letter-spacing: 1px; display: inline-block;">
+          <div style="margin: 10px auto; padding: 8px 14px; background: #f8fafc; border: 1.5px dashed #cbd5e1; border-radius: 8px; font-family: monospace; font-size: 17px; font-weight: var(--type-heading-2-weight); color: #716de3; letter-spacing: 1px; display: inline-block;">
             ${escapeHtml(formValues.newPassword)}
           </div>
           <div style="font-size: 11.5px; color: #64748b;">กรุณาคัดลอกรหัสผ่านนี้ส่งให้ผู้ใช้งานเพื่อเข้าสู่ระบบ</div>
@@ -25000,14 +25000,14 @@ window.loadPushSubscriptionsStatus = async function() {
                 <div style="display: flex; align-items: center; gap: 12px;">
                   <span style="display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; background: #f1f5f9; color: #475569;">${s.deviceName && s.deviceName.includes('iOS') ? '<i data-lucide="smartphone" style="width: 18px; height: 18px;"></i>' : s.deviceName && s.deviceName.includes('Android') ? '<i data-lucide="smartphone" style="width: 18px; height: 18px;"></i>' : '<i data-lucide="monitor" style="width: 18px; height: 18px;"></i>'}</span>
                   <div>
-                    <div style="font-weight: 600; font-size: 13.5px; display: flex; align-items: center; gap: 6px;">
+                    <div style="font-weight: var(--type-heading-4-weight); font-size: 13.5px; display: flex; align-items: center; gap: 6px;">
                       <span>${s.deviceName || 'อุปกรณ์ที่ ' + (idx + 1)}</span>
-                      ${isCurrent ? '<span style="background: #e7f7fb; color: #68c8e5; font-size: 11px; padding: 1px 6px; border-radius: 4px; font-weight: 600;">อุปกรณ์นี้</span>' : ''}
+                      ${isCurrent ? '<span style="background: #e7f7fb; color: #68c8e5; font-size: 11px; padding: 1px 6px; border-radius: 4px; font-weight: var(--type-heading-4-weight);">อุปกรณ์นี้</span>' : ''}
                     </div>
                     <div style="font-size: 12px; color: var(--text-muted);">ลงทะเบียน: ${dateStr}</div>
                   </div>
                 </div>
-                <span class="badge badge-green" style="font-size: 11.5px; padding: 3px 8px; background: #dcfce7; color: #16a34a; font-weight: 600; border-radius: 12px;">พร้อมรับแจ้งเตือน</span>
+                <span class="badge badge-green" style="font-size: 11.5px; padding: 3px 8px; background: #dcfce7; color: #16a34a; font-weight: var(--type-heading-4-weight); border-radius: 12px;">พร้อมรับแจ้งเตือน</span>
               </div>
             `;
           }).join('');
@@ -25337,11 +25337,11 @@ window.addNewCabinetCard = function() {
     <div class="cabinet-header" style="padding: 16px 20px; border-bottom: 1px solid var(--border-color); background: #f8fafc;">
       <div class="cabinet-title-row" style="margin-bottom: 8px; display: flex; justify-content: space-between; align-items: flex-start;">
         <div>
-          <h3 contenteditable="true" style="display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 600; margin: 0; color: #1e293b; outline: none; border-bottom: 1px dashed var(--border-color);" onblur="this.closest('.cabinet-card').setAttribute('data-name', this.innerText)">ตู้ใหม่</h3>
+          <h3 contenteditable="true" style="display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: var(--type-heading-4-weight); margin: 0; color: #1e293b; outline: none; border-bottom: 1px dashed var(--border-color);" onblur="this.closest('.cabinet-card').setAttribute('data-name', this.innerText)">ตู้ใหม่</h3>
           <div contenteditable="true" style="font-size: 12px; color: var(--text-muted); margin-top: 4px; outline: none;">ประเภท...</div>
         </div>
         <div style="margin-left: auto; flex-shrink: 0;">
-          <span class="shecu-badge badge-safe" style="font-size: 11px; padding: 4px 8px; border-radius: 4px; background: #ecfdf5; color: #059669; font-weight: 600; display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="check-circle-2" style="width: 12px; height: 12px;"></i> จัดเก็บปลอดภัย</span>
+          <span class="shecu-badge badge-safe" style="font-size: 11px; padding: 4px 8px; border-radius: 4px; background: #ecfdf5; color: #059669; font-weight: var(--type-heading-4-weight); display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="check-circle-2" style="width: 12px; height: 12px;"></i> จัดเก็บปลอดภัย</span>
         </div>
       </div>
     </div>
@@ -25349,7 +25349,7 @@ window.addNewCabinetCard = function() {
       <div style="display: flex; flex-direction: column; gap: 6px;">
         ${[1, 2, 3, 4].map(i => `
           <div class="cabinet-shelf-item" data-shelf="ชั้น ${i}" style="display: flex; justify-content: space-between; padding: 10px 12px; border-radius: 6px; cursor: pointer; transition: background 0.2s; align-items: center;" onmouseover="this.style.background='#f1f5f9'" onmouseout="this.style.background='transparent'">
-            <span style="font-size: 13px; font-weight: 500; color: #334155;">ชั้น ${i}</span>
+            <span style="font-size: 13px; font-weight: var(--type-caption-weight); color: #334155;">ชั้น ${i}</span>
             <div style="display: flex; align-items: center; gap: 8px;">
               <span class="item-count" style="background: white; border: 1px solid var(--border-color); color: var(--text-muted); font-size: 11px; padding: 2px 8px; border-radius: 12px;">0 รายการ</span>
               <i data-lucide="chevron-right" style="width: 14px; height: 14px; color: #94a3b8;"></i>
@@ -25364,7 +25364,7 @@ window.addNewCabinetCard = function() {
           <span style="display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="flask-conical" style="width: 12px; height: 12px;"></i> 0 สารเคมี</span>
           <span style="display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="wrench" style="width: 12px; height: 12px;"></i> 0 อุปกรณ์</span>
         </div>
-        <span style="font-weight: 500; color: #64748b;">รวม: 0</span>
+        <span style="font-weight: var(--type-caption-weight); color: #64748b;">รวม: 0</span>
       </div>
       <div style="width: 100%; margin-top: 4px;">
         <div style="display: flex; justify-content: space-between; font-size: 11px; margin-bottom: 4px;">
@@ -25411,12 +25411,12 @@ window.addNewStationCard = function() {
         <i data-lucide="flask-conical" style="width: 20px; height: 20px;"></i>
       </div>
       <div>
-        <h3 contenteditable="true" style="font-size: 15px; font-weight: 600; margin: 0; color: #1e293b; outline: none; border-bottom: 1px dashed var(--border-color);" onblur="this.closest('.cabinet-card').setAttribute('data-name', this.innerText)">โต๊ะปฏิบัติการใหม่</h3>
+        <h3 contenteditable="true" style="font-size: 15px; font-weight: var(--type-heading-4-weight); margin: 0; color: #1e293b; outline: none; border-bottom: 1px dashed var(--border-color);" onblur="this.closest('.cabinet-card').setAttribute('data-name', this.innerText)">โต๊ะปฏิบัติการใหม่</h3>
         <div style="font-size: 12px; color: var(--text-muted); margin-top: 2px;">พื้นที่ปฏิบัติงาน</div>
       </div>
     </div>
     <div style="margin-left: auto; flex-shrink: 0;">
-      <span class="shecu-badge badge-safe" style="font-size: 10px; padding: 3px 6px; border-radius: 4px; background: #ecfdf5; color: #059669; font-weight: 600; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="check-circle-2" style="width: 11px; height: 11px;"></i> พร้อมใช้งาน</span>
+      <span class="shecu-badge badge-safe" style="font-size: 10px; padding: 3px 6px; border-radius: 4px; background: #ecfdf5; color: #059669; font-weight: var(--type-heading-4-weight); white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="check-circle-2" style="width: 11px; height: 11px;"></i> พร้อมใช้งาน</span>
     </div>
   `;
   
@@ -25454,12 +25454,12 @@ window.addNewBalanceTableCard = function() {
         <i data-lucide="scale" style="width: 20px; height: 20px;"></i>
       </div>
       <div>
-        <h3 contenteditable="true" style="font-size: 15px; font-weight: 600; margin: 0; color: #1e293b; outline: none; border-bottom: 1px dashed var(--border-color);" onblur="this.closest('.cabinet-card').setAttribute('data-name', this.innerText)">โต๊ะชั่งน้ำหนักใหม่</h3>
+        <h3 contenteditable="true" style="font-size: 15px; font-weight: var(--type-heading-4-weight); margin: 0; color: #1e293b; outline: none; border-bottom: 1px dashed var(--border-color);" onblur="this.closest('.cabinet-card').setAttribute('data-name', this.innerText)">โต๊ะชั่งน้ำหนักใหม่</h3>
         <div style="font-size: 12px; color: var(--text-muted); margin-top: 2px;">จุดปฏิบัติงาน</div>
       </div>
     </div>
     <div style="margin-left: auto; flex-shrink: 0;">
-      <span class="shecu-badge badge-safe" style="font-size: 10px; padding: 3px 6px; border-radius: 4px; background: #ecfdf5; color: #059669; font-weight: 600; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="check-circle-2" style="width: 11px; height: 11px;"></i> พร้อมใช้งาน</span>
+      <span class="shecu-badge badge-safe" style="font-size: 10px; padding: 3px 6px; border-radius: 4px; background: #ecfdf5; color: #059669; font-weight: var(--type-heading-4-weight); white-space: nowrap; display: inline-flex; align-items: center; gap: 4px;"><i data-lucide="check-circle-2" style="width: 11px; height: 11px;"></i> พร้อมใช้งาน</span>
     </div>
   `;
 
@@ -27092,8 +27092,8 @@ function renderDashboardDailySchedule(specificDateStr) {
       <div class="dash-schedule-group">
         <div class="dash-schedule-room-header">
           <i data-lucide="map-pin" style="color: ${roomInfo.hex || '#64748b'};"></i>
-          <span style="color: #0f172a; font-weight: 700;">${roomInfo.name}</span>
-          <span style="color: #64748b; font-weight: 500; font-size: 11.5px;">(${roomInfo.building})</span>
+          <span style="color: #0f172a; font-weight: var(--type-heading-2-weight);">${roomInfo.name}</span>
+          <span style="color: #64748b; font-weight: var(--type-caption-weight); font-size: 11.5px;">(${roomInfo.building})</span>
         </div>
         ${roomBookings.map(b => {
           const slotInfo = formatLabSlotDisplay(b.slot);
@@ -27171,9 +27171,9 @@ function openDashboardDateEventsModal(dateStr, e) {
         <div class="dash-schedule-card-item" style="border-left: 4px solid ${roomInfo.hex};">
           <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
             <span class="dash-cal-event-pill ${roomInfo.pillClass}">${roomInfo.name}</span>
-            <span style="font-weight: 700; font-size: 12px; color: var(--accent-blue);">${timeRange}</span>
+            <span style="font-weight: var(--type-heading-2-weight); font-size: 12px; color: var(--accent-blue);">${timeRange}</span>
           </div>
-          <div style="font-weight: 700; font-size: 13.5px; color: var(--text-main); margin-top: 4px;">${b.purpose || 'ใช้งานห้องปฏิบัติการ'}</div>
+          <div style="font-weight: var(--type-heading-2-weight); font-size: 13.5px; color: var(--text-main); margin-top: 4px;">${b.purpose || 'ใช้งานห้องปฏิบัติการ'}</div>
           <div style="font-size: 12px; color: var(--text-muted); display: flex; align-items: center; gap: 4px;">
             <i data-lucide="user" style="width: 12px; height: 12px;"></i>
             <span>ผู้จอง: ${b.bookerName || '-'}</span>
@@ -27374,22 +27374,22 @@ function renderAssetsTable() {
     const isAudited = item.lastAuditYear === currentYear || (item.lastAuditDate && item.lastAuditDate.includes(currentYear));
     
     // Condition Badge
-    let conditionBadge = `<span class="badge" style="background: rgba(16, 185, 129, 0.1); color: #10b981; font-weight: 600;">ปกติ (100%)</span>`;
+    let conditionBadge = `<span class="badge" style="background: rgba(16, 185, 129, 0.1); color: #10b981; font-weight: var(--type-heading-4-weight);">ปกติ (100%)</span>`;
     if (item.assetCondition === "minor_issue") {
-      conditionBadge = `<span class="badge" style="background: rgba(245, 158, 11, 0.1); color: #f59e0b; font-weight: 600;">มีตำหนิเล็กน้อย</span>`;
+      conditionBadge = `<span class="badge" style="background: rgba(245, 158, 11, 0.1); color: #f59e0b; font-weight: var(--type-heading-4-weight);">มีตำหนิเล็กน้อย</span>`;
     } else if (item.assetCondition === "repair" || (item.repairQty && item.repairQty > 0)) {
-      conditionBadge = `<span class="badge" style="background: rgba(249, 115, 22, 0.1); color: #f97316; font-weight: 600;">อยู่ระหว่างส่งซ่อม</span>`;
+      conditionBadge = `<span class="badge" style="background: rgba(249, 115, 22, 0.1); color: #f97316; font-weight: var(--type-heading-4-weight);">อยู่ระหว่างส่งซ่อม</span>`;
     } else if (item.assetCondition === "damaged" || (item.damagedQty && item.damagedQty > 0)) {
-      conditionBadge = `<span class="badge" style="background: rgba(239, 68, 68, 0.1); color: #ef4444; font-weight: 600;">ชำรุด</span>`;
+      conditionBadge = `<span class="badge" style="background: rgba(239, 68, 68, 0.1); color: #ef4444; font-weight: var(--type-heading-4-weight);">ชำรุด</span>`;
     }
 
     // Audit Info
     const auditInfo = isAudited
-      ? `<div style="font-size: 12px; color: #10b981; font-weight: 600; display: flex; align-items: center; gap: 4px;">
+      ? `<div style="font-size: 12px; color: #10b981; font-weight: var(--type-heading-4-weight); display: flex; align-items: center; gap: 4px;">
            <i data-lucide="check-circle-2" style="width: 14px; height: 14px;"></i> ตรวจแล้ว (${item.lastAuditYear || currentYear})
          </div>
          <div style="font-size: 11px; color: var(--text-muted); margin-top: 2px;">โดย: ${item.auditedBy || 'เจ้าหน้าที่'} (${item.lastAuditDate || '-'})</div>`
-      : `<div style="font-size: 12px; color: #f59e0b; font-weight: 600; display: flex; align-items: center; gap: 4px;">
+      : `<div style="font-size: 12px; color: #f59e0b; font-weight: var(--type-heading-4-weight); display: flex; align-items: center; gap: 4px;">
            <i data-lucide="clock" style="width: 14px; height: 14px;"></i> รอตรวจนับปี ${currentYear}
          </div>`;
 
@@ -27402,7 +27402,7 @@ function renderAssetsTable() {
              <i data-lucide="edit-3" style="width: 12px; height: 12px; margin-right: 4px;"></i> ปรับปรุง
            </button>`
         : `<div style="display: inline-flex; gap: 6px;">
-             <button type="button" class="btn btn-sm" onclick="quickApproveAssetAudit('${item.code}')" style="background: #10b981; color: white; border: none; padding: 5px 10px; font-size: 12px; border-radius: var(--border-radius-sm); font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
+             <button type="button" class="btn btn-sm" onclick="quickApproveAssetAudit('${item.code}')" style="background: #10b981; color: white; border: none; padding: 5px 10px; font-size: 12px; border-radius: var(--border-radius-sm); font-weight: var(--type-heading-4-weight); cursor: pointer; display: inline-flex; align-items: center; gap: 4px;">
                <i data-lucide="check" style="width: 13px; height: 13px;"></i> เช็กผ่าน
              </button>
              <button type="button" class="btn btn-outline btn-sm" onclick="openAssetAuditModal('${item.code}')" style="padding: 5px 8px; font-size: 12px; border-radius: var(--border-radius-sm); border: 1px solid var(--border-color); cursor: pointer;">
@@ -27417,13 +27417,13 @@ function renderAssetsTable() {
 
     html += `
       <tr style="border-bottom: 1px solid var(--border-color);">
-        <td style="padding: 12px 16px; font-family: monospace; font-weight: 600; color: var(--primary-purple);">${item.code}</td>
+        <td style="padding: 12px 16px; font-family: monospace; font-weight: var(--type-heading-4-weight); color: var(--primary-purple);">${item.code}</td>
         <td style="padding: 12px 16px;">
-          <div style="font-weight: 600; color: var(--text-main);">${item.name}</div>
+          <div style="font-weight: var(--type-heading-4-weight); color: var(--text-main);">${item.name}</div>
           ${item.category ? `<div style="font-size: 11px; color: var(--text-muted);">${item.category}</div>` : ''}
         </td>
         <td style="padding: 12px 16px; font-size: 13px; color: var(--text-muted);">${locationText}</td>
-        <td style="padding: 12px 16px; text-align: center; font-weight: 600;">${item.qty} ${item.unit || 'เครื่อง'}</td>
+        <td style="padding: 12px 16px; text-align: center; font-weight: var(--type-heading-4-weight);">${item.qty} ${item.unit || 'เครื่อง'}</td>
         <td style="padding: 12px 16px; text-align: center;">${conditionBadge}</td>
         <td style="padding: 12px 16px;">${auditInfo}</td>
         <td style="padding: 12px 16px; text-align: center;">${actionBtn}</td>
@@ -27974,7 +27974,7 @@ window.openQRCodeModal = function(code) {
             <i data-lucide="tag" style="width: 17px; height: 17px;"></i>
           </span>
           <div>
-            <h3 style="margin: 0; font-size: 15.5px; font-weight: 700; color: #0f172a; line-height: 1.2;">พิมพ์ป้ายรหัสพัสดุ (Asset QR Label)</h3>
+            <h3 style="margin: 0; font-size: 15.5px; font-weight: var(--type-heading-2-weight); color: #0f172a; line-height: 1.2;">พิมพ์ป้ายรหัสพัสดุ (Asset QR Label)</h3>
             <div style="font-size: 11px; color: #64748b; margin-top: 2px;">รูปแบบมาตรฐานห้องปฏิบัติการเคมีและเครื่องมือวิทยาศาสตร์</div>
           </div>
         </div>
@@ -27989,20 +27989,20 @@ window.openQRCodeModal = function(code) {
       <div class="modal-body">
         <!-- Label Format Selector (QR Code vs Data Matrix) -->
         <div style="display: flex; gap: 8px; align-items: center; justify-content: space-between; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 8px; margin-bottom: 12px; flex-wrap: wrap;">
-          <span style="font-size: 12px; font-weight: 700; color: #334155; display: inline-flex; align-items: center; gap: 5px;">
+          <span style="font-size: 12px; font-weight: var(--type-heading-2-weight); color: #334155; display: inline-flex; align-items: center; gap: 5px;">
             <i data-lucide="layers" style="width: 14px; height: 14px; color: #8f8cf0;"></i> รูปแบบ 2D Barcode:
           </span>
           <div style="display: flex; gap: 4px; background: #f1f5f9; padding: 2px; border-radius: 8px;">
-            <button type="button" id="btnLabelFormatQr" onclick="changeAssetLabelFormat('${escapeHtml(item.code)}', 'qrcode')" style="padding: 4px 10px; font-size: 11.5px; border-radius: 6px; font-weight: 700; border: none; cursor: pointer; background: #ffffff; color: #716de3; box-shadow: 0 1px 2px rgba(0,0,0,0.06); transition: all 0.15s ease;">
+            <button type="button" id="btnLabelFormatQr" onclick="changeAssetLabelFormat('${escapeHtml(item.code)}', 'qrcode')" style="padding: 4px 10px; font-size: 11.5px; border-radius: 6px; font-weight: var(--type-heading-2-weight); border: none; cursor: pointer; background: #ffffff; color: #716de3; box-shadow: 0 1px 2px rgba(0,0,0,0.06); transition: all 0.15s ease;">
               📱 QR Code (มาตรฐาน)
             </button>
-            <button type="button" id="btnLabelFormatDm" onclick="changeAssetLabelFormat('${escapeHtml(item.code)}', 'datamatrix')" style="padding: 4px 10px; font-size: 11.5px; border-radius: 6px; font-weight: 700; border: none; cursor: pointer; background: transparent; color: #64748b; transition: all 0.15s ease;">
+            <button type="button" id="btnLabelFormatDm" onclick="changeAssetLabelFormat('${escapeHtml(item.code)}', 'datamatrix')" style="padding: 4px 10px; font-size: 11.5px; border-radius: 6px; font-weight: var(--type-heading-2-weight); border: none; cursor: pointer; background: transparent; color: #64748b; transition: all 0.15s ease;">
               🧪 Data Matrix (หลอดทดลอง/ขวดเล็ก)
             </button>
           </div>
         </div>
 
-        <div style="font-size: 12px; font-weight: 600; color: #475569; display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+        <div style="font-size: 12px; font-weight: var(--type-heading-4-weight); color: #475569; display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
           <span style="display: flex; align-items: center; gap: 5px;">
             <i data-lucide="eye" style="width: 14px; height: 14px; color: #8f8cf0;"></i>
             <span>ตัวอย่างป้ายพัสดุ (Print Preview)</span>
@@ -28016,10 +28016,10 @@ window.openQRCodeModal = function(code) {
       </div>
 
       <div class="modal-footer">
-        <button type="button" class="btn btn-secondary modal-footer-btn" onclick="document.getElementById('qrAssetModal').remove()" style="padding: 7px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 500;">
+        <button type="button" class="btn btn-secondary modal-footer-btn" onclick="document.getElementById('qrAssetModal').remove()" style="padding: 7px 14px; border-radius: 8px; font-size: 12.5px; font-weight: var(--type-caption-weight);">
           ปิด
         </button>
-        <button type="button" class="btn btn-primary modal-footer-btn modal-btn-primary" onclick="printAssetLabel()" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 18px; border-radius: 8px; font-size: 12.5px; font-weight: 600; background: #0f172a; color: #ffffff;">
+        <button type="button" class="btn btn-primary modal-footer-btn modal-btn-primary" onclick="printAssetLabel()" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 18px; border-radius: 8px; font-size: 12.5px; font-weight: var(--type-heading-4-weight); background: #0f172a; color: #ffffff;">
           <i data-lucide="printer" style="width: 14px; height: 14px;"></i>
           <span>สั่งพิมพ์ป้ายนี้ (Print Label)</span>
         </button>
@@ -28155,7 +28155,7 @@ window.printAssetLabel = function() {
             top: 4px !important;
             left: 5px !important;
             font-size: 11px !important;
-            font-weight: 800 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1 !important;
           }
@@ -28179,7 +28179,7 @@ window.printAssetLabel = function() {
           }
           .asset-label-cabinet {
             font-size: 16px !important;
-            font-weight: 900 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1.1 !important;
             margin: 0 0 3px 0 !important;
@@ -28190,7 +28190,7 @@ window.printAssetLabel = function() {
             padding: 2px 7px !important;
             border-radius: 999px !important;
             font-size: 9px !important;
-            font-weight: 800 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #ffffff !important;
             text-transform: uppercase !important;
             letter-spacing: 0.03em !important;
@@ -28208,14 +28208,14 @@ window.printAssetLabel = function() {
           }
           .asset-label-coord-label {
             font-size: 8px !important;
-            font-weight: 700 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #64748b !important;
             text-transform: uppercase !important;
             line-height: 1 !important;
           }
           .asset-label-coord-value {
             font-size: 15px !important;
-            font-weight: 900 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1.15 !important;
             margin-top: 2px !important;
@@ -28232,20 +28232,20 @@ window.printAssetLabel = function() {
           }
           .asset-label-item-name {
             font-size: 13px !important;
-            font-weight: 800 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1.2 !important;
             margin: 0 !important;
           }
           .asset-label-item-sub {
             font-size: 10px !important;
-            font-weight: 500 !important;
+            font-weight: var(--type-caption-weight) !important;
             color: #64748b !important;
             margin-top: 2px !important;
           }
           .asset-label-item-qty {
             font-size: 15px !important;
-            font-weight: 900 !important;
+            font-weight: var(--type-heading-2-weight) !important;
             color: #0f172a !important;
             line-height: 1.1 !important;
             margin: 0 !important;
@@ -28253,7 +28253,7 @@ window.printAssetLabel = function() {
           .asset-label-item-id {
             font-size: 9px !important;
             font-family: monospace !important;
-            font-weight: 600 !important;
+            font-weight: var(--type-heading-4-weight) !important;
             color: #64748b !important;
             margin-top: 2px !important;
           }
@@ -28304,29 +28304,29 @@ window.openStockAdjustmentModal = function(code) {
   modal.innerHTML = `
     <div class="modal-content" style="background: #ffffff; border-radius: 16px; width: 100%; max-width: 540px; padding: 24px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h3 style="margin: 0; font-size: 17px; font-weight: 700; color: #0f172a; display: flex; align-items: center; gap: 6px;"><i data-lucide="scale" style="width: 17px; height: 17px; color: #8f8cf0;"></i> ขอปรับปรุงยอดคงคลัง (Stock Adjustment)</h3>
+        <h3 style="margin: 0; font-size: 17px; font-weight: var(--type-heading-2-weight); color: #0f172a; display: flex; align-items: center; gap: 6px;"><i data-lucide="scale" style="width: 17px; height: 17px; color: #8f8cf0;"></i> ขอปรับปรุงยอดคงคลัง (Stock Adjustment)</h3>
         <button onclick="document.getElementById('stockAdjustmentModal').remove()" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #94a3b8;">&times;</button>
       </div>
 
       <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; margin-bottom: 16px; font-size: 13px;">
         <div><strong>พัสดุ:</strong> ${escapeHtml(item.name)} (${escapeHtml(item.code)})</div>
-        <div style="margin-top: 4px;"><strong>ยอดในระบบปัจจุบัน:</strong> <span style="font-weight: 700; color: #68c8e5;">${currentQty} ${escapeHtml(item.unit || 'ขวด')}</span></div>
+        <div style="margin-top: 4px;"><strong>ยอดในระบบปัจจุบัน:</strong> <span style="font-weight: var(--type-heading-2-weight); color: #68c8e5;">${currentQty} ${escapeHtml(item.unit || 'ขวด')}</span></div>
       </div>
 
       <form id="stockAdjustmentForm" onsubmit="window.handleStockAdjustmentSubmit(event, '${escapeHtml(item.code)}')">
         <div style="margin-bottom: 12px;">
-          <label style="display: block; font-size: 12px; font-weight: 600; color: #334155; margin-bottom: 4px;">ยอดนับจริงที่ต้องการปรับเป็น (${escapeHtml(item.unit || 'ขวด')}):</label>
+          <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #334155; margin-bottom: 4px;">ยอดนับจริงที่ต้องการปรับเป็น (${escapeHtml(item.unit || 'ขวด')}):</label>
           <input type="number" step="any" min="0" name="adjustedQuantity" required placeholder="ระบุจำนวนจริงที่นับได้" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 14px; box-sizing: border-box;">
         </div>
 
         <div style="margin-bottom: 16px;">
-          <label style="display: block; font-size: 12px; font-weight: 600; color: #334155; margin-bottom: 4px;">เหตุผลในการปรับยอด (Audit Reason):</label>
+          <label style="display: block; font-size: 12px; font-weight: var(--type-heading-4-weight); color: #334155; margin-bottom: 4px;">เหตุผลในการปรับยอด (Audit Reason):</label>
           <textarea name="reason" required rows="3" placeholder="ระบุสาเหตุ เช่น ขวดแตกเสียหาย, สารระเหยตกค้าง, ตรวจนับสต็อกประจำภาคเรียน" style="width: 100%; padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 13px; font-family: inherit; box-sizing: border-box;"></textarea>
         </div>
 
         <div style="display: flex; justify-content: flex-end; gap: 8px;">
           <button type="button" onclick="document.getElementById('stockAdjustmentModal').remove()" style="padding: 8px 16px; border-radius: 8px; border: 1px solid #cbd5e1; background: #ffffff; cursor: pointer; font-size: 13px;">ยกเลิก</button>
-          <button type="submit" class="btn btn-primary" style="padding: 8px 20px; background: #0f172a; color: #ffffff; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; font-size: 13px;">
+          <button type="submit" class="btn btn-primary" style="padding: 8px 20px; background: #0f172a; color: #ffffff; border: none; border-radius: 8px; font-weight: var(--type-heading-4-weight); cursor: pointer; font-size: 13px;">
             ส่งคำขอปรับยอด
           </button>
         </div>
@@ -28415,16 +28415,16 @@ window.openMasterDetailModal = function(code) {
       <div style="padding: 20px 24px; border-bottom: 1px solid #edf2f7; display: flex; justify-content: space-between; align-items: flex-start; background: #ffffff;">
         <div style="display: flex; flex-direction: column; gap: 8px;">
           <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-            <span style="background: #716de3; color: #ffffff; padding: 3px 9px; border-radius: 6px; font-weight: 700; font-size: 11px; display: inline-flex; align-items: center; gap: 5px; letter-spacing: 0.5px;">
+            <span style="background: #716de3; color: #ffffff; padding: 3px 9px; border-radius: 6px; font-weight: var(--type-heading-2-weight); font-size: 11px; display: inline-flex; align-items: center; gap: 5px; letter-spacing: 0.5px;">
               <i data-lucide="shield-check" style="width: 12px; height: 12px;"></i> MASTER RECORD (L3-L4)
             </span>
-            <span style="font-family: monospace; background: #e5e4ff; color: #716de3; padding: 3px 8px; border-radius: 6px; font-weight: 700; font-size: 13px;">${escapeHtml(item.code)}</span>
-            <span class="category-badge" style="font-size: 12px; color: #475569; background: #f1f5f9; padding: 3px 9px; border-radius: 999px; font-weight: 600;">${escapeHtml(item.category || '-')}</span>
+            <span style="font-family: monospace; background: #e5e4ff; color: #716de3; padding: 3px 8px; border-radius: 6px; font-weight: var(--type-heading-2-weight); font-size: 13px;">${escapeHtml(item.code)}</span>
+            <span class="category-badge" style="font-size: 12px; color: #475569; background: #f1f5f9; padding: 3px 9px; border-radius: 999px; font-weight: var(--type-heading-4-weight);">${escapeHtml(item.category || '-')}</span>
           </div>
           <div>
-            <h2 style="margin: 0; font-size: 19px; color: #0f172a; font-weight: 700; line-height: 1.35;">
+            <h2 style="margin: 0; font-size: 19px; color: #0f172a; font-weight: var(--type-heading-2-weight); line-height: 1.35;">
               ${escapeHtml(item.name)}
-              ${item.formula ? `<span style="font-family: monospace; font-size: 14px; color: #8f8cf0; font-weight: 600; margin-left: 6px;">(${escapeHtml(item.formula)})</span>` : ''}
+              ${item.formula ? `<span style="font-family: monospace; font-size: 14px; color: #8f8cf0; font-weight: var(--type-heading-4-weight); margin-left: 6px;">(${escapeHtml(item.formula)})</span>` : ''}
             </h2>
             <div style="font-size: 12px; color: #64748b; margin-top: 2px;">
               ศูนย์ควบคุมข้อมูลสต็อกขั้นสูง การจัดซื้อ ล็อตสินค้า และพิกัดความปลอดภัยห้องปฏิบัติการ
@@ -28444,30 +28444,30 @@ window.openMasterDetailModal = function(code) {
         <!-- 4 KPI Summary Cards -->
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px;">
           <div class="master-kpi-card highlight">
-            <div style="font-size: 11.5px; color: #438fa9; font-weight: 600;">คงเหลือปัจจุบัน (Stock)</div>
-            <div style="font-size: 20px; font-weight: 800; color: #68c8e5; margin-top: 4px;">
-              ${q} <span style="font-size: 13px; font-weight: 600; color: #438fa9;">${escapeHtml(item.unit || 'หน่วย')}</span>
+            <div style="font-size: 11.5px; color: #438fa9; font-weight: var(--type-heading-4-weight);">คงเหลือปัจจุบัน (Stock)</div>
+            <div style="font-size: 20px; font-weight: var(--type-heading-2-weight); color: #68c8e5; margin-top: 4px;">
+              ${q} <span style="font-size: 13px; font-weight: var(--type-heading-4-weight); color: #438fa9;">${escapeHtml(item.unit || 'หน่วย')}</span>
             </div>
             <div style="font-size: 10.5px; color: #68c8e5; margin-top: 2px;">อัปเดตเรียลไทม์ในระบบ</div>
           </div>
           <div class="master-kpi-card">
-            <div style="font-size: 11.5px; color: #64748b; font-weight: 600;">เกณฑ์เตือนขั้นต่ำ (Min)</div>
-            <div style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 4px;">
-              ${minStock} <span style="font-size: 12px; font-weight: 500; color: #64748b;">${escapeHtml(item.unit || 'หน่วย')}</span>
+            <div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-heading-4-weight);">เกณฑ์เตือนขั้นต่ำ (Min)</div>
+            <div style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #0f172a; margin-top: 4px;">
+              ${minStock} <span style="font-size: 12px; font-weight: var(--type-caption-weight); color: #64748b;">${escapeHtml(item.unit || 'หน่วย')}</span>
             </div>
             <div style="font-size: 10.5px; color: #94a3b8; margin-top: 2px;">จุดแจ้งเตือนห้องแล็บ</div>
           </div>
           <div class="master-kpi-card">
-            <div style="font-size: 11.5px; color: #64748b; font-weight: 600;">จุดสั่งซื้อใหม่ (Reorder)</div>
-            <div style="font-size: 18px; font-weight: 700; color: #716de3; margin-top: 4px;">
-              ${reorderPt} <span style="font-size: 12px; font-weight: 500; color: #64748b;">${escapeHtml(item.unit || 'หน่วย')}</span>
+            <div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-heading-4-weight);">จุดสั่งซื้อใหม่ (Reorder)</div>
+            <div style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #716de3; margin-top: 4px;">
+              ${reorderPt} <span style="font-size: 12px; font-weight: var(--type-caption-weight); color: #64748b;">${escapeHtml(item.unit || 'หน่วย')}</span>
             </div>
             <div style="font-size: 10.5px; color: #94a3b8; margin-top: 2px;">เกณฑ์เปิดใบขอซื้อ (PR)</div>
           </div>
           <div class="master-kpi-card">
-            <div style="font-size: 11.5px; color: #64748b; font-weight: 600;">สต็อกสำรอง (Safety)</div>
-            <div style="font-size: 18px; font-weight: 700; color: #0f172a; margin-top: 4px;">
-              ${safetyStock} <span style="font-size: 12px; font-weight: 500; color: #64748b;">${escapeHtml(item.unit || 'หน่วย')}</span>
+            <div style="font-size: 11.5px; color: #64748b; font-weight: var(--type-heading-4-weight);">สต็อกสำรอง (Safety)</div>
+            <div style="font-size: 18px; font-weight: var(--type-heading-2-weight); color: #0f172a; margin-top: 4px;">
+              ${safetyStock} <span style="font-size: 12px; font-weight: var(--type-caption-weight); color: #64748b;">${escapeHtml(item.unit || 'หน่วย')}</span>
             </div>
             <div style="font-size: 10.5px; color: #94a3b8; margin-top: 2px;">สำรองภาวะฉุกเฉิน</div>
           </div>
@@ -28477,7 +28477,7 @@ window.openMasterDetailModal = function(code) {
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px;">
           <!-- Left Column: Procurement & Batch Traceability -->
           <div class="master-info-card">
-            <h4 style="margin: 0; font-size: 13.5px; color: #716de3; display: flex; align-items: center; gap: 7px; font-weight: 700; border-bottom: 1.5px solid #eef2f6; padding-bottom: 10px;">
+            <h4 style="margin: 0; font-size: 13.5px; color: #716de3; display: flex; align-items: center; gap: 7px; font-weight: var(--type-heading-2-weight); border-bottom: 1.5px solid #eef2f6; padding-bottom: 10px;">
               <i data-lucide="package-check" style="width: 16px; height: 16px; color: #8f8cf0;"></i>
               <span>การจัดซื้อและล็อตสินค้า (Procurement & Lot)</span>
             </h4>
@@ -28505,7 +28505,7 @@ window.openMasterDetailModal = function(code) {
 
           <!-- Right Column: Location & Safety Matrix -->
           <div class="master-info-card">
-            <h4 style="margin: 0; font-size: 13.5px; color: #716de3; display: flex; align-items: center; gap: 7px; font-weight: 700; border-bottom: 1.5px solid #eef2f6; padding-bottom: 10px;">
+            <h4 style="margin: 0; font-size: 13.5px; color: #716de3; display: flex; align-items: center; gap: 7px; font-weight: var(--type-heading-2-weight); border-bottom: 1.5px solid #eef2f6; padding-bottom: 10px;">
               <i data-lucide="shield-alert" style="width: 16px; height: 16px; color: #ef4444;"></i>
               <span>ตำแหน่งและความปลอดภัย (Location & Safety)</span>
             </h4>
@@ -28528,7 +28528,7 @@ window.openMasterDetailModal = function(code) {
             <div class="master-info-row">
               <span class="master-info-label">กลุ่มสารเคมี SHECU:</span>
               <span class="master-info-value">
-                <span style="background: #e5e4ff; color: #716de3; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: 700;">
+                <span style="background: #e5e4ff; color: #716de3; padding: 2px 7px; border-radius: 4px; font-size: 11.5px; font-weight: var(--type-heading-2-weight);">
                   ${escapeHtml(item.storageGroup || 'Class G - General')}
                 </span>
               </span>
@@ -28540,7 +28540,7 @@ window.openMasterDetailModal = function(code) {
               </span>
             </div>
             <div style="margin-top: 6px; padding-top: 8px; border-top: 1px dashed #e2e8f0;">
-              <a href="${escapeHtml(sdsSearchUrl)}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; background: #68c8e5; color: #ffffff; text-decoration: none; border-radius: 8px; font-size: 12px; font-weight: 600; box-shadow: 0 2px 4px rgba(2, 132, 199, 0.25);">
+              <a href="${escapeHtml(sdsSearchUrl)}" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; background: #68c8e5; color: #ffffff; text-decoration: none; border-radius: 8px; font-size: 12px; font-weight: var(--type-heading-4-weight); box-shadow: 0 2px 4px rgba(2, 132, 199, 0.25);">
                 <i data-lucide="file-text" style="width: 14px; height: 14px;"></i> ดูเอกสารความปลอดภัย (SDS Sheet)
               </a>
             </div>
@@ -28604,7 +28604,7 @@ window.openStockMovementsModal = async function(code) {
     <div class="modal-content" style="background: #ffffff; border-radius: 16px; width: 100%; max-width: 680px; max-height: 90vh; overflow-y: auto; padding: 24px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
         <div>
-          <h3 style="margin: 0; font-size: 17px; font-weight: 700; color: #0f172a; display: flex; align-items: center; gap: 6px;"><i data-lucide="history" style="width: 17px; height: 17px; color: #8f8cf0;"></i> ประวัติการเคลื่อนไหวสต็อก (Stock Movement History)</h3>
+          <h3 style="margin: 0; font-size: 17px; font-weight: var(--type-heading-2-weight); color: #0f172a; display: flex; align-items: center; gap: 6px;"><i data-lucide="history" style="width: 17px; height: 17px; color: #8f8cf0;"></i> ประวัติการเคลื่อนไหวสต็อก (Stock Movement History)</h3>
           <div style="font-size: 13px; color: #64748b; margin-top: 2px;">${escapeHtml(item.name)} (${escapeHtml(item.code)})</div>
         </div>
         <button onclick="document.getElementById('stockMovementsModal').remove()" style="background: none; border: none; font-size: 20px; cursor: pointer; color: #94a3b8;">&times;</button>
@@ -28612,10 +28612,10 @@ window.openStockMovementsModal = async function(code) {
 
       <!-- Quick Action Form -->
       <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; margin-bottom: 20px;">
-        <h4 style="margin: 0 0 12px 0; font-size: 13px; font-weight: 700; color: #334155;">บันทึกการเคลื่อนไหวสต็อกใหม่</h4>
+        <h4 style="margin: 0 0 12px 0; font-size: 13px; font-weight: var(--type-heading-2-weight); color: #334155;">บันทึกการเคลื่อนไหวสต็อกใหม่</h4>
         <form id="recordMovementForm" onsubmit="window.handleRecordMovementSubmit(event, '${escapeHtml(item.code)}')" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px;">
           <div>
-            <label style="font-size: 11px; font-weight: 600; color: #64748b; display: block; margin-bottom: 4px;">ประเภทการเคลื่อนไหว</label>
+            <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #64748b; display: block; margin-bottom: 4px;">ประเภทการเคลื่อนไหว</label>
             <select name="type" required style="width: 100%; padding: 6px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 13px; box-sizing: border-box;">
               <option value="OUT">เบิกใช้ในแล็บ (OUT)</option>
               <option value="IN">รับเข้าสต็อก (IN)</option>
@@ -28623,15 +28623,15 @@ window.openStockMovementsModal = async function(code) {
             </select>
           </div>
           <div>
-            <label style="font-size: 11px; font-weight: 600; color: #64748b; display: block; margin-bottom: 4px;">จำนวน (${escapeHtml(item.unit || 'ขวด')})</label>
+            <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #64748b; display: block; margin-bottom: 4px;">จำนวน (${escapeHtml(item.unit || 'ขวด')})</label>
             <input type="number" step="any" min="0.01" name="quantity" required placeholder="เช่น 1 หรือ 0.5" style="width: 100%; padding: 6px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 13px; box-sizing: border-box;">
           </div>
           <div>
-            <label style="font-size: 11px; font-weight: 600; color: #64748b; display: block; margin-bottom: 4px;">เหตุผล / วัตถุประสงค์</label>
+            <label style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: #64748b; display: block; margin-bottom: 4px;">เหตุผล / วัตถุประสงค์</label>
             <input type="text" name="reason" required placeholder="เช่น การทดลอง ม.5/1" style="width: 100%; padding: 6px 10px; border-radius: 6px; border: 1px solid #cbd5e1; font-size: 13px; box-sizing: border-box;">
           </div>
           <div style="grid-column: span 3; text-align: right; margin-top: 4px;">
-            <button type="submit" class="btn btn-primary" style="padding: 6px 16px; background: #68c8e5; color: white; border: none; border-radius: 6px; font-weight: 600; font-size: 13px; cursor: pointer;">
+            <button type="submit" class="btn btn-primary" style="padding: 6px 16px; background: #68c8e5; color: white; border: none; border-radius: 6px; font-weight: var(--type-heading-4-weight); font-size: 13px; cursor: pointer;">
               บันทึกการเคลื่อนไหว
             </button>
           </div>
@@ -28679,9 +28679,9 @@ window.openStockMovementsModal = async function(code) {
             <tr style="border-bottom: 1px solid #f1f5f9;">
               <td style="padding: 8px; color: #64748b; font-size: 12px;">${formatThaiDate(m.created_at || m.createdAt)}</td>
               <td style="padding: 8px;">
-                <span style="font-weight: 600; padding: 2px 6px; border-radius: 4px; font-size: 11px; background: ${m.type === 'IN' ? '#dcfce7; color: #15803d;' : (m.type === 'OUT' ? '#fee2e2; color: #b91c1c;' : '#e5e4ff; color: #716de3;')}">${escapeHtml(m.type)}</span>
+                <span style="font-weight: var(--type-heading-4-weight); padding: 2px 6px; border-radius: 4px; font-size: 11px; background: ${m.type === 'IN' ? '#dcfce7; color: #15803d;' : (m.type === 'OUT' ? '#fee2e2; color: #b91c1c;' : '#e5e4ff; color: #716de3;')}">${escapeHtml(m.type)}</span>
               </td>
-              <td style="padding: 8px; font-weight: 600;">${m.quantity} ${escapeHtml(item.unit || '')}</td>
+              <td style="padding: 8px; font-weight: var(--type-heading-4-weight);">${m.quantity} ${escapeHtml(item.unit || '')}</td>
               <td style="padding: 8px; color: #64748b; font-size: 12px;">${m.previous_quantity || m.previousQuantity || 0} -> ${m.new_quantity || m.newQuantity || 0}</td>
               <td style="padding: 8px; font-size: 12px;">${escapeHtml(m.created_by || m.createdBy || '-')}</td>
               <td style="padding: 8px; font-size: 12px;">${escapeHtml(m.reason || '-')}</td>

@@ -20,7 +20,7 @@
           <!-- Status Toggle -->
           <div style="display: flex; align-items: center; justify-content: space-between; background: #f8fafc; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border-color);">
             <div>
-              <div style="font-weight: 600; font-size: 13px; color: var(--text-main);">แสดงแถบประกาศหน้าแรก</div>
+              <div style="font-weight: var(--type-heading-4-weight); font-size: 13px; color: var(--text-main);">แสดงแถบประกาศหน้าแรก</div>
               <div style="font-size: 11.5px; color: var(--text-muted);">เปิดหรือปิดการแสดงแถบประกาศสำหรับผู้ใช้ทุกคน</div>
             </div>
             <label class="toggle-switch-wrapper" for="modalAnnouncementEnabled">
@@ -28,13 +28,13 @@
                 <input type="checkbox" id="modalAnnouncementEnabled" checked onchange="updateAnnouncementToggleLabel(this.checked, 'modalAnnouncementStatusText'); triggerAnnouncementLivePreview('modal');">
                 <span class="toggle-slider"></span>
               </div>
-              <span id="modalAnnouncementStatusText" style="font-size: 12.5px; font-weight: 600; color: #1e293b; min-width: 55px;">เปิดใช้งาน</span>
+              <span id="modalAnnouncementStatusText" style="font-size: 12.5px; font-weight: var(--type-heading-4-weight); color: #1e293b; min-width: 55px;">เปิดใช้งาน</span>
             </label>
           </div>
 
           <!-- Announcement Text -->
           <div class="form-group" style="margin: 0;">
-            <label for="modalAnnouncementText" class="form-label" style="font-weight: 600; font-size: 12.5px; margin-bottom: 4px; display: block;">
+            <label for="modalAnnouncementText" class="form-label" style="font-weight: var(--type-heading-4-weight); font-size: 12.5px; margin-bottom: 4px; display: block;">
               ข้อความประกาศ (คั่นแต่ละข้อความด้วยเครื่องหมาย <code>|</code> หรือขึ้นบรรทัดใหม่):
             </label>
             <textarea id="modalAnnouncementText" class="form-control" rows="3" style="width: 100%; font-size: 12.5px; line-height: 1.5; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border-color); outline: none;" placeholder="สวมใส่อุปกรณ์ PPE ทุกครั้งที่เข้าแล็บ | การทดลองที่มีไอระเหยต้องทำในตู้ดูดควัน Fume Hood" oninput="triggerAnnouncementLivePreview('modal')"></textarea>
@@ -50,7 +50,7 @@
 
           <!-- Customizer options in Modal -->
           <div style="background: #ffffff; border: 1px solid var(--border-color); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 12px;">
-            <div style="font-size: 12.5px; font-weight: 700; color: var(--text-main); display: flex; align-items: center; gap: 6px;">
+            <div style="font-size: 12.5px; font-weight: var(--type-heading-2-weight); color: var(--text-main); display: flex; align-items: center; gap: 6px;">
               <i data-lucide="sliders" style="width: 14px; height: 14px; color: #68c8e5;"></i>
               <span>ปรับแต่งความเร็ว ระยะห่าง และธีมสี</span>
             </div>
@@ -58,11 +58,11 @@
             <!-- Badge Text & Theme -->
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
               <div>
-                <label for="modalAnnouncementBadgeText" class="form-label" style="font-size: 11.5px; font-weight: 600; margin-bottom: 4px; display: block;">ข้อความหัวข้อป้าย</label>
+                <label for="modalAnnouncementBadgeText" class="form-label" style="font-size: 11.5px; font-weight: var(--type-heading-4-weight); margin-bottom: 4px; display: block;">ข้อความหัวข้อป้าย</label>
                 <input type="text" id="modalAnnouncementBadgeText" class="form-control" value="ประกาศ & ความปลอดภัย" style="font-size: 12px; padding: 6px 8px;" oninput="triggerAnnouncementLivePreview('modal')">
               </div>
               <div>
-                <label class="form-label" style="font-size: 11.5px; font-weight: 600; margin-bottom: 4px; display: block;">ธีมสีป้าย</label>
+                <label class="form-label" style="font-size: 11.5px; font-weight: var(--type-heading-4-weight); margin-bottom: 4px; display: block;">ธีมสีป้าย</label>
                 <div class="ticker-theme-chips" id="modalTickerThemeChips">
                   <button type="button" class="ticker-theme-chip active" data-theme="orange" onclick="selectAnnouncementTheme('orange', 'modal')" style="padding: 4px 8px; font-size: 11.5px;">
                     <span class="ticker-theme-dot" style="background: #ea580c; width: 8px; height: 8px;"></span>
@@ -84,7 +84,7 @@
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
               <div>
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-                  <label for="modalAnnouncementSpeed" class="form-label" style="font-size: 11.5px; font-weight: 600; margin: 0;">ความเร็วเลื่อน</label>
+                  <label for="modalAnnouncementSpeed" class="form-label" style="font-size: 11.5px; font-weight: var(--type-heading-4-weight); margin: 0;">ความเร็วเลื่อน</label>
                   <span class="ticker-slider-val" id="modalAnnouncementSpeedVal" style="font-size: 11.5px; padding: 2px 6px;">55 วินาที</span>
                 </div>
                 <div class="ticker-slider-control">
@@ -95,7 +95,7 @@
               </div>
               <div>
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-                  <label for="modalAnnouncementGap" class="form-label" style="font-size: 11.5px; font-weight: 600; margin: 0;">ระยะเว้นวรรค</label>
+                  <label for="modalAnnouncementGap" class="form-label" style="font-size: 11.5px; font-weight: var(--type-heading-4-weight); margin: 0;">ระยะเว้นวรรค</label>
                   <span class="ticker-slider-val" id="modalAnnouncementGapVal" style="font-size: 11.5px; padding: 2px 6px;">36 px</span>
                 </div>
                 <div class="ticker-slider-control">
@@ -108,7 +108,7 @@
 
             <!-- Pause on Hover Toggle -->
             <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 6px; border-top: 1px solid #f1f5f9;">
-              <span style="font-size: 12px; font-weight: 600; color: var(--text-main);">หยุดเลื่อนเมื่อนำเมาส์ชี้ (Pause on Hover)</span>
+              <span style="font-size: 12px; font-weight: var(--type-heading-4-weight); color: var(--text-main);">หยุดเลื่อนเมื่อนำเมาส์ชี้ (Pause on Hover)</span>
               <label class="toggle-switch-wrapper" for="modalAnnouncementPauseHover">
                 <div class="toggle-switch">
                   <input type="checkbox" id="modalAnnouncementPauseHover" checked onchange="triggerAnnouncementLivePreview('modal')">
@@ -120,7 +120,7 @@
 
           <!-- Modal Live Preview -->
           <div class="ticker-preview-container" style="padding: 10px 12px;">
-            <div style="font-size: 11px; font-weight: 600; color: var(--text-muted); margin-bottom: 6px; display: flex; align-items: center; gap: 4px;">
+            <div style="font-size: 11px; font-weight: var(--type-heading-4-weight); color: var(--text-muted); margin-bottom: 6px; display: flex; align-items: center; gap: 4px;">
               <i data-lucide="eye" style="width: 12px; height: 12px;"></i>
               <span>ตัวอย่างสด (Live Preview):</span>
             </div>
@@ -138,8 +138,8 @@
           </div>
         </div>
         <div class="modal-footer" style="padding: 12px 20px; border-top: 1px solid var(--border-color); display: flex; justify-content: flex-end; gap: 10px; background: #f8fafc; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px;">
-          <button type="button" class="btn btn-secondary" style="padding: 7px 14px; border: 1px solid var(--border-color); background: white; border-radius: 8px; cursor: pointer; font-weight: 500; font-size: 13px;" onclick="closeAnnouncementModal()">ยกเลิก</button>
-          <button type="submit" class="btn btn-primary" onclick="saveModalAnnouncement(event)" style="padding: 7px 18px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; display: inline-flex; align-items: center; gap: 6px;">
+          <button type="button" class="btn btn-secondary" style="padding: 7px 14px; border: 1px solid var(--border-color); background: white; border-radius: 8px; cursor: pointer; font-weight: var(--type-caption-weight); font-size: 13px;" onclick="closeAnnouncementModal()">ยกเลิก</button>
+          <button type="submit" class="btn btn-primary" onclick="saveModalAnnouncement(event)" style="padding: 7px 18px; border-radius: 8px; cursor: pointer; font-weight: var(--type-heading-4-weight); font-size: 13px; display: inline-flex; align-items: center; gap: 6px;">
             <i data-lucide="save" style="width: 14px; height: 14px;"></i>
             <span>บันทึกประกาศ</span>
           </button>

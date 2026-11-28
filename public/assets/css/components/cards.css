@@ -87,7 +87,7 @@ table tbody tr > td[colspan]:only-child {
 
 .empty-state-title {
   font-size: 15px !important;
-  font-weight: 700 !important;
+  font-weight: var(--type-heading-2-weight) !important;
   color: #1e293b !important;
   margin: 0 !important;
   line-height: 1.35 !important;
@@ -106,7 +106,7 @@ table tbody tr > td[colspan]:only-child {
 
 .empty-state-reset-btn {
   font-size: 12.5px !important;
-  font-weight: 600 !important;
+  font-weight: var(--type-heading-4-weight) !important;
   padding: 7px 16px !important;
   border-radius: 8px !important;
   display: inline-flex !important;
