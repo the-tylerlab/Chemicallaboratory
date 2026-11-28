@@ -105,19 +105,19 @@
   color: #9996f2;
 }
 .admin-horizontal-menu .admin-menu-item[data-tab="admin-users"]:hover:not(.active) {
-  color: #716de3;
+  color: var(--color-ring);
 }
 .admin-horizontal-menu .admin-menu-item[data-tab="admin-users"]:hover:not(.active) .tab-icon-wrap {
-  background: #f1f0ff;
-  color: #8f8cf0;
+  background: var(--accent-blue-light);
+  color: var(--color-primary);
 }
 .admin-horizontal-menu .admin-menu-item[data-tab="admin-users"].active {
-  color: #716de3 !important;
+  color: var(--color-ring) !important;
   border-color: #d8d6fb !important;
 }
 .admin-horizontal-menu .admin-menu-item[data-tab="admin-users"].active .tab-icon-wrap {
-  background: #f1f0ff !important;
-  color: #8f8cf0 !important;
+  background: var(--accent-blue-light) !important;
+  color: var(--color-primary) !important;
 }
 
 /* Tab 2: Lab Rooms (Sky Blue / Ocean) */
@@ -380,7 +380,7 @@
   background: #ffffff;
 }
 .admin-kpi-card.kpi-card-users::before {
-  background: #8f8cf0;
+  background: var(--color-primary);
 }
 
 .admin-kpi-card.kpi-card-staff {
@@ -427,7 +427,7 @@
 }
 
 .kpi-card-users .admin-kpi-icon-badge {
-  background: #8f8cf0;
+  background: var(--color-primary);
   color: #ffffff;
   box-shadow: 0 3px 8px rgba(143, 140, 240, 0.28);
 }
@@ -542,8 +542,8 @@
 }
 
 .pill-purple {
-  background: #f1f0ff;
-  color: #8f8cf0;
+  background: var(--accent-blue-light);
+  color: var(--color-primary);
 }
 .pill-emerald {
   background: #dcfce7;
@@ -663,12 +663,12 @@ input[type="text"].admin-search-input::placeholder {
 input.admin-search-input:focus,
 input[type="text"].admin-search-input:focus {
   background: #ffffff;
-  border-color: #8f8cf0;
+  border-color: var(--color-primary);
   box-shadow: 0 0 0 3px rgba(143, 140, 240, 0.12);
 }
 
 .admin-search-wrap:focus-within .admin-search-icon {
-  color: #8f8cf0 !important;
+  color: var(--color-primary) !important;
 }
 
 /* Filter Group & Select Wrapper */
@@ -735,7 +735,7 @@ select.admin-filter-select:hover {
 }
 
 select.admin-filter-select:focus {
-  border-color: #8f8cf0;
+  border-color: var(--color-primary);
   box-shadow: 0 0 0 3px rgba(143, 140, 240, 0.12);
 }
 
@@ -823,14 +823,14 @@ select.admin-filter-select:focus {
 
 /* Primary Add User CTA */
 .btn-admin-action.btn-add-user {
-  background: #8f8cf0;
+  background: var(--color-primary);
   color: #ffffff;
-  border: 1px solid #716de3;
+  border: 1px solid var(--color-ring);
   box-shadow: 0 2px 8px rgba(143, 140, 240, 0.3);
   padding: 0 18px;
 }
 .btn-admin-action.btn-add-user:hover {
-  background: #716de3;
+  background: var(--color-ring);
   transform: translateY(-1px);
   box-shadow: 0 4px 14px rgba(143, 140, 240, 0.4);
 }
@@ -959,9 +959,9 @@ select.admin-filter-select:focus {
 }
 
 .page-number-btn.active {
-  background: #8f8cf0 !important;
+  background: var(--color-primary) !important;
   color: #ffffff !important;
-  border-color: #8f8cf0 !important;
+  border-color: var(--color-primary) !important;
   box-shadow: 0 2px 6px rgba(143, 140, 240, 0.25);
 }
 
@@ -1005,8 +1005,8 @@ select.admin-filter-select:focus {
 }
 
 .btn-admin-reset-pw {
-  background: #f1f0ff !important;
-  color: #716de3 !important;
+  background: var(--accent-blue-light) !important;
+  color: var(--color-ring) !important;
   border: 1px solid #d8d6fb !important;
   padding: 4px 10px !important;
   border-radius: 8px !important;
@@ -1019,9 +1019,9 @@ select.admin-filter-select:focus {
   box-shadow: 0 1px 2px rgba(109, 40, 217, 0.05);
 }
 .btn-admin-reset-pw:hover {
-  background: #716de3 !important;
+  background: var(--color-ring) !important;
   color: #ffffff !important;
-  border-color: #716de3 !important;
+  border-color: var(--color-ring) !important;
   box-shadow: 0 2px 6px rgba(109, 40, 217, 0.25) !important;
   transform: translateY(-1px);
 }
@@ -1116,7 +1116,7 @@ select.admin-filter-select:focus {
   font-size: 13.5px;
   font-weight: 600;
   border-radius: 10px;
-  background: var(--primary-purple, #716de3) !important;
+  background: var(--primary-purple, var(--color-ring)) !important;
   color: #ffffff !important;
   border: none !important;
   cursor: pointer;
@@ -1391,14 +1391,14 @@ select.admin-filter-select:focus {
 
   .admin-horizontal-menu .admin-menu-item.active {
     background: #ffffff !important;
-    color: var(--primary-purple, #8f8cf0) !important;
+    color: var(--primary-purple, var(--color-primary)) !important;
     font-weight: 700 !important;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
   }
 
   .admin-horizontal-menu .admin-menu-item.active i,
   .admin-horizontal-menu .admin-menu-item.active svg {
-    color: var(--primary-purple, #8f8cf0) !important;
+    color: var(--primary-purple, var(--color-primary)) !important;
   }
 
   /* FlowAI KPI Cards Responsive Layout on iPad (2x2 grid on iPad portrait < 920px) */
@@ -1705,13 +1705,13 @@ select.admin-filter-select:focus {
   }
   .admin-horizontal-menu .admin-menu-item.active {
     background: #ffffff !important;
-    color: var(--primary-purple, #8f8cf0) !important;
+    color: var(--primary-purple, var(--color-primary)) !important;
     font-weight: 700 !important;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
   }
   .admin-horizontal-menu .admin-menu-item.active i,
   .admin-horizontal-menu .admin-menu-item.active svg {
-    color: var(--primary-purple, #8f8cf0) !important;
+    color: var(--primary-purple, var(--color-primary)) !important;
   }
   .admin-horizontal-menu .admin-menu-item.danger.active {
     color: #ef4444 !important;

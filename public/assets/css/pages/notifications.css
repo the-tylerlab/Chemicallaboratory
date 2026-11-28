@@ -105,8 +105,8 @@
 }
 
 .notif-pill-item.active {
-  background: #f1f0ff;
-  color: #8f8cf0;
+  background: var(--accent-blue-light);
+  color: var(--color-primary);
   border-color: #e5e4ff;
   box-shadow: 0 1px 2px rgba(143, 140, 240, 0.08);
 }
@@ -134,8 +134,8 @@
 }
 
 .notif-pill-badge.purple {
-  background: #f1f0ff;
-  color: #8f8cf0;
+  background: var(--accent-blue-light);
+  color: var(--color-primary);
 }
 
 /* Redesigned Notification Header Action Buttons */
@@ -394,7 +394,7 @@
 .notif-header-icon.red { background: #fee2e2; color: #dc2626; }
 .notif-header-icon.yellow { background: #fef3c7; color: #d97706; }
 .notif-header-icon.orange { background: #ffedd5; color: #ea580c; }
-.notif-header-icon.purple { background: #f1f0ff; color: #8f8cf0; }
+.notif-header-icon.purple { background: var(--accent-blue-light); color: var(--color-primary); }
 .notif-header-icon.green { background: #dcfce7; color: #16a34a; }
 
 .notif-header-icon svg,
@@ -623,7 +623,7 @@
   border-radius: 12px;
   border: 1.5px solid #e2e8f0;
   background-color: #ffffff;
-  color: #716de3;
+  color: var(--color-ring);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -635,9 +635,9 @@
 }
 
 .notification-header .action-icon-btn.edit:hover {
-  background-color: #f1f0ff;
-  border-color: #8f8cf0;
-  color: #716de3;
+  background-color: var(--accent-blue-light);
+  border-color: var(--color-primary);
+  color: var(--color-ring);
 }
 
 .notification-header .action-icon-btn.edit:active {

@@ -419,7 +419,7 @@ body.dark-mode .site-global-search kbd {
 }
 
 .btn-sidebar-collapse.pinned {
-  color: var(--primary-purple, #8f8cf0);
+  color: var(--primary-purple, var(--color-primary));
   background: rgba(143, 140, 240, 0.08);
   border-color: rgba(143, 140, 240, 0.15);
 }
@@ -427,7 +427,7 @@ body.dark-mode .site-global-search kbd {
 .btn-sidebar-collapse.pinned i,
 .btn-sidebar-collapse.pinned svg {
   transform: rotate(45deg);
-  color: var(--primary-purple, #8f8cf0);
+  color: var(--primary-purple, var(--color-primary));
 }
 
 .btn-sidebar-collapse svg,
@@ -519,7 +519,7 @@ button.menu-item-link:active {
 
 .menu-item-link.active {
   background-color: var(--primary-purple-light, rgba(143, 140, 240, 0.08));
-  color: var(--primary-purple, #8f8cf0);
+  color: var(--primary-purple, var(--color-primary));
   font-weight: 600;
 }
 
@@ -545,7 +545,7 @@ button.menu-item-link:active {
 
 .menu-item-link.active svg,
 .menu-item-link.active i {
-  color: var(--primary-purple, #8f8cf0);
+  color: var(--primary-purple, var(--color-primary));
 }
 
 /* Text Labels (Fade cleanly without horizontal drift) */
@@ -681,7 +681,7 @@ button.menu-item-link:active {
   justify-content: center;
   flex-shrink: 0 !important;
   margin: 0 !important;
-  background: var(--primary-purple, #8f8cf0);
+  background: var(--primary-purple, var(--color-primary));
   color: white;
 }
 
@@ -746,7 +746,7 @@ button.menu-item-link:active {
 
 .btn-sidebar-profile-icon:hover {
   background: #e5e4ff;
-  color: #8f8cf0;
+  color: var(--color-primary);
 }
 
 .footer-bottom-compact {
@@ -1446,7 +1446,7 @@ button.menu-item-link:active {
   padding: 2px 8px;
   border-radius: 6px;
   background: rgba(99, 102, 241, 0.08);
-  color: #716de3;
+  color: var(--color-ring);
   border: 1px solid rgba(99, 102, 241, 0.18);
   font-size: 11.5px;
   font-weight: 600;
@@ -1461,8 +1461,8 @@ button.menu-item-link:active {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 10.5px;
   font-weight: 700;
-  color: #716de3;
-  background: #f1f0ff;
+  color: var(--color-ring);
+  background: var(--accent-blue-light);
   border: 1px solid #c7d2fe;
   padding: 1.5px 7px;
   border-radius: 6px;
@@ -2403,7 +2403,7 @@ button.menu-item-link:active {
 }
 
 .master-kpi-card.highlight {
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   border-color: #93c5fd;
 }
 

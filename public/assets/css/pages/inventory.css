@@ -131,16 +131,16 @@
   font-weight: 600 !important;
   border-radius: 12px !important;
   margin: 0 !important;
-  background: var(--primary-purple, #8f8cf0) !important;
+  background: var(--primary-purple, var(--color-primary)) !important;
   box-shadow: 0 4px 14px rgba(143, 140, 240, 0.28) !important;
-  border: 1px solid var(--primary-purple, #8f8cf0) !important;
+  border: 1px solid var(--primary-purple, var(--color-primary)) !important;
   color: #ffffff !important;
   transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
 }
 
 .swal2-popup.report-issue-swal-modal .swal2-confirm:hover {
-  background: #716de3 !important;
-  border-color: #716de3 !important;
+  background: var(--color-ring) !important;
+  border-color: var(--color-ring) !important;
   transform: translateY(-1px) !important;
   box-shadow: 0 6px 18px rgba(143, 140, 240, 0.38) !important;
 }
@@ -168,7 +168,7 @@
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   border: 1px solid #e5e4ff;
   display: flex;
   align-items: center;
@@ -221,7 +221,7 @@
 .report-issue-header-close-btn:hover {
   background: #e5e4ff;
   border-color: #d8d6fb;
-  color: #8f8cf0;
+  color: var(--color-primary);
   transform: scale(1.05);
 }
 
@@ -252,7 +252,7 @@
   height: 22px;
   border-radius: 6px;
   background: #e5e4ff;
-  color: #8f8cf0;
+  color: var(--color-primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -272,8 +272,8 @@
 }
 
 .report-issue-user-bar-role {
-  color: #8f8cf0;
-  background: #f1f0ff;
+  color: var(--color-primary);
+  background: var(--accent-blue-light);
   border: 1px solid #d8d6fb;
   font-weight: 500;
   font-size: 10.5px;
@@ -349,15 +349,15 @@
 }
 
 .issue-category-chip:hover {
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   border-color: #c2c0f7;
-  color: #716de3;
+  color: var(--color-ring);
   transform: translateY(-1px);
 }
 
 .issue-category-chip.active {
-  background: var(--primary-purple, #8f8cf0) !important;
-  border-color: var(--primary-purple, #8f8cf0) !important;
+  background: var(--primary-purple, var(--color-primary)) !important;
+  border-color: var(--primary-purple, var(--color-primary)) !important;
   color: #ffffff !important;
   font-weight: 600 !important;
   box-shadow: 0 2px 8px rgba(143, 140, 240, 0.25) !important;
@@ -395,7 +395,7 @@
 .report-issue-field-label .field-icon {
   width: 13px;
   height: 13px;
-  color: #8f8cf0;
+  color: var(--color-primary);
 }
 
 .report-issue-hint {
@@ -453,7 +453,7 @@
 .report-issue-select:focus,
 .report-issue-textarea:focus {
   background-color: #ffffff !important;
-  border-color: var(--primary-purple, #8f8cf0) !important;
+  border-color: var(--primary-purple, var(--color-primary)) !important;
   box-shadow: 0 0 0 3px rgba(143, 140, 240, 0.12) !important;
 }
 

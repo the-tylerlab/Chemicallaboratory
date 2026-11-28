@@ -355,7 +355,7 @@
 
 /* 1. Hero Card: Lab Room Spotlight */
 .bdm-hero-card {
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   border: 1px solid rgba(139, 92, 246, 0.28);
   border-radius: 16px;
   padding: 14px 16px;
@@ -486,7 +486,7 @@
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 12px;
   font-weight: 700;
-  color: #716de3;
+  color: var(--color-ring);
   background: #ffffff;
   padding: 2px 8px;
   border-radius: 6px;
@@ -509,7 +509,7 @@
 }
 
 .bdm-copy-id-btn:hover {
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   color: #4c1d95;
   border-color: #c084fc;
 }
@@ -548,7 +548,7 @@
 .bdm-schedule-time {
   font-size: 12.5px;
   font-weight: 600;
-  color: #716de3;
+  color: var(--color-ring);
   margin-top: 3px;
   display: flex;
   align-items: center;
@@ -590,7 +590,7 @@
 
 /* 3. Purpose Card */
 .bdm-purpose-card {
-  border-left: 4px solid #8f8cf0 !important;
+  border-left: 4px solid var(--color-primary) !important;
 }
 
 .bdm-purpose-body {
@@ -810,7 +810,7 @@
   left: 0;
   right: 0;
   height: 3px;
-  background: var(--color-primary, #8f8cf0);
+  background: var(--color-primary);
   z-index: 10;
 }
 
@@ -841,7 +841,7 @@
   border-radius: 9px;
   background: rgba(99, 102, 241, 0.12);
   border: 1px solid rgba(99, 102, 241, 0.24);
-  color: #8f8cf0;
+  color: var(--color-primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -966,15 +966,15 @@
 
 .help-tab.active {
   background: rgba(99, 102, 241, 0.1);
-  color: #716de3;
+  color: var(--color-ring);
   font-weight: 700;
-  border-left: 3px solid #8f8cf0;
+  border-left: 3px solid var(--color-primary);
   box-shadow: 0 1px 3px rgba(99, 102, 241, 0.08);
 }
 
 .help-tab.active .help-tab-icon {
   opacity: 1;
-  color: #716de3;
+  color: var(--color-ring);
 }
 
 .help-sidebar-footer {
@@ -1114,7 +1114,7 @@
 
 .help-accordion-item[open] .help-accordion-chevron {
   transform: rotate(180deg);
-  color: #716de3;
+  color: var(--color-ring);
 }
 
 .help-accordion-body {
@@ -1160,7 +1160,7 @@
   height: 18px;
   border-radius: 5px;
   background: #e5e4ff;
-  color: #716de3;
+  color: var(--color-ring);
   font-size: 10px;
   font-weight: 700;
   display: flex;
@@ -1200,7 +1200,7 @@
 }
 
 .waste-bin-card.blue {
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   border: 1px solid #bfdbfe;
 }
 
@@ -1221,7 +1221,7 @@
 }
 
 .waste-bin-card.red .waste-bin-title { color: #dc2626; }
-.waste-bin-card.blue .waste-bin-title { color: #716de3; }
+.waste-bin-card.blue .waste-bin-title { color: var(--color-ring); }
 .waste-bin-card.yellow .waste-bin-title { color: #ca8a04; }
 
 .waste-bin-desc {
@@ -1551,7 +1551,7 @@ body.dark-mode .help-spec-card {
   height: 40px;
   border-radius: 10px;
   background: #ede7ff;
-  color: #716de3;
+  color: var(--color-ring);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1647,7 +1647,7 @@ body.dark-mode .help-spec-card {
 .modal-close-btn:focus-visible,
 .modal-close:focus-visible,
 .close-modal:focus-visible {
-  outline: 2px solid #8f8cf0;
+  outline: 2px solid var(--color-primary);
   outline-offset: 2px;
 }
 
@@ -1750,7 +1750,7 @@ body.dark-mode .help-spec-card {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #716de3;
+  color: var(--color-ring);
   font-size: 12.5px;
   font-weight: 600;
   text-decoration: none;
@@ -1784,7 +1784,7 @@ body.dark-mode .help-spec-card {
   align-items: center;
   gap: 8px;
   padding: 8px 18px;
-  background-color: #f1f0ff;
+  background-color: var(--accent-blue-light);
   color: #0f172a;
   border: 1px solid #c2c0f7;
   border-radius: 999px;
@@ -1872,7 +1872,7 @@ body.dark-mode .help-spec-card {
 }
 
 #detailModalFooter .modal-btn-primary {
-  background: #8f8cf0 !important;
+  background: var(--color-primary) !important;
   color: #ffffff !important;
   border: none !important;
   font-weight: 600 !important;
@@ -2406,7 +2406,7 @@ body.dark-mode .help-spec-card {
   background: rgba(99, 102, 241, 0.18);
 }
 .login-hero-theme-purple .badge-dot {
-  background: #8f8cf0;
+  background: var(--color-primary);
 }
 
 /* Amber / Warm Alert Theme (Notice & Stock Maintenance - High Contrast & Easy to Read) */
@@ -2606,8 +2606,8 @@ body.dark-mode .help-spec-card {
   color: #68c8e5;
 }
 .login-feature-item.feature-calendar .login-feature-icon-wrap {
-  background: #f1f0ff;
-  color: #8f8cf0;
+  background: var(--accent-blue-light);
+  color: var(--color-primary);
 }
 
 .login-feature-text {
@@ -3042,7 +3042,7 @@ body.dark-mode .help-spec-card {
 
 .btn-batch-tab.active {
   background: #ffffff;
-  color: #716de3;
+  color: var(--color-ring);
   border-color: rgba(143, 140, 240, 0.15);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
 }
@@ -3061,8 +3061,8 @@ body.dark-mode .help-spec-card {
 
 .batch-upload-dropzone:hover,
 .batch-upload-dropzone.dragover {
-  border-color: #8f8cf0 !important;
-  background: #f1f0ff !important;
+  border-color: var(--color-primary) !important;
+  background: var(--accent-blue-light) !important;
   transform: translateY(-1px);
   box-shadow: 0 6px 16px -4px rgba(143, 140, 240, 0.1);
 }
@@ -3096,7 +3096,7 @@ body.dark-mode .help-spec-card {
 
 .batch-paste-box:focus {
   outline: none;
-  border-color: #8f8cf0;
+  border-color: var(--color-primary);
   background: #ffffff;
   box-shadow: 0 0 0 2px rgba(143, 140, 240, 0.12);
 }
@@ -3124,14 +3124,14 @@ body.dark-mode .help-spec-card {
 }
 
 .batch-quick-btn-primary {
-  background: #8f8cf0;
+  background: var(--color-primary);
   color: #ffffff;
-  border-color: #8f8cf0;
+  border-color: var(--color-primary);
 }
 
 .batch-quick-btn-primary:hover {
-  background: #716de3;
-  border-color: #716de3;
+  background: var(--color-ring);
+  border-color: var(--color-ring);
   color: #ffffff;
 }
 
@@ -3211,7 +3211,7 @@ body.dark-mode .help-spec-card {
 
 .batch-input-cell:focus {
   outline: none;
-  border-color: #8f8cf0;
+  border-color: var(--color-primary);
   box-shadow: 0 0 0 2px rgba(143, 140, 240, 0.15);
 }
 
@@ -3236,7 +3236,7 @@ body.dark-mode .help-spec-card {
 
 .batch-role-select:focus {
   outline: none;
-  border-color: #8f8cf0;
+  border-color: var(--color-primary);
   box-shadow: 0 0 0 2px rgba(143, 140, 240, 0.15);
 }
 
@@ -3300,9 +3300,9 @@ body.dark-mode .help-spec-card {
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   border: 1px solid #e5e4ff;
-  color: #8f8cf0;
+  color: var(--color-primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -3367,7 +3367,7 @@ body.dark-mode .help-spec-card {
 }
 
 .admin-user-form-grid .form-control:focus {
-  border-color: #8f8cf0 !important;
+  border-color: var(--color-primary) !important;
   box-shadow: 0 0 0 3px rgba(143, 140, 240, 0.12) !important;
   outline: none !important;
 }
@@ -3399,7 +3399,7 @@ body.dark-mode .help-spec-card {
 .admin-user-pass-badge {
   font-size: 11px;
   font-weight: 600;
-  color: #716de3;
+  color: var(--color-ring);
   background: #e5e4ff;
   padding: 2px 8px;
   border-radius: 9999px;
@@ -3441,7 +3441,7 @@ body.dark-mode .help-spec-card {
 }
 
 .admin-pass-input-box:focus-within {
-  border-color: #8f8cf0;
+  border-color: var(--color-primary);
   box-shadow: 0 0 0 3px rgba(143, 140, 240, 0.12);
 }
 
@@ -3514,8 +3514,8 @@ body.dark-mode .help-spec-card {
 }
 
 .btn-pass-reset {
-  background: #f1f0ff;
-  color: #716de3;
+  background: var(--accent-blue-light);
+  color: var(--color-ring);
   border: 1px solid #c7d2fe;
   width: 100%;
 }
@@ -3523,7 +3523,7 @@ body.dark-mode .help-spec-card {
 .btn-pass-reset:hover {
   background: #e5e4ff;
   border-color: #a5b4fc;
-  color: #716de3;
+  color: var(--color-ring);
   transform: translateY(-1px);
 }
 
@@ -3831,7 +3831,7 @@ body.dark-mode .help-spec-card {
   width: 13px;
   height: 13px;
   flex: 0 0 auto;
-  color: #8f8cf0;
+  color: var(--color-primary);
 }
 
 @media (max-width: 640px) {
@@ -5095,7 +5095,7 @@ button.menu-item-link:hover {
   overflow: hidden;
   border: 1px solid #e7e3ff;
   border-radius: 999px;
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   color: #6d4bdd;
   font-size: 9px;
   font-weight: 650;

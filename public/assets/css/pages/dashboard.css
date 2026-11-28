@@ -141,10 +141,10 @@
   color: #10b981;
 }
 
-.stat-card.purple:hover { border-color: #8f8cf0; box-shadow: 0 4px 12px rgba(143, 140, 240, 0.1); }
+.stat-card.purple:hover { border-color: var(--color-primary); box-shadow: 0 4px 12px rgba(143, 140, 240, 0.1); }
 .stat-card.purple .stat-icon {
   background-color: rgba(143, 140, 240, 0.1);
-  color: #8f8cf0;
+  color: var(--color-primary);
 }
 
 /* Dashboard Bottom Grid */
@@ -340,7 +340,7 @@
 /* Quick Button Colors - Soft Neo-Minimalist Bento Distinct Palettes */
 /* 1. Lab Booking (Ocean Blue Theme) */
 .quick-btn.blue {
-  background-color: #f1f0ff !important;
+  background-color: var(--accent-blue-light) !important;
   border: 1px solid #bfdbfe !important;
 }
 .quick-btn.blue:hover {
@@ -349,14 +349,14 @@
   box-shadow: 0 4px 14px rgba(37, 99, 235, 0.12);
 }
 .quick-btn.blue .quick-btn-icon {
-  background: #716de3 !important;
+  background: var(--color-ring) !important;
   color: #ffffff !important;
   box-shadow: 0 3px 8px rgba(37, 99, 235, 0.3);
 }
 
 /* 2. Borrow & Return (Electric Violet / Lavender Theme) */
 .quick-btn.purple {
-  background-color: #f1f0ff !important;
+  background-color: var(--accent-blue-light) !important;
   border: 1px solid #d8d6fb !important;
 }
 .quick-btn.purple:hover {
@@ -365,7 +365,7 @@
   box-shadow: 0 4px 14px rgba(143, 140, 240, 0.12);
 }
 .quick-btn.purple .quick-btn-icon {
-  background: #8f8cf0 !important;
+  background: var(--color-primary) !important;
   color: #ffffff !important;
   box-shadow: 0 3px 8px rgba(143, 140, 240, 0.3);
 }
@@ -482,7 +482,7 @@
 
 .announcement-ticker-bar.ticker-theme-purple .ticker-badge,
 .ticker-preview-bar.ticker-theme-purple .ticker-badge {
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   color: #7e22ce;
   border-color: #e9d5ff;
 }
@@ -994,7 +994,7 @@ body.admin-logged-in .public-only-section {
 }
 
 .toggle-switch input:checked + .toggle-slider {
-  background-color: #716de3;
+  background-color: var(--color-ring);
 }
 
 .toggle-switch input:focus-visible + .toggle-slider {
@@ -1042,7 +1042,7 @@ body.admin-logged-in .public-only-section {
 }
 
 .badge-role-l3 {
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   color: #7e22ce;
   border: 1px solid #e9d5ff;
 }
@@ -1202,7 +1202,7 @@ body.admin-logged-in .public-only-section {
 
 .lab-summary-icon.blue {
   background: rgba(59, 130, 246, 0.12);
-  color: #8f8cf0;
+  color: var(--color-primary);
 }
 
 .lab-summary-content {
@@ -1343,7 +1343,7 @@ body.admin-logged-in .public-only-section {
 }
 
 .btn-view-tab.active {
-  background: var(--accent-blue, #716de3);
+  background: var(--accent-blue, var(--color-ring));
   color: #ffffff;
   box-shadow: 0 1px 3px rgba(37, 99, 235, 0.3);
 }
@@ -1425,19 +1425,19 @@ body.admin-logged-in .public-only-section {
 }
 
 .dash-cal-day-cell.today {
-  border: 1.5px solid var(--accent-blue, #8f8cf0);
+  border: 1.5px solid var(--accent-blue, var(--color-primary));
   background: rgba(59, 130, 246, 0.02);
 }
 
 .dash-cal-day-cell.today .dash-cal-day-num {
-  color: var(--accent-blue, #8f8cf0);
+  color: var(--accent-blue, var(--color-primary));
   font-weight: 700;
 }
 
 .dash-cal-day-cell.selected {
   background: rgba(99, 102, 241, 0.06);
-  border-color: var(--primary-purple, #8f8cf0);
-  box-shadow: inset 0 0 0 1px var(--primary-purple, #8f8cf0);
+  border-color: var(--primary-purple, var(--color-primary));
+  box-shadow: inset 0 0 0 1px var(--primary-purple, var(--color-primary));
 }
 
 .dash-cal-day-header {
@@ -1498,8 +1498,8 @@ body.admin-logged-in .public-only-section {
 
 .dash-cal-event-pill.pill-darkblue {
   background: #e5e4ff;
-  color: #716de3;
-  border-left: 3px solid #716de3;
+  color: var(--color-ring);
+  border-left: 3px solid var(--color-ring);
 }
 
 .dash-cal-event-pill.pill-green {
@@ -1527,7 +1527,7 @@ body.admin-logged-in .public-only-section {
 }
 
 .dash-cal-event-pill.pill-purple {
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   color: #7e22ce;
   border-left: 3px solid #9333ea;
 }
@@ -1540,14 +1540,14 @@ body.admin-logged-in .public-only-section {
 
 .dash-cal-event-pill.pill-indigo {
   background: #e5e4ff;
-  color: #716de3;
-  border-left: 3px solid #716de3;
+  color: var(--color-ring);
+  border-left: 3px solid var(--color-ring);
 }
 
 .dash-cal-more-btn {
   font-size: 10px;
   font-weight: 700;
-  color: var(--accent-blue, #716de3);
+  color: var(--accent-blue, var(--color-ring));
   cursor: pointer;
   background: transparent;
   border: none;
@@ -1563,7 +1563,7 @@ body.admin-logged-in .public-only-section {
 }
 
 .dash-cal-more-btn:hover {
-  color: #716de3;
+  color: var(--color-ring);
 }
 
 /* Week View */
@@ -1602,12 +1602,12 @@ body.admin-logged-in .public-only-section {
 }
 
 .dash-cal-week-col.today {
-  border-color: var(--primary-purple, #8f8cf0);
+  border-color: var(--primary-purple, var(--color-primary));
   background: rgba(143, 140, 240, 0.02);
 }
 
 .dash-cal-week-col.selected {
-  border-color: var(--primary-purple, #8f8cf0);
+  border-color: var(--primary-purple, var(--color-primary));
   box-shadow: 0 0 0 2px rgba(143, 140, 240, 0.2);
   background: rgba(143, 140, 240, 0.03);
 }
@@ -1663,7 +1663,7 @@ body.admin-logged-in .public-only-section {
 }
 
 .dash-cal-week-badge.today {
-  background: #f1f0ff;
+  background: var(--accent-blue-light);
   color: #7e22ce;
   border: 1px solid #e9d5ff;
 }
@@ -1727,7 +1727,7 @@ body.admin-logged-in .public-only-section {
 .dash-cal-week-time {
   font-size: 10px;
   font-weight: 700;
-  color: var(--accent-blue, #716de3);
+  color: var(--accent-blue, var(--color-ring));
   white-space: nowrap;
 }
 
@@ -2077,7 +2077,7 @@ body.admin-logged-in .public-only-section {
 #quickMenuCard #quickBtnAddItem:focus-visible,
 #quickMenuCard #quickBtnAdmin:focus-visible {
   color: var(--color-gray-1200, #171923);
-  outline: 2px solid var(--color-focus, #8f8cf0);
+  outline: 2px solid var(--color-focus, var(--color-primary));
   outline-offset: 2px;
   transform: scale(1.02);
   z-index: 1;
@@ -2086,14 +2086,14 @@ body.admin-logged-in .public-only-section {
 /* Thematic icon accents */
 #quickMenuCard #quickBtnBorrowReturn i,
 #quickMenuCard #quickBtnBorrowReturn svg {
-  color: #716de3 !important;
-  stroke: #716de3 !important;
+  color: var(--color-ring) !important;
+  stroke: var(--color-ring) !important;
 }
 
 #quickMenuCard #quickBtnLabBooking i,
 #quickMenuCard #quickBtnLabBooking svg {
-  color: #8f8cf0 !important;
-  stroke: #8f8cf0 !important;
+  color: var(--color-primary) !important;
+  stroke: var(--color-primary) !important;
 }
 
 #quickMenuCard #quickBtnAddItem i,
@@ -2111,9 +2111,9 @@ body.admin-logged-in .public-only-section {
 /* Refined contextual hover styles */
 @media (hover: hover) {
   #quickMenuCard #quickBtnBorrowReturn:hover {
-    background: #f1f0ff !important;
+    background: var(--accent-blue-light) !important;
     border-color: #bfdbfe !important;
-    color: #716de3 !important;
+    color: var(--color-ring) !important;
     box-shadow: 0 2px 6px rgba(37, 99, 235, 0.08) !important;
   }
 
@@ -2269,7 +2269,7 @@ body.admin-logged-in .public-only-section {
   #quickMenuCard .quick-prompt-tag:hover svg,
   #quickMenuCard .quick-prompt-model-btn:hover i,
   #quickMenuCard .quick-prompt-model-btn:hover svg {
-    color: #8f8cf0 !important;
+    color: var(--color-primary) !important;
     transform: none;
   }
 }
@@ -2302,8 +2302,8 @@ body.admin-logged-in .public-only-section {
 #quickBtnLabBooking svg {
   width: 14px !important;
   height: 14px !important;
-  color: #8f8cf0 !important;
-  stroke: #8f8cf0 !important;
+  color: var(--color-primary) !important;
+  stroke: var(--color-primary) !important;
   flex: 0 0 auto;
 }
 
@@ -2345,7 +2345,7 @@ body.admin-logged-in .public-only-section {
 }
 
 .quick-prompt-send-btn:hover {
-  background: #8f8cf0;
+  background: var(--color-primary);
   transform: scale(1.06) rotate(5deg);
   box-shadow: 0 4px 12px rgba(143, 140, 240, 0.35);
 }
@@ -2615,8 +2615,8 @@ body.admin-logged-in .public-only-section {
 
 .dash-schedule-date-btn:hover {
   background: #ffffff;
-  border-color: var(--primary-purple, #8f8cf0);
-  color: var(--primary-purple, #8f8cf0);
+  border-color: var(--primary-purple, var(--color-primary));
+  color: var(--primary-purple, var(--color-primary));
   box-shadow: 0 2px 4px rgba(143, 140, 240, 0.08);
 }
 
@@ -2747,8 +2747,8 @@ input[type="date"].dash-schedule-date-input-hidden,
   gap: 5px;
   font-size: 11px;
   font-weight: 700;
-  color: #716de3;
-  background: #f1f0ff;
+  color: var(--color-ring);
+  background: var(--accent-blue-light);
   padding: 2.5px 8px;
   border-radius: 6px;
 }
@@ -2757,7 +2757,7 @@ input[type="date"].dash-schedule-date-input-hidden,
 .dash-schedule-item-time i {
   width: 12px;
   height: 12px;
-  color: #716de3;
+  color: var(--color-ring);
 }
 
 .dash-schedule-status-badge {
@@ -2842,7 +2842,7 @@ input[type="date"].dash-schedule-date-input-hidden,
   font-size: 12px;
   font-weight: 600;
   border-radius: 8px;
-  background: var(--primary-purple, #8f8cf0);
+  background: var(--primary-purple, var(--color-primary));
   color: #ffffff;
   border: none;
   cursor: pointer;
@@ -2851,7 +2851,7 @@ input[type="date"].dash-schedule-date-input-hidden,
 }
 
 .btn-dash-quick-book:hover {
-  background: #716de3;
+  background: var(--color-ring);
 }
 
 /* Popover Modal */
@@ -3120,13 +3120,13 @@ input[type="date"].dash-schedule-date-input-hidden,
   }
 
   .dash-cal-day-cell.today {
-    border-color: var(--primary-purple, #716de3) !important;
+    border-color: var(--primary-purple, var(--color-ring)) !important;
     border-width: 1.5px !important;
     background-color: rgba(143, 140, 240, 0.03) !important;
   }
 
   .dash-cal-day-cell.selected {
-    border-color: var(--primary-purple, #716de3) !important;
+    border-color: var(--primary-purple, var(--color-ring)) !important;
     background-color: rgba(79, 33, 161, 0.08) !important;
   }
 
@@ -3142,7 +3142,7 @@ input[type="date"].dash-schedule-date-input-hidden,
   }
 
   .dash-cal-day-cell.today .dash-cal-day-num {
-    background-color: var(--primary-purple, #716de3) !important;
+    background-color: var(--primary-purple, var(--color-ring)) !important;
     color: #ffffff !important;
     border-radius: 50% !important;
     width: 16px !important;
@@ -3266,16 +3266,16 @@ input[type="date"].dash-schedule-date-input-hidden,
   }
 
   .dash-cal-week-col.today .dash-cal-week-day-name {
-    color: var(--primary-purple, #8f8cf0) !important;
+    color: var(--primary-purple, var(--color-primary)) !important;
   }
 
   .dash-cal-week-col.today {
-    border-color: var(--primary-purple, #8f8cf0) !important;
+    border-color: var(--primary-purple, var(--color-primary)) !important;
     background: #f7f6ff !important;
   }
 
   .dash-cal-week-col.selected {
-    box-shadow: 0 0 0 1.5px var(--primary-purple, #8f8cf0) !important;
+    box-shadow: 0 0 0 1.5px var(--primary-purple, var(--color-primary)) !important;
   }
 
   .dash-cal-week-item {

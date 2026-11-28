@@ -378,7 +378,7 @@
 
 #panel-admin .bullet-lavender {
   background-color: #e5e4ff;
-  color: #716de3;
+  color: var(--color-ring);
 }
 
 #panel-admin .admin-danger-box {

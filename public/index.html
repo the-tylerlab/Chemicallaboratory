@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="th">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>SciPortal - ระบบจัดการห้องปฏิบัติการวิทยาศาสตร์และคลังสารเคมีอัจฉริยะ</title>
-  
+
   <!-- Primary Meta Tags -->
   <meta name="title" content="SciPortal - ระบบจัดการห้องปฏิบัติการวิทยาศาสตร์และคลังสารเคมีอัจฉริยะ">
-  <meta name="description" content="SciPortal แพลตฟอร์มจัดการห้องปฏิบัติการวิทยาศาสตร์อัจฉริยะ ครอบคลุมการจัดการคลังสารเคมีตามมาตรฐานความปลอดภัย SHECU การจองห้องแล็บ และระบบยืม-คืนอุปกรณ์">
-  <meta name="keywords" content="SciPortal, ระบบจัดการห้องปฏิบัติการ, คลังสารเคมี, SHECU, จองห้องแล็บ, วิทยาศาสตร์, Laboratory Management System">
+  <meta name="description"
+    content="SciPortal แพลตฟอร์มจัดการห้องปฏิบัติการวิทยาศาสตร์อัจฉริยะ ครอบคลุมการจัดการคลังสารเคมีตามมาตรฐานความปลอดภัย SHECU การจองห้องแล็บ และระบบยืม-คืนอุปกรณ์">
+  <meta name="keywords"
+    content="SciPortal, ระบบจัดการห้องปฏิบัติการ, คลังสารเคมี, SHECU, จองห้องแล็บ, วิทยาศาสตร์, Laboratory Management System">
   <meta name="author" content="SciPortal Science Laboratory">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://chemicallab.vercel.app/">
@@ -17,7 +20,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://chemicallab.vercel.app/">
   <meta property="og:title" content="SciPortal - ระบบจัดการห้องปฏิบัติการวิทยาศาสตร์และคลังสารเคมีอัจฉริยะ">
-  <meta property="og:description" content="แพลตฟอร์มจัดการห้องปฏิบัติการวิทยาศาสตร์อัจฉริยะ ผังตู้จัดเก็บสารเคมี SHECU และระบบจองห้องปฏิบัติการแบบเรียลไทม์">
+  <meta property="og:description"
+    content="แพลตฟอร์มจัดการห้องปฏิบัติการวิทยาศาสตร์อัจฉริยะ ผังตู้จัดเก็บสารเคมี SHECU และระบบจองห้องปฏิบัติการแบบเรียลไทม์">
   <meta property="og:image" content="https://chemicallab.vercel.app/assets/icons/icon-512x512.png">
   <meta property="og:site_name" content="SciPortal">
   <meta property="og:locale" content="th_TH">
@@ -26,7 +30,8 @@
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://chemicallab.vercel.app/">
   <meta property="twitter:title" content="SciPortal - ระบบจัดการห้องปฏิบัติการวิทยาศาสตร์และคลังสารเคมีอัจฉริยะ">
-  <meta property="twitter:description" content="แพลตฟอร์มจัดการห้องปฏิบัติการวิทยาศาสตร์อัจฉริยะ ผังตู้จัดเก็บสารเคมี SHECU และระบบจองห้องปฏิบัติการแบบเรียลไทม์">
+  <meta property="twitter:description"
+    content="แพลตฟอร์มจัดการห้องปฏิบัติการวิทยาศาสตร์อัจฉริยะ ผังตู้จัดเก็บสารเคมี SHECU และระบบจองห้องปฏิบัติการแบบเรียลไทม์">
   <meta property="twitter:image" content="https://chemicallab.vercel.app/assets/icons/icon-512x512.png">
 
   <!-- Geotagging & Local SEO (GEO Optimization) -->
@@ -66,7 +71,7 @@
       localStorage.clear();
       sessionStorage.clear();
       if (window.caches) {
-        caches.keys().then(function(names) {
+        caches.keys().then(function (names) {
           for (let name of names) caches.delete(name);
         });
       }
@@ -77,7 +82,7 @@
 
   <!-- Disable automatic telephone link detection on iOS Safari -->
   <meta name="format-detection" content="telephone=no">
-  
+
   <!-- Favicon & PWA Icons -->
   <link rel="icon" type="image/svg+xml" href="assets/logos/favicon.svg">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -88,17 +93,22 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="theme-color" content="#716de3">
+  <meta name="theme-color" content="#0a84ff">
 
   <!-- Web App Manifest -->
   <link rel="manifest" href="manifest.json">
 
-  <!-- Fonts: IBM Plex Sans Thai (Self-hosted in /assets/fonts/ with Google Fonts fallback) -->
-  <link rel="preload" href="assets/fonts/ibm-plex-sans-thai-400-thai.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Fonts: Inter + Anuphan (Design Tokens) with self-hosted Inter & IBM Plex Sans Thai fallbacks -->
+  <link rel="preload" href="assets/fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap"></noscript>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+  </noscript>
 
   <!-- Preconnect to external CDNs for low-latency network handshake -->
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -126,11 +136,13 @@
       padding: 0 !important;
       box-sizing: border-box !important;
     }
+
     #app-skeleton-loader.fade-out {
       opacity: 0 !important;
       visibility: hidden !important;
       pointer-events: none !important;
     }
+
     .skeleton-sidebar {
       width: 240px !important;
       background-color: #ffffff !important;
@@ -142,29 +154,35 @@
       flex-shrink: 0 !important;
       box-sizing: border-box !important;
     }
+
     .skeleton-logo {
       height: 40px !important;
       margin-bottom: 4px !important;
     }
+
     .skeleton-welcome {
       border: 1px solid #e2e8f0 !important;
     }
+
     .skeleton-menu {
       display: flex !important;
       flex-direction: column !important;
       gap: 8px !important;
       flex: 1 !important;
     }
+
     .skeleton-menu-item {
       height: 38px !important;
       background-color: #ffffff !important;
       border-radius: 10px !important;
     }
+
     .skeleton-footer {
       height: 38px !important;
       border-radius: 10px !important;
       margin-top: auto !important;
     }
+
     .skeleton-main {
       flex: 1 !important;
       padding: 32px 40px !important;
@@ -175,16 +193,19 @@
       background: #f8fafc !important;
       box-sizing: border-box !important;
     }
+
     .skeleton-header {
       display: flex !important;
       flex-direction: column !important;
       gap: 8px !important;
     }
+
     .skeleton-grid {
       display: grid !important;
       grid-template-columns: repeat(4, 1fr) !important;
       gap: 16px !important;
     }
+
     .skeleton-stat-card {
       height: 100px !important;
       background-color: #ffffff !important;
@@ -197,12 +218,14 @@
       justify-content: space-between !important;
       box-sizing: border-box !important;
     }
+
     .skeleton-content-grid {
       display: grid !important;
       grid-template-columns: 2fr 1fr !important;
       gap: 20px !important;
       flex: 1 !important;
     }
+
     .skeleton-shimmer,
     #app-skeleton-loader .animate-pulse,
     .skeleton-block {
@@ -210,32 +233,52 @@
       background-size: 200% 100% !important;
       animation: skeleton-shimmer 1.6s ease-in-out infinite !important;
     }
+
     @keyframes skeleton-shimmer {
-      0% { background-position: 200% 0; }
-      100% { background-position: -200% 0; }
+      0% {
+        background-position: 200% 0;
+      }
+
+      100% {
+        background-position: -200% 0;
+      }
     }
+
     @media (max-width: 768px) {
-      .skeleton-sidebar { display: none !important; }
-      .skeleton-main { padding: 16px !important; gap: 16px !important; }
-      .skeleton-grid { grid-template-columns: 1fr 1fr !important; }
-      .skeleton-content-grid { grid-template-columns: 1fr !important; }
+      .skeleton-sidebar {
+        display: none !important;
+      }
+
+      .skeleton-main {
+        padding: 16px !important;
+        gap: 16px !important;
+      }
+
+      .skeleton-grid {
+        grid-template-columns: 1fr 1fr !important;
+      }
+
+      .skeleton-content-grid {
+        grid-template-columns: 1fr !important;
+      }
     }
   </style>
 
   <!-- Global Design Tokens & Tailwind CSS -->
-  <link rel="stylesheet" href="assets/css/tailwind.css?v=20261110_zero_fouc">
+  <link rel="stylesheet" href="assets/css/tailwind.css?v=20261128_design_tokens">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261110_speed_boost">
-  <link rel="stylesheet" href="assets/css/components/sidebar-redesign.css?v=20261110_speed_boost">
-  <link rel="stylesheet" href="assets/css/dashboard-announcement.css?v=20261110_speed_boost">
-  <link rel="stylesheet" href="assets/css/pages/cabinet-card.css?v=20261110_speed_boost">
-  <link rel="stylesheet" href="assets/css/rolling-counter.css?v=20261110_speed_boost">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261128_design_tokens">
+  <link rel="stylesheet" href="assets/css/components/sidebar-redesign.css?v=20261128_design_tokens">
+  <link rel="stylesheet" href="assets/css/dashboard-announcement.css?v=20261128_design_tokens">
+  <link rel="stylesheet" href="assets/css/pages/cabinet-card.css?v=20261128_design_tokens">
+  <link rel="stylesheet" href="assets/css/rolling-counter.css?v=20261128_design_tokens">
 
   <!-- Core Libraries -->
   <script defer src="assets/js/lucide.min.js?v=20261110_speed_boost"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
+
 <body>
 
   <!-- ==========================================
@@ -260,7 +303,8 @@
           <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px; flex-shrink: 0;"></div>
           <div class="skeleton-shimmer" style="width: 80px; height: 14px; border-radius: 4px;"></div>
         </div>
-        <div class="skeleton-shimmer" style="width: 90px; height: 10px; border-radius: 4px; margin: 8px 12px 4px;"></div>
+        <div class="skeleton-shimmer" style="width: 90px; height: 10px; border-radius: 4px; margin: 8px 12px 4px;">
+        </div>
         <div class="skeleton-menu-item" style="display: flex; align-items: center; gap: 10px; padding: 0 12px;">
           <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px; flex-shrink: 0;"></div>
           <div class="skeleton-shimmer" style="width: 95px; height: 14px; border-radius: 4px;"></div>
@@ -269,7 +313,8 @@
           <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px; flex-shrink: 0;"></div>
           <div class="skeleton-shimmer" style="width: 85px; height: 14px; border-radius: 4px;"></div>
         </div>
-        <div class="skeleton-shimmer" style="width: 75px; height: 10px; border-radius: 4px; margin: 8px 12px 4px;"></div>
+        <div class="skeleton-shimmer" style="width: 75px; height: 10px; border-radius: 4px; margin: 8px 12px 4px;">
+        </div>
         <div class="skeleton-menu-item" style="display: flex; align-items: center; gap: 10px; padding: 0 12px;">
           <div class="skeleton-shimmer" style="width: 18px; height: 18px; border-radius: 4px; flex-shrink: 0;"></div>
           <div class="skeleton-shimmer" style="width: 110px; height: 14px; border-radius: 4px;"></div>
@@ -283,12 +328,13 @@
           <div class="skeleton-shimmer" style="width: 70px; height: 14px; border-radius: 4px;"></div>
         </div>
       </div>
-      <div class="skeleton-footer" style="display: flex; align-items: center; gap: 10px; padding: 0 12px; margin-top: auto;">
+      <div class="skeleton-footer"
+        style="display: flex; align-items: center; gap: 10px; padding: 0 12px; margin-top: auto;">
         <div class="skeleton-shimmer" style="width: 24px; height: 24px; border-radius: 6px; flex-shrink: 0;"></div>
         <div class="skeleton-shimmer" style="width: 75px; height: 13px; border-radius: 4px;"></div>
       </div>
     </div>
-    
+
     <div class="skeleton-main">
       <div class="skeleton-header">
         <div class="skeleton-shimmer" style="width: 160px; height: 28px; border-radius: 8px;"></div>
@@ -302,7 +348,7 @@
         <div class="skeleton-shimmer" style="width: 100px; height: 36px; border-radius: 8px;"></div>
         <div class="skeleton-shimmer" style="width: 110px; height: 36px; border-radius: 8px;"></div>
       </div>
-      
+
       <div class="skeleton-grid">
         <div class="skeleton-stat-card">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
@@ -345,9 +391,10 @@
           </div>
         </div>
       </div>
-      
+
       <div class="skeleton-content-grid">
-        <div class="skeleton-card" style="height: 380px; padding: 20px; display: flex; flex-direction: column; gap: 14px;">
+        <div class="skeleton-card"
+          style="height: 380px; padding: 20px; display: flex; flex-direction: column; gap: 14px;">
           <div style="display: flex; justify-content: space-between; align-items: center;">
             <div class="skeleton-shimmer" style="width: 140px; height: 20px; border-radius: 6px;"></div>
             <div style="display: flex; gap: 6px;">
@@ -357,7 +404,8 @@
           </div>
           <div class="skeleton-shimmer" style="flex: 1; border-radius: 12px;"></div>
         </div>
-        <div class="skeleton-card" style="height: 380px; padding: 20px; display: flex; flex-direction: column; gap: 14px;">
+        <div class="skeleton-card"
+          style="height: 380px; padding: 20px; display: flex; flex-direction: column; gap: 14px;">
           <div class="skeleton-shimmer" style="width: 150px; height: 20px; border-radius: 6px;"></div>
           <div style="display: flex; gap: 10px;">
             <div class="skeleton-shimmer" style="flex: 1; height: 42px; border-radius: 10px;"></div>
@@ -372,7 +420,7 @@
   <div id="mobile-overlay" class="mobile-overlay"></div>
 
   <div class="app-container">
-    
+
     <!-- MOBILE HEADER -->
     <header class="mobile-header">
       <div class="mobile-header-left" style="display: flex; align-items: center; gap: 12px;">
@@ -384,7 +432,9 @@
           <span style="font-weight: 700;">SciPortal</span>
         </div>
       </div>
-      <button class="btn btn-icon" onclick="alert('ฟีเจอร์สแกน QR Code/Barcode กำลังอยู่ในช่วงพัฒนา')" aria-label="Scan QR Code" style="padding: 8px; color: var(--text-main); background: none; border: none; cursor: pointer;">
+      <button class="btn btn-icon" onclick="alert('ฟีเจอร์สแกน QR Code/Barcode กำลังอยู่ในช่วงพัฒนา')"
+        aria-label="Scan QR Code"
+        style="padding: 8px; color: var(--text-main); background: none; border: none; cursor: pointer;">
         <i data-lucide="scan-line"></i>
       </button>
     </header>
@@ -401,13 +451,15 @@
             <span class="logo-title">SciPortal</span>
           </div>
         </div>
-        <button class="btn-sidebar-collapse" id="btnToggleSidebar" aria-label="ปักหมุดแถบเมนู" aria-pressed="true" title="ยกเลิกการปักหมุดและย่อแถบเมนู">
+        <button class="btn-sidebar-collapse" id="btnToggleSidebar" aria-label="ปักหมุดแถบเมนู" aria-pressed="true"
+          title="ยกเลิกการปักหมุดและย่อแถบเมนู">
           <i data-lucide="pin" id="sidebarPinIcon"></i>
         </button>
       </div>
 
       <!-- Navigation Menu -->
-      <nav class="sidebar-nav" style="flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; margin-bottom: 6px;">
+      <nav class="sidebar-nav"
+        style="flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; margin-bottom: 6px;">
         <ul class="sidebar-menu">
           <li>
             <a href="#/dashboard" class="menu-item-link active" data-target="dashboard">
@@ -415,9 +467,9 @@
               <span>หน้าแรก</span>
             </a>
           </li>
-          
+
           <div class="sidebar-section-title">คลังสารเคมีและพัสดุ</div>
-          
+
           <li>
             <a href="#/all-items" class="menu-item-link" data-target="all-items">
               <i data-lucide="box"></i>
@@ -443,9 +495,9 @@
               <span>นำเข้าข้อมูล</span>
             </a>
           </li>
-          
+
           <div class="sidebar-section-title">งานปฏิบัติการ</div>
-          
+
           <li>
             <a href="#/lab-booking" class="menu-item-link" data-target="lab-booking">
               <i data-lucide="calendar"></i>
@@ -459,10 +511,11 @@
             </a>
           </li>
           <li>
-            <a href="#/ask" class="menu-item-link" data-target="ask" id="menuItemAsk" title="ถาม AI (Coming Soon)">
+            <a href="#/ask" class="menu-item-link" data-target="ask" id="menuItemAsk" title="ถาม AI (กำลังพัฒนา)">
               <i data-lucide="sparkles"></i>
               <span>ถาม AI (Ask)</span>
-              <span class="badge" style="font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 9999px; background: rgba(99, 102, 241, 0.12); color: #6366f1; border: 1px solid rgba(99, 102, 241, 0.22); letter-spacing: 0.02em;">Coming Soon</span>
+              <span class="badge"
+                style="font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 9999px; background: rgba(99, 102, 241, 0.12); color: #6366f1; border: 1px solid rgba(99, 102, 241, 0.22); letter-spacing: 0.02em;">กำลังพัฒนา</span>
             </a>
           </li>
           <li id="menuItemReports" style="display: none;">
@@ -487,7 +540,8 @@
             <a href="#/notifications" class="menu-item-link" data-target="notifications">
               <i data-lucide="bell"></i>
               <span>การแจ้งเตือน</span>
-              <span class="badge badge-red" id="alertSidebarCount" style="margin-left: auto; width: 22px; height: 22px; min-width: 22px; max-width: 22px; border-radius: 50%; aspect-ratio: 1 / 1; padding: 0; display: none; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; line-height: 1; flex: 0 0 22px; flex-shrink: 0;">0</span>
+              <span class="badge badge-red" id="alertSidebarCount"
+                style="margin-left: auto; width: 22px; height: 22px; min-width: 22px; max-width: 22px; border-radius: 50%; aspect-ratio: 1 / 1; padding: 0; display: none; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; line-height: 1; flex: 0 0 22px; flex-shrink: 0;">0</span>
             </a>
           </li>
         </ul>
@@ -522,7 +576,8 @@
               </div>
             </div>
           </div>
-          <button type="button" class="btn-sidebar-logout-icon" id="btnSidebarLogoutQuick" title="ออกจากระบบ" aria-label="ออกจากระบบ" onclick="event.stopPropagation();">
+          <button type="button" class="btn-sidebar-logout-icon" id="btnSidebarLogoutQuick" title="ออกจากระบบ"
+            aria-label="ออกจากระบบ" onclick="event.stopPropagation();">
             <i data-lucide="log-out" style="width: 15px; height: 15px;"></i>
           </button>
         </div>
@@ -547,31 +602,38 @@
     <main class="main-content pb-24">
 
       <div class="site-utility-bar">
-        <button class="site-utility-button site-language-button" id="siteLanguageToggle" type="button" aria-label="Switch language to English" title="Change language">EN</button>
+        <button class="site-utility-button site-language-button" id="siteLanguageToggle" type="button"
+          aria-label="Switch language to English" title="Change language">EN</button>
       </div>
 
       <!-- Executive Mode Read-Only Banner (L4) -->
-      <div id="executiveReadOnlyBanner" class="executive-banner" style="display: none; margin-bottom: 20px; padding: 14px 20px; background: rgba(190, 24, 93, 0.08); border: 1px solid rgba(190, 24, 93, 0.25); border-radius: 12px; align-items: center; justify-content: space-between; gap: 14px;">
+      <div id="executiveReadOnlyBanner" class="executive-banner"
+        style="display: none; margin-bottom: 20px; padding: 14px 20px; background: rgba(190, 24, 93, 0.08); border: 1px solid rgba(190, 24, 93, 0.25); border-radius: 12px; align-items: center; justify-content: space-between; gap: 14px;">
         <div style="display: flex; align-items: center; gap: 12px;">
-          <div style="width: 38px; height: 38px; border-radius: 10px; background: #be185d; color: white; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 2px 8px rgba(190, 24, 93, 0.3);">
+          <div
+            style="width: 38px; height: 38px; border-radius: 10px; background: #be185d; color: white; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 2px 8px rgba(190, 24, 93, 0.3);">
             <i data-lucide="shield-alert" style="width: 20px; height: 20px;"></i>
           </div>
           <div>
-            <div style="font-weight: 700; font-size: 14px; color: #9d174d; display: flex; align-items: center; gap: 8px;">
+            <div
+              style="font-weight: 700; font-size: 14px; color: #9d174d; display: flex; align-items: center; gap: 8px;">
               <span>โหมดผู้บริหาร (Executive Overview — Read Only)</span>
               <span class="badge-role badge-role-l4">L4 ผู้บริหาร</span>
             </div>
             <div style="font-size: 12.5px; color: #831843; margin-top: 2px;">
-              ท่านกำลังดูภาพรวมระบบและรายงานทั้งหมดในโหมดอ่านอย่างเดียว (ฟังก์ชันบันทึก แก้ไข อนุมัติ หรือลบข้อมูลจะถูกล็อกเพื่อความปลอดภัย)
+              ท่านกำลังดูภาพรวมระบบและรายงานทั้งหมดในโหมดอ่านอย่างเดียว (ฟังก์ชันบันทึก แก้ไข อนุมัติ
+              หรือลบข้อมูลจะถูกล็อกเพื่อความปลอดภัย)
             </div>
           </div>
         </div>
-        <span style="font-size: 11.5px; background: rgba(190, 24, 93, 0.15); color: #9d174d; padding: 4px 10px; border-radius: 20px; font-weight: 600; white-space: nowrap;">
-          <i data-lucide="eye" style="width: 13px; height: 13px; display: inline-block; vertical-align: middle;"></i> สิทธิ์เข้าชมภาพรวม
+        <span
+          style="font-size: 11.5px; background: rgba(190, 24, 93, 0.15); color: #9d174d; padding: 4px 10px; border-radius: 20px; font-weight: 600; white-space: nowrap;">
+          <i data-lucide="eye" style="width: 13px; height: 13px; display: inline-block; vertical-align: middle;"></i>
+          สิทธิ์เข้าชมภาพรวม
         </span>
       </div>
 
-<!-- ==========================================
+      <!-- ==========================================
            PANEL: DASHBOARD
            ========================================== -->
             <section class="panel active" id="panel-dashboard">
@@ -7208,11 +7270,11 @@
   <script defer src="assets/js/rolling-counter.js?v=20261110_speed_boost"></script>
   <script>
     // Safeguard: Ensure skeleton loader is dismissed quickly once content is ready
-    setTimeout(function() {
+    setTimeout(function () {
       var sk = document.getElementById("app-skeleton-loader");
       if (sk) {
         sk.classList.add("fade-out");
-        setTimeout(function() { if (sk && sk.parentNode) sk.remove(); }, 350);
+        setTimeout(function () { if (sk && sk.parentNode) sk.remove(); }, 350);
       }
     }, 1000);
 
@@ -7235,7 +7297,7 @@
   </script>
   <!-- Agentation: Visual Feedback Toolbar for AI Coding Agents (Loaded ONLY in local dev or with ?agentation) -->
   <script>
-    (function() {
+    (function () {
       try {
         var h = window.location.hostname;
         var isLocal = h === 'localhost' || h === '127.0.0.1' || h === '0.0.0.0' || h.endsWith('.local');
@@ -7252,4 +7314,5 @@
     })();
   </script>
 </body>
+
 </html>

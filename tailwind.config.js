@@ -56,11 +56,18 @@ module.exports = {
         }
       },
       fontFamily: {
-        sans: ['var(--font-sans)', 'IBM Plex Sans Thai', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-        display: ['var(--font-sans)', 'IBM Plex Sans Thai', 'sans-serif'],
+        sans: ['var(--font-sans)', 'Inter', 'Anuphan', 'IBM Plex Sans Thai', 'sans-serif'],
+        thai: ['var(--font-thai)', 'Anuphan', 'Inter', 'sans-serif'],
+        display: ['var(--font-sans)', 'Inter', 'Anuphan', 'sans-serif'],
         inter: ['Inter', 'sans-serif'],
+        mono: ['var(--font-code)', 'Geist Mono', 'monospace'],
       },
       boxShadow: {
+        xs: 'var(--shadow-xs)',
+        sm: 'var(--shadow-sm)',
+        md: 'var(--shadow-md)',
+        lg: 'var(--shadow-lg)',
+        custom: 'var(--shadow-custom)',
         border: 'var(--shadow-border)',
         'border-hover': 'var(--shadow-border-hover)',
         modal: 'var(--shadow-modal)',

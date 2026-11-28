@@ -558,7 +558,7 @@
 
   #itemsTableBody .product-cat {
     font-size: 9px !important;
-    color: var(--primary-purple, #8f8cf0) !important;
+    color: var(--primary-purple, var(--color-primary)) !important;
     background: rgba(143, 140, 240, 0.08) !important;
     padding: 1px 5px !important;
     border-radius: 4px !important;

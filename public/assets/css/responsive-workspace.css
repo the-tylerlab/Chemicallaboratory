@@ -107,8 +107,8 @@
   height: 38px;
   place-items: center;
   border-radius: 11px;
-  background: #f1f0ff;
-  color: #716de3;
+  background: var(--accent-blue-light);
+  color: var(--color-ring);
 }
 
 #panel-dashboard .dashboard-announcement-banner .astryx-banner-icon[data-status="success"] {
@@ -467,7 +467,7 @@
   min-width: 0;
   padding: 16px;
   border: 1px solid #dbe3ef;
-  border-left: 4px solid #8f8cf0;
+  border-left: 4px solid var(--color-primary);
   border-radius: 16px;
   background: #ffffff;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
@@ -513,8 +513,8 @@
 
 #panel-purchase-orders .budget-edit-btn:hover {
   border-color: #c2c0f7;
-  background: #f1f0ff;
-  color: #716de3;
+  background: var(--accent-blue-light);
+  color: var(--color-ring);
 }
 
 #panel-purchase-orders .budget-edit-btn svg {
@@ -1195,7 +1195,7 @@
   height: 34px;
   border-radius: 10px;
   background: #f1ebff;
-  color: #8f8cf0;
+  color: var(--color-primary);
   box-sizing: border-box;
 }
 
